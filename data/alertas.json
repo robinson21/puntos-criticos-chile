@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-11-29T18:00:43.763662",
+  "actualizado": "2026-11-29T19:01:10.892672",
   "totales": {
     "avisos": 5,
     "alertas": 1,
@@ -7,6 +7,25 @@
     "total": 6
   },
   "alertas": [
+    {
+      "id": 6085,
+      "tipo": "Aviso",
+      "codigo": "A650-4/2026",
+      "emision": "Domingo 29 de noviembre del 2026 a las 15:46 hrs.",
+      "fenomeno": "Tormentas Eléctricas",
+      "condicion": "Vaguada en altura",
+      "desde": "la tarde del domingo 29 de noviembre del 2026",
+      "hasta": "la noche del lunes 30 de noviembre del 2026",
+      "observacion": "Asociadas con Chubascos aislados",
+      "zonas": "Valparaíso (Cordillera) | Metropolitana (Cordillera)",
+      "titulo": "Probables Tormentas Eléctricas en cordillera de las regiones de Valparaíso y Metropolitana",
+      "icono": "⚡",
+      "color": "#fbbf24",
+      "regiones": [
+        "Metropolitana",
+        "Valparaíso"
+      ]
+    },
     {
       "id": 6084,
       "tipo": "Aviso",
@@ -64,28 +83,6 @@
       "regiones": [
         "La Araucanía",
         "Los Ríos"
-      ]
-    },
-    {
-      "id": 6081,
-      "tipo": "Aviso",
-      "codigo": "A650-3/2026",
-      "emision": "Sábado 28 de noviembre del 2026 a las 17:20 hrs.",
-      "fenomeno": "Tormentas Eléctricas",
-      "condicion": "Vaguada en altura",
-      "desde": "la tarde del sábado 28 de noviembre del 2026",
-      "hasta": "la noche del domingo 29 de noviembre del 2026",
-      "observacion": "Asociadas con Chubascos aislados",
-      "zonas": "Atacama (Cordillera) | Coquimbo (Cordillera) | Valparaíso (Cordillera) | Metropolitana (Cordillera) | O'Higgins (Cordillera)",
-      "titulo": "Probables Tormentas Eléctricas en cordillera desde la región de Atacama a la región de O'Higgins",
-      "icono": "⚡",
-      "color": "#fbbf24",
-      "regiones": [
-        "Atacama",
-        "Coquimbo",
-        "Metropolitana",
-        "O'Higgins",
-        "Valparaíso"
       ]
     },
     {
