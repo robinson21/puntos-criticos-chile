@@ -1,52 +1,28 @@
 {
-  "actualizado": "2026-11-29T00:00:39.081546",
+  "actualizado": "2026-11-29T06:00:44.794836",
   "totales": {
     "avisos": 4,
-    "alertas": 1,
+    "alertas": 0,
     "alarmas": 0,
-    "total": 5
+    "total": 4
   },
   "alertas": [
     {
-      "id": 6081,
+      "id": 6074,
       "tipo": "Aviso",
-      "codigo": "A650-3/2026",
-      "emision": "Sábado 28 de noviembre del 2026 a las 17:20 hrs.",
+      "codigo": "A649/2026",
+      "emision": "Viernes 27 de noviembre del 2026 a las 15:53 hrs.",
       "fenomeno": "Tormentas Eléctricas",
-      "condicion": "Vaguada en altura",
+      "condicion": "Inestabilidad atmosférica",
       "desde": "la tarde del sábado 28 de noviembre del 2026",
       "hasta": "la noche del domingo 29 de noviembre del 2026",
       "observacion": "Asociadas con Chubascos aislados",
-      "zonas": "Atacama (Cordillera) | Coquimbo (Cordillera) | Valparaíso (Cordillera) | Metropolitana (Cordillera) | O'Higgins (Cordillera)",
-      "titulo": "Probables Tormentas Eléctricas en cordillera desde la región de Atacama a la región de O'Higgins",
+      "zonas": "Arica y Parinacota (Cordillera)",
+      "titulo": "Probables Tormentas Eléctricas en cordillera de la región de Arica y Parinacota",
       "icono": "⚡",
       "color": "#fbbf24",
       "regiones": [
-        "Atacama",
-        "Coquimbo",
-        "Metropolitana",
-        "O'Higgins",
-        "Valparaíso"
-      ]
-    },
-    {
-      "id": 6080,
-      "tipo": "Aviso",
-      "codigo": "A636-7/2026",
-      "emision": "Sábado 28 de noviembre del 2026 a las 17:18 hrs.",
-      "fenomeno": "Altas Temperaturas",
-      "condicion": "Dorsal en altura",
-      "desde": "la tarde del domingo 29 de noviembre del 2026",
-      "hasta": "la tarde del miércoles 02 de diciembre del 2026",
-      "observacion": "",
-      "zonas": "Maule (Cordillera Costa, Valle, Precordillera) | &Ntilde;uble (Litoral, Cordillera Costa, Valle, Precordillera) | Biobío (Cordillera Costa, Valle, Precordillera)",
-      "titulo": "Altas Temperaturas en zonas de las regiones del Maule, &Ntilde;uble y Biobío",
-      "icono": "⚠️",
-      "color": "#fbbf24",
-      "regiones": [
-        "Biobío",
-        "Maule",
-        "Ñuble"
+        "Arica y Parinacota"
       ]
     },
     {
@@ -171,40 +147,45 @@
       ]
     },
     {
-      "id": 6074,
+      "id": 6080,
       "tipo": "Aviso",
-      "codigo": "A649/2026",
-      "emision": "Viernes 27 de noviembre del 2026 a las 15:53 hrs.",
-      "fenomeno": "Tormentas Eléctricas",
-      "condicion": "Inestabilidad atmosférica",
-      "desde": "la tarde del sábado 28 de noviembre del 2026",
-      "hasta": "la noche del domingo 29 de noviembre del 2026",
-      "observacion": "Asociadas con Chubascos aislados",
-      "zonas": "Arica y Parinacota (Cordillera)",
-      "titulo": "Probables Tormentas Eléctricas en cordillera de la región de Arica y Parinacota",
-      "icono": "⚡",
+      "codigo": "A636-7/2026",
+      "emision": "Sábado 28 de noviembre del 2026 a las 17:18 hrs.",
+      "fenomeno": "Altas Temperaturas",
+      "condicion": "Dorsal en altura",
+      "desde": "la tarde del domingo 29 de noviembre del 2026",
+      "hasta": "la tarde del miércoles 02 de diciembre del 2026",
+      "observacion": "",
+      "zonas": "Maule (Cordillera Costa, Valle, Precordillera) | &Ntilde;uble (Litoral, Cordillera Costa, Valle, Precordillera) | Biobío (Cordillera Costa, Valle, Precordillera)",
+      "titulo": "Altas Temperaturas en zonas de las regiones del Maule, &Ntilde;uble y Biobío",
+      "icono": "⚠️",
       "color": "#fbbf24",
       "regiones": [
-        "Arica y Parinacota"
+        "Biobío",
+        "Maule",
+        "Ñuble"
       ]
     },
     {
-      "id": 6072,
-      "tipo": "Alerta",
-      "codigo": "AA205/2026",
-      "emision": "Viernes 27 de noviembre del 2026 a las 13:09 hrs.",
-      "fenomeno": "Altas Temperaturas",
-      "condicion": "Dorsal en altura",
+      "id": 6081,
+      "tipo": "Aviso",
+      "codigo": "A650-3/2026",
+      "emision": "Sábado 28 de noviembre del 2026 a las 17:20 hrs.",
+      "fenomeno": "Tormentas Eléctricas",
+      "condicion": "Vaguada en altura",
       "desde": "la tarde del sábado 28 de noviembre del 2026",
-      "hasta": "la tarde del sábado 28 de noviembre del 2026",
-      "observacion": "",
-      "zonas": "Maule (Valle) | &Ntilde;uble (Valle)",
-      "titulo": "Evento de Altas Temperaturas Extremas en valle de las regiones del Maule y &Ntilde;uble",
-      "icono": "⚠️",
-      "color": "#f97316",
+      "hasta": "la noche del domingo 29 de noviembre del 2026",
+      "observacion": "Asociadas con Chubascos aislados",
+      "zonas": "Atacama (Cordillera) | Coquimbo (Cordillera) | Valparaíso (Cordillera) | Metropolitana (Cordillera) | O'Higgins (Cordillera)",
+      "titulo": "Probables Tormentas Eléctricas en cordillera desde la región de Atacama a la región de O'Higgins",
+      "icono": "⚡",
+      "color": "#fbbf24",
       "regiones": [
-        "Maule",
-        "Ñuble"
+        "Atacama",
+        "Coquimbo",
+        "Metropolitana",
+        "O'Higgins",
+        "Valparaíso"
       ]
     }
   ]
