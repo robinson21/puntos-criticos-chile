@@ -1,90 +1,12 @@
 {
-  "actualizado": "2026-11-29T19:01:10.892672",
+  "actualizado": "2026-11-30T00:00:38.784137",
   "totales": {
-    "avisos": 5,
+    "avisos": 4,
     "alertas": 1,
     "alarmas": 0,
-    "total": 6
+    "total": 5
   },
   "alertas": [
-    {
-      "id": 6085,
-      "tipo": "Aviso",
-      "codigo": "A650-4/2026",
-      "emision": "Domingo 29 de noviembre del 2026 a las 15:46 hrs.",
-      "fenomeno": "Tormentas Eléctricas",
-      "condicion": "Vaguada en altura",
-      "desde": "la tarde del domingo 29 de noviembre del 2026",
-      "hasta": "la noche del lunes 30 de noviembre del 2026",
-      "observacion": "Asociadas con Chubascos aislados",
-      "zonas": "Valparaíso (Cordillera) | Metropolitana (Cordillera)",
-      "titulo": "Probables Tormentas Eléctricas en cordillera de las regiones de Valparaíso y Metropolitana",
-      "icono": "⚡",
-      "color": "#fbbf24",
-      "regiones": [
-        "Metropolitana",
-        "Valparaíso"
-      ]
-    },
-    {
-      "id": 6084,
-      "tipo": "Aviso",
-      "codigo": "A636-8/2026",
-      "emision": "Domingo 29 de noviembre del 2026 a las 12:43 hrs.",
-      "fenomeno": "Altas Temperaturas",
-      "condicion": "Dorsal en altura",
-      "desde": "la tarde del domingo 29 de noviembre del 2026",
-      "hasta": "la tarde del jueves 03 de diciembre del 2026",
-      "observacion": "",
-      "zonas": "Maule (Cordillera Costa, Valle, Precordillera) | &Ntilde;uble (Litoral, Cordillera Costa, Valle, Precordillera) | Biobío (Cordillera Costa, Valle, Precordillera)",
-      "titulo": "Altas Temperaturas en zonas de las regiones del Maule, &Ntilde;uble y Biobío",
-      "icono": "⚠️",
-      "color": "#fbbf24",
-      "regiones": [
-        "Biobío",
-        "Maule",
-        "Ñuble"
-      ]
-    },
-    {
-      "id": 6083,
-      "tipo": "Alerta",
-      "codigo": "AA206/2026",
-      "emision": "Domingo 29 de noviembre del 2026 a las 12:13 hrs.",
-      "fenomeno": "Altas Temperaturas",
-      "condicion": "Dorsal en altura",
-      "desde": "la tarde del miércoles 02 de diciembre del 2026",
-      "hasta": "la tarde del viernes 04 de diciembre del 2026",
-      "observacion": "Este evento también afectará la comuna de Valdivia",
-      "zonas": "La Araucanía (Valle) | Los Ríos (Cordillera Costa) | Los Lagos (Cordillera Costa)",
-      "titulo": "Evento de Altas Temperaturas Extremas en zonas de las regiones de La Araucanía, Los Ríos y Los Lagos",
-      "icono": "⚠️",
-      "color": "#f97316",
-      "regiones": [
-        "La Araucanía",
-        "Los Lagos",
-        "Los Ríos"
-      ]
-    },
-    {
-      "id": 6082,
-      "tipo": "Aviso",
-      "codigo": "A652/2026",
-      "emision": "Domingo 29 de noviembre del 2026 a las 12:14 hrs.",
-      "fenomeno": "Altas Temperaturas",
-      "condicion": "Dorsal en altura",
-      "desde": "la tarde del miércoles 02 de diciembre del 2026",
-      "hasta": "la tarde del viernes 04 de diciembre del 2026",
-      "observacion": "",
-      "zonas": "La Araucanía (Precordillera) | Los Ríos (Valle, Precordillera)",
-      "titulo": "Altas Temperaturas en zonas de las regiones de La Araucanía y Los Ríos",
-      "icono": "⚠️",
-      "color": "#fbbf24",
-      "regiones": [
-        "La Araucanía",
-        "Los Ríos"
-      ]
-    },
     {
       "id": 6079,
       "tipo": "Aviso",
@@ -207,21 +129,81 @@
       ]
     },
     {
-      "id": 6074,
+      "id": 6082,
       "tipo": "Aviso",
-      "codigo": "A649/2026",
-      "emision": "Viernes 27 de noviembre del 2026 a las 15:53 hrs.",
+      "codigo": "A652/2026",
+      "emision": "Domingo 29 de noviembre del 2026 a las 12:14 hrs.",
+      "fenomeno": "Altas Temperaturas",
+      "condicion": "Dorsal en altura",
+      "desde": "la tarde del miércoles 02 de diciembre del 2026",
+      "hasta": "la tarde del viernes 04 de diciembre del 2026",
+      "observacion": "",
+      "zonas": "La Araucanía (Precordillera) | Los Ríos (Valle, Precordillera)",
+      "titulo": "Altas Temperaturas en zonas de las regiones de La Araucanía y Los Ríos",
+      "icono": "⚠️",
+      "color": "#fbbf24",
+      "regiones": [
+        "La Araucanía",
+        "Los Ríos"
+      ]
+    },
+    {
+      "id": 6084,
+      "tipo": "Aviso",
+      "codigo": "A636-8/2026",
+      "emision": "Domingo 29 de noviembre del 2026 a las 12:43 hrs.",
+      "fenomeno": "Altas Temperaturas",
+      "condicion": "Dorsal en altura",
+      "desde": "la tarde del domingo 29 de noviembre del 2026",
+      "hasta": "la tarde del jueves 03 de diciembre del 2026",
+      "observacion": "",
+      "zonas": "Maule (Cordillera Costa, Valle, Precordillera) | &Ntilde;uble (Litoral, Cordillera Costa, Valle, Precordillera) | Biobío (Cordillera Costa, Valle, Precordillera)",
+      "titulo": "Altas Temperaturas en zonas de las regiones del Maule, &Ntilde;uble y Biobío",
+      "icono": "⚠️",
+      "color": "#fbbf24",
+      "regiones": [
+        "Biobío",
+        "Maule",
+        "Ñuble"
+      ]
+    },
+    {
+      "id": 6083,
+      "tipo": "Alerta",
+      "codigo": "AA206/2026",
+      "emision": "Domingo 29 de noviembre del 2026 a las 12:13 hrs.",
+      "fenomeno": "Altas Temperaturas",
+      "condicion": "Dorsal en altura",
+      "desde": "la tarde del miércoles 02 de diciembre del 2026",
+      "hasta": "la tarde del viernes 04 de diciembre del 2026",
+      "observacion": "Este evento también afectará la comuna de Valdivia",
+      "zonas": "La Araucanía (Valle) | Los Ríos (Cordillera Costa) | Los Lagos (Cordillera Costa)",
+      "titulo": "Evento de Altas Temperaturas Extremas en zonas de las regiones de La Araucanía, Los Ríos y Los Lagos",
+      "icono": "⚠️",
+      "color": "#f97316",
+      "regiones": [
+        "La Araucanía",
+        "Los Lagos",
+        "Los Ríos"
+      ]
+    },
+    {
+      "id": 6085,
+      "tipo": "Aviso",
+      "codigo": "A650-4/2026",
+      "emision": "Domingo 29 de noviembre del 2026 a las 15:46 hrs.",
       "fenomeno": "Tormentas Eléctricas",
-      "condicion": "Inestabilidad atmosférica",
-      "desde": "la tarde del sábado 28 de noviembre del 2026",
-      "hasta": "la noche del domingo 29 de noviembre del 2026",
+      "condicion": "Vaguada en altura",
+      "desde": "la tarde del domingo 29 de noviembre del 2026",
+      "hasta": "la noche del lunes 30 de noviembre del 2026",
       "observacion": "Asociadas con Chubascos aislados",
-      "zonas": "Arica y Parinacota (Cordillera)",
-      "titulo": "Probables Tormentas Eléctricas en cordillera de la región de Arica y Parinacota",
+      "zonas": "Valparaíso (Cordillera) | Metropolitana (Cordillera)",
+      "titulo": "Probables Tormentas Eléctricas en cordillera de las regiones de Valparaíso y Metropolitana",
       "icono": "⚡",
       "color": "#fbbf24",
       "regiones": [
-        "Arica y Parinacota"
+        "Metropolitana",
+        "Valparaíso"
       ]
     }
   ]
