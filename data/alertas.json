@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-01T18:00:43.774857",
+  "actualizado": "2026-12-01T19:01:07.295248",
   "totales": {
     "avisos": 6,
     "alertas": 1,
@@ -7,6 +7,27 @@
     "total": 7
   },
   "alertas": [
+    {
+      "id": 6091,
+      "tipo": "Aviso",
+      "codigo": "A652-1/2026",
+      "emision": "Martes 1 de diciembre del 2026 a las 15:10 hrs.",
+      "fenomeno": "Altas Temperaturas",
+      "condicion": "Dorsal en altura",
+      "desde": "la tarde del miércoles 02 de diciembre del 2026",
+      "hasta": "la tarde del viernes 04 de diciembre del 2026",
+      "observacion": "",
+      "zonas": "La Araucanía (Precordillera) | Los Ríos (Valle, Precordillera) | Los Lagos (Precordillera, Patagonia Subandina) | Aysén (Litoral Interior Norte)",
+      "titulo": "Altas Temperaturas en zonas desde la región de La Araucanía a la región de Aysén",
+      "icono": "⚠️",
+      "color": "#fbbf24",
+      "regiones": [
+        "Aysén",
+        "La Araucanía",
+        "Los Lagos",
+        "Los Ríos"
+      ]
+    },
     {
       "id": 6090,
       "tipo": "Aviso",
@@ -102,25 +123,6 @@
       "regiones": [
         "La Araucanía",
         "Los Lagos",
-        "Los Ríos"
-      ]
-    },
-    {
-      "id": 6082,
-      "tipo": "Aviso",
-      "codigo": "A652/2026",
-      "emision": "Domingo 29 de noviembre del 2026 a las 12:14 hrs.",
-      "fenomeno": "Altas Temperaturas",
-      "condicion": "Dorsal en altura",
-      "desde": "la tarde del miércoles 02 de diciembre del 2026",
-      "hasta": "la tarde del viernes 04 de diciembre del 2026",
-      "observacion": "",
-      "zonas": "La Araucanía (Precordillera) | Los Ríos (Valle, Precordillera)",
-      "titulo": "Altas Temperaturas en zonas de las regiones de La Araucanía y Los Ríos",
-      "icono": "⚠️",
-      "color": "#fbbf24",
-      "regiones": [
-        "La Araucanía",
         "Los Ríos"
       ]
     },
