@@ -1,10 +1,10 @@
 {
-  "actualizado": "2026-12-02T00:00:39.271723",
+  "actualizado": "2026-12-02T06:00:46.260819",
   "totales": {
-    "avisos": 5,
+    "avisos": 4,
     "alertas": 1,
     "alarmas": 0,
-    "total": 6
+    "total": 5
   },
   "alertas": [
     {
@@ -25,26 +25,6 @@
         "La Araucanía",
         "Los Lagos",
         "Los Ríos"
-      ]
-    },
-    {
-      "id": 6086,
-      "tipo": "Aviso",
-      "codigo": "A650-5/2026",
-      "emision": "Lunes 30 de noviembre del 2026 a las 12:15 hrs.",
-      "fenomeno": "Tormentas Eléctricas",
-      "condicion": "Vaguada en altura",
-      "desde": "la tarde del lunes 30 de noviembre del 2026",
-      "hasta": "la noche del martes 01 de diciembre del 2026",
-      "observacion": "Asociadas con Chubascos aislados",
-      "zonas": "Coquimbo (Cordillera) | Valparaíso (Cordillera) | Metropolitana (Cordillera)",
-      "titulo": "Probables Tormentas Eléctricas en cordillera de las regiones de Coquimbo, Valparaíso y Metropolitana",
-      "icono": "⚡",
-      "color": "#fbbf24",
-      "regiones": [
-        "Coquimbo",
-        "Metropolitana",
-        "Valparaíso"
       ]
     },
     {
