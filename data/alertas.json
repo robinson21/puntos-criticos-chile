@@ -1,12 +1,32 @@
 {
-  "actualizado": "2026-12-02T19:01:07.576642",
+  "actualizado": "2026-12-03T00:00:39.174325",
   "totales": {
-    "avisos": 5,
+    "avisos": 3,
     "alertas": 1,
     "alarmas": 0,
-    "total": 6
+    "total": 4
   },
   "alertas": [
+    {
+      "id": 6096,
+      "tipo": "Aviso",
+      "codigo": "A636-11/2026",
+      "emision": "Miércoles 2 de diciembre del 2026 a las 20:20 hrs.",
+      "fenomeno": "Altas Temperaturas",
+      "condicion": "Dorsal en altura",
+      "desde": "la tarde del jueves 03 de diciembre del 2026",
+      "hasta": "la tarde del jueves 03 de diciembre del 2026",
+      "observacion": "",
+      "zonas": "Maule (Cordillera Costa, Valle, Precordillera) | &Ntilde;uble (Litoral, Cordillera Costa, Valle, Precordillera) | Biobío (Litoral, Cordillera Costa, Valle, Precordillera)",
+      "titulo": "Altas Temperaturas en zonas de las regiones del Maule, &Ntilde;uble y Biobío",
+      "icono": "⚠️",
+      "color": "#fbbf24",
+      "regiones": [
+        "Biobío",
+        "Maule",
+        "Ñuble"
+      ]
+    },
     {
       "id": 6095,
       "tipo": "Aviso",
@@ -48,26 +68,6 @@
       ]
     },
     {
-      "id": 6093,
-      "tipo": "Aviso",
-      "codigo": "A636-10/2026",
-      "emision": "Miércoles 2 de diciembre del 2026 a las 12:19 hrs.",
-      "fenomeno": "Altas Temperaturas",
-      "condicion": "Dorsal en altura",
-      "desde": "la tarde del miércoles 02 de diciembre del 2026",
-      "hasta": "la tarde del jueves 03 de diciembre del 2026",
-      "observacion": "",
-      "zonas": "Maule (Cordillera Costa, Valle, Precordillera) | &Ntilde;uble (Litoral, Cordillera Costa, Valle, Precordillera) | Biobío (Litoral, Cordillera Costa, Valle, Precordillera)",
-      "titulo": "Altas Temperaturas en zonas de las regiones del Maule, &Ntilde;uble y Biobío",
-      "icono": "⚠️",
-      "color": "#fbbf24",
-      "regiones": [
-        "Biobío",
-        "Maule",
-        "Ñuble"
-      ]
-    },
-    {
       "id": 6092,
       "tipo": "Aviso",
       "codigo": "A656/2026",
@@ -83,44 +83,6 @@
       "color": "#fbbf24",
       "regiones": [
         "Magallanes"
-      ]
-    },
-    {
-      "id": 6090,
-      "tipo": "Aviso",
-      "codigo": "A655/2026",
-      "emision": "Martes 1 de diciembre del 2026 a las 14:51 hrs.",
-      "fenomeno": "Viento",
-      "condicion": "Centro de baja presión",
-      "desde": "la madrugada del miércoles 02 de diciembre del 2026",
-      "hasta": "la tarde del miércoles 02 de diciembre del 2026",
-      "observacion": "Viento de dirección ESTE (Raco, Puelche)",
-      "zonas": "&Ntilde;uble (Precordillera, Cordillera) | Biobío (Precordillera, Cordillera)",
-      "titulo": "Viento Normal a Moderado en zonas de las regiones de &Ntilde;uble y Biobío",
-      "icono": "💨",
-      "color": "#fbbf24",
-      "regiones": [
-        "Biobío",
-        "Ñuble"
-      ]
-    },
-    {
-      "id": 6088,
-      "tipo": "Aviso",
-      "codigo": "A654/2026",
-      "emision": "Martes 1 de diciembre del 2026 a las 12:50 hrs.",
-      "fenomeno": "Tormentas Eléctricas",
-      "condicion": "Inestabilidad atmosférica",
-      "desde": "la tarde del martes 01 de diciembre del 2026",
-      "hasta": "la noche del miércoles 02 de diciembre del 2026",
-      "observacion": "Preferentemente durante la tarde-noche, con precipitaciones aisladas",
-      "zonas": "Arica y Parinacota (Cordillera) | Tarapacá (Cordillera)",
-      "titulo": "Probables Tormentas Eléctricas en cordillera de las regiones de Arica y Parinacota y Tarapacá",
-      "icono": "⚡",
-      "color": "#fbbf24",
-      "regiones": [
-        "Arica y Parinacota",
-        "Tarapacá"
       ]
     }
   ]
