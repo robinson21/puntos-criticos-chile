@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-03T07:01:22.511643",
+  "actualizado": "2026-12-03T12:00:53.962948",
   "totales": {
     "avisos": 3,
     "alertas": 1,
@@ -7,6 +7,26 @@
     "total": 4
   },
   "alertas": [
+    {
+      "id": 6097,
+      "tipo": "Aviso",
+      "codigo": "A652-3/2026",
+      "emision": "Jueves 3 de diciembre del 2026 a las 06:45 hrs.",
+      "fenomeno": "Altas Temperaturas",
+      "condicion": "Dorsal en altura",
+      "desde": "la tarde del jueves 03 de diciembre del 2026",
+      "hasta": "la tarde del viernes 04 de diciembre del 2026",
+      "observacion": "",
+      "zonas": "Los Ríos (Valle) | Los Lagos (Precordillera, Chiloé, Patagonia Subandina) | Aysén (Insular Norte, Litoral Interior Norte, Patagonia Subandina Norte)",
+      "titulo": "Altas Temperaturas en zonas de las regiones de Los Ríos, Los Lagos y Aysén",
+      "icono": "⚠️",
+      "color": "#fbbf24",
+      "regiones": [
+        "Aysén",
+        "Los Lagos",
+        "Los Ríos"
+      ]
+    },
     {
       "id": 6096,
       "tipo": "Aviso",
@@ -25,26 +45,6 @@
         "Biobío",
         "Maule",
         "Ñuble"
-      ]
-    },
-    {
-      "id": 6095,
-      "tipo": "Aviso",
-      "codigo": "A652-2/2026",
-      "emision": "Miércoles 2 de diciembre del 2026 a las 14:56 hrs.",
-      "fenomeno": "Altas Temperaturas",
-      "condicion": "Dorsal en altura",
-      "desde": "la tarde del miércoles 02 de diciembre del 2026",
-      "hasta": "la tarde del viernes 04 de diciembre del 2026",
-      "observacion": "",
-      "zonas": "Los Ríos (Valle) | Los Lagos (Precordillera, Chiloé, Patagonia Subandina) | Aysén (Litoral Interior Norte, Patagonia Subandina Norte)",
-      "titulo": "Altas Temperaturas en zonas de las regiones de Los Ríos, Los Lagos y Aysén",
-      "icono": "⚠️",
-      "color": "#fbbf24",
-      "regiones": [
-        "Aysén",
-        "Los Lagos",
-        "Los Ríos"
       ]
     },
     {
