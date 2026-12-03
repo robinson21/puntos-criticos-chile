@@ -1,12 +1,36 @@
 {
-  "actualizado": "2026-12-03T12:00:53.962948",
+  "actualizado": "2026-12-03T18:00:54.279661",
   "totales": {
-    "avisos": 3,
+    "avisos": 4,
     "alertas": 1,
     "alarmas": 0,
-    "total": 4
+    "total": 5
   },
   "alertas": [
+    {
+      "id": 6098,
+      "tipo": "Aviso",
+      "codigo": "A657/2026",
+      "emision": "Jueves 3 de diciembre del 2026 a las 11:47 hrs.",
+      "fenomeno": "Tormentas Eléctricas",
+      "condicion": "Baja segregada",
+      "desde": "la tarde del viernes 04 de diciembre del 2026",
+      "hasta": "la noche del sábado 05 de diciembre del 2026",
+      "observacion": "Asociadas con Chubascos aislados",
+      "zonas": "Coquimbo (Cordillera) | Valparaíso (Cordillera) | Metropolitana (Cordillera) | O'Higgins (Cordillera) | Maule (Cordillera) | &Ntilde;uble (Valle, Precordillera, Cordillera) | Biobío (Valle, Precordillera, Cordillera)",
+      "titulo": "Probables Tormentas Eléctricas en zonas desde la región de Coquimbo a la región del Biobío",
+      "icono": "⚡",
+      "color": "#fbbf24",
+      "regiones": [
+        "Biobío",
+        "Coquimbo",
+        "Maule",
+        "Metropolitana",
+        "O'Higgins",
+        "Valparaíso",
+        "Ñuble"
+      ]
+    },
     {
       "id": 6097,
       "tipo": "Aviso",
