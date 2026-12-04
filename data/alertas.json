@@ -1,63 +1,58 @@
 {
-  "actualizado": "2026-12-04T12:00:53.684834",
+  "actualizado": "2026-12-04T18:00:54.991483",
   "totales": {
-    "avisos": 3,
+    "avisos": 5,
     "alertas": 1,
     "alarmas": 0,
-    "total": 4
+    "total": 6
   },
   "alertas": [
     {
-      "id": 6094,
-      "tipo": "Alerta",
-      "codigo": "AA206-1/2026",
-      "emision": "Miércoles 2 de diciembre del 2026 a las 14:56 hrs.",
-      "fenomeno": "Altas Temperaturas",
-      "condicion": "Dorsal en altura",
-      "desde": "la tarde del miércoles 02 de diciembre del 2026",
-      "hasta": "la tarde del viernes 04 de diciembre del 2026",
-      "observacion": "Este evento también afectará la comuna de Valdivia",
-      "zonas": "La Araucanía (Valle, Precordillera) | Los Ríos (Cordillera Costa, Valle, Precordillera) | Los Lagos (Cordillera Costa, Valle, Precordillera)",
-      "titulo": "Evento de Altas Temperaturas Extremas en zonas de las regiones de La Araucanía, Los Ríos y Los Lagos",
-      "icono": "⚠️",
-      "color": "#f97316",
-      "regiones": [
-        "La Araucanía",
-        "Los Lagos",
-        "Los Ríos"
-      ]
+      "id": 6102,
+      "tipo": "Aviso",
+      "codigo": "A660/2026",
+      "emision": "Viernes 4 de diciembre del 2026 a las 14:37 hrs.",
+      "fenomeno": "Precipitaciones",
+      "condicion": "Sistema frontal",
+      "desde": "la noche del lunes 07 de diciembre del 2026",
+      "hasta": "la noche del martes 08 de diciembre del 2026",
+      "observacion": "",
+      "zonas": "Isla de Pascua",
+      "titulo": "Precipitaciones Normales a Moderadas en Isla de Pascua",
+      "icono": "🌧️",
+      "color": "#fbbf24",
+      "regiones": []
     },
     {
-      "id": 6097,
+      "id": 6101,
       "tipo": "Aviso",
-      "codigo": "A652-3/2026",
-      "emision": "Jueves 3 de diciembre del 2026 a las 06:45 hrs.",
-      "fenomeno": "Altas Temperaturas",
-      "condicion": "Dorsal en altura",
-      "desde": "la tarde del jueves 03 de diciembre del 2026",
-      "hasta": "la tarde del viernes 04 de diciembre del 2026",
+      "codigo": "A659/2026",
+      "emision": "Viernes 4 de diciembre del 2026 a las 14:23 hrs.",
+      "fenomeno": "Tormentas Eléctricas",
+      "condicion": "Inestabilidad atmosférica",
+      "desde": "la mañana del sábado 05 de diciembre del 2026",
+      "hasta": "la tarde del sábado 05 de diciembre del 2026",
       "observacion": "",
-      "zonas": "Los Ríos (Valle) | Los Lagos (Precordillera, Chiloé, Patagonia Subandina) | Aysén (Insular Norte, Litoral Interior Norte, Patagonia Subandina Norte)",
-      "titulo": "Altas Temperaturas en zonas de las regiones de Los Ríos, Los Lagos y Aysén",
-      "icono": "⚠️",
+      "zonas": "La Araucanía (Litoral, Cordillera Costa, Valle, Precordillera, Cordillera) | Los Ríos (Litoral, Cordillera Costa, Precordillera, Cordillera)",
+      "titulo": "Probables Tormentas Eléctricas en zonas de las regiones de La Araucanía y Los Ríos",
+      "icono": "⚡",
       "color": "#fbbf24",
       "regiones": [
-        "Aysén",
-        "Los Lagos",
+        "La Araucanía",
         "Los Ríos"
       ]
     },
     {
-      "id": 6098,
+      "id": 6100,
       "tipo": "Aviso",
-      "codigo": "A657/2026",
-      "emision": "Jueves 3 de diciembre del 2026 a las 11:47 hrs.",
+      "codigo": "A657-1/2026",
+      "emision": "Viernes 4 de diciembre del 2026 a las 12:19 hrs.",
       "fenomeno": "Tormentas Eléctricas",
       "condicion": "Baja segregada",
       "desde": "la tarde del viernes 04 de diciembre del 2026",
       "hasta": "la noche del sábado 05 de diciembre del 2026",
       "observacion": "Asociadas con Chubascos aislados",
-      "zonas": "Coquimbo (Cordillera) | Valparaíso (Cordillera) | Metropolitana (Cordillera) | O'Higgins (Cordillera) | Maule (Cordillera) | &Ntilde;uble (Valle, Precordillera, Cordillera) | Biobío (Valle, Precordillera, Cordillera)",
+      "zonas": "Coquimbo (Cordillera) | Valparaíso (Cordillera) | Metropolitana (Cordillera) | O'Higgins (Cordillera) | Maule (Cordillera) | &Ntilde;uble (Litoral, Cordillera Costa, Valle, Precordillera, Cordillera) | Biobío (Litoral, Cordillera Costa, Valle, Precordillera, Cordillera)",
       "titulo": "Probables Tormentas Eléctricas en zonas desde la región de Coquimbo a la región del Biobío",
       "icono": "⚡",
       "color": "#fbbf24",
@@ -87,6 +82,46 @@
       "color": "#fbbf24",
       "regiones": [
         "La Araucanía",
+        "Los Ríos"
+      ]
+    },
+    {
+      "id": 6097,
+      "tipo": "Aviso",
+      "codigo": "A652-3/2026",
+      "emision": "Jueves 3 de diciembre del 2026 a las 06:45 hrs.",
+      "fenomeno": "Altas Temperaturas",
+      "condicion": "Dorsal en altura",
+      "desde": "la tarde del jueves 03 de diciembre del 2026",
+      "hasta": "la tarde del viernes 04 de diciembre del 2026",
+      "observacion": "",
+      "zonas": "Los Ríos (Valle) | Los Lagos (Precordillera, Chiloé, Patagonia Subandina) | Aysén (Insular Norte, Litoral Interior Norte, Patagonia Subandina Norte)",
+      "titulo": "Altas Temperaturas en zonas de las regiones de Los Ríos, Los Lagos y Aysén",
+      "icono": "⚠️",
+      "color": "#fbbf24",
+      "regiones": [
+        "Aysén",
+        "Los Lagos",
+        "Los Ríos"
+      ]
+    },
+    {
+      "id": 6094,
+      "tipo": "Alerta",
+      "codigo": "AA206-1/2026",
+      "emision": "Miércoles 2 de diciembre del 2026 a las 14:56 hrs.",
+      "fenomeno": "Altas Temperaturas",
+      "condicion": "Dorsal en altura",
+      "desde": "la tarde del miércoles 02 de diciembre del 2026",
+      "hasta": "la tarde del viernes 04 de diciembre del 2026",
+      "observacion": "Este evento también afectará la comuna de Valdivia",
+      "zonas": "La Araucanía (Valle, Precordillera) | Los Ríos (Cordillera Costa, Valle, Precordillera) | Los Lagos (Cordillera Costa, Valle, Precordillera)",
+      "titulo": "Evento de Altas Temperaturas Extremas en zonas de las regiones de La Araucanía, Los Ríos y Los Lagos",
+      "icono": "⚠️",
+      "color": "#f97316",
+      "regiones": [
+        "La Araucanía",
+        "Los Lagos",
         "Los Ríos"
       ]
     }
