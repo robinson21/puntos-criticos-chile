@@ -1,0 +1,71 @@
+{
+  "actualizado": "2026-12-05T18:25:40.700276",
+  "totales": {
+    "avisos": 3,
+    "alertas": 0,
+    "alarmas": 0,
+    "total": 3
+  },
+  "alertas": [
+    {
+      "id": 6103,
+      "tipo": "Aviso",
+      "codigo": "A659-1/2026",
+      "emision": "Sábado 5 de diciembre del 2026 a las 10:58 hrs.",
+      "fenomeno": "Tormentas Eléctricas",
+      "condicion": "Inestabilidad atmosférica",
+      "desde": "la mañana del sábado 05 de diciembre del 2026",
+      "hasta": "la tarde del sábado 05 de diciembre del 2026",
+      "observacion": "",
+      "zonas": "La Araucanía (Litoral, Cordillera Costa, Valle, Precordillera, Cordillera) | Los Ríos (Litoral, Cordillera Costa, Valle, Precordillera, Cordillera) | Los Lagos (Valle, Precordillera)",
+      "titulo": "Probables Tormentas Eléctricas en zonas de las regiones de La Araucanía, Los Ríos y Los Lagos",
+      "icono": "⚡",
+      "color": "#fbbf24",
+      "regiones": [
+        "La Araucanía",
+        "Los Lagos",
+        "Los Ríos"
+      ]
+    },
+    {
+      "id": 6102,
+      "tipo": "Aviso",
+      "codigo": "A660/2026",
+      "emision": "Viernes 4 de diciembre del 2026 a las 14:37 hrs.",
+      "fenomeno": "Precipitaciones",
+      "condicion": "Sistema frontal",
+      "desde": "la noche del lunes 07 de diciembre del 2026",
+      "hasta": "la noche del martes 08 de diciembre del 2026",
+      "observacion": "",
+      "zonas": "Isla de Pascua",
+      "titulo": "Precipitaciones Normales a Moderadas en Isla de Pascua",
+      "icono": "🌧️",
+      "color": "#fbbf24",
+      "regiones": []
+    },
+    {
+      "id": 6100,
+      "tipo": "Aviso",
+      "codigo": "A657-1/2026",
+      "emision": "Viernes 4 de diciembre del 2026 a las 12:19 hrs.",
+      "fenomeno": "Tormentas Eléctricas",
+      "condicion": "Baja segregada",
+      "desde": "la tarde del viernes 04 de diciembre del 2026",
+      "hasta": "la noche del sábado 05 de diciembre del 2026",
+      "observacion": "Asociadas con Chubascos aislados",
+      "zonas": "Coquimbo (Cordillera) | Valparaíso (Cordillera) | Metropolitana (Cordillera) | O'Higgins (Cordillera) | Maule (Cordillera) | &Ntilde;uble (Litoral, Cordillera Costa, Valle, Precordillera, Cordillera) | Biobío (Litoral, Cordillera Costa, Valle, Precordillera, Cordillera)",
+      "titulo": "Probables Tormentas Eléctricas en zonas desde la región de Coquimbo a la región del Biobío",
+      "icono": "⚡",
+      "color": "#fbbf24",
+      "regiones": [
+        "Biobío",
+        "Coquimbo",
+        "Maule",
+        "Metropolitana",
+        "O'Higgins",
+        "Valparaíso",
+        "Ñuble"
+      ]
+    }
+  ]
+}
