@@ -1,31 +1,12 @@
 {
-  "actualizado": "2026-12-05T00:00:49.988063",
+  "actualizado": "2026-12-05T06:00:56.483467",
   "totales": {
-    "avisos": 4,
+    "avisos": 3,
     "alertas": 0,
     "alarmas": 0,
-    "total": 4
+    "total": 3
   },
   "alertas": [
-    {
-      "id": 6099,
-      "tipo": "Aviso",
-      "codigo": "A658/2026",
-      "emision": "Jueves 3 de diciembre del 2026 a las 15:27 hrs.",
-      "fenomeno": "Tormentas Eléctricas",
-      "condicion": "Baja segregada",
-      "desde": "la tarde del viernes 04 de diciembre del 2026",
-      "hasta": "la noche del viernes 04 de diciembre del 2026",
-      "observacion": "",
-      "zonas": "La Araucanía (Precordillera, Cordillera) | Los Ríos (Precordillera, Cordillera)",
-      "titulo": "Probables Tormentas Eléctricas en zonas de las regiones de La Araucanía y Los Ríos",
-      "icono": "⚡",
-      "color": "#fbbf24",
-      "regiones": [
-        "La Araucanía",
-        "Los Ríos"
-      ]
-    },
     {
       "id": 6100,
       "tipo": "Aviso",
