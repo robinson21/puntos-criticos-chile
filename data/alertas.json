@@ -1,12 +1,62 @@
 {
-  "actualizado": "2026-12-07T12:00:54.794301",
+  "actualizado": "2026-12-07T18:00:55.070203",
   "totales": {
-    "avisos": 3,
+    "avisos": 5,
     "alertas": 1,
     "alarmas": 0,
-    "total": 4
+    "total": 6
   },
   "alertas": [
+    {
+      "id": 6110,
+      "tipo": "Aviso",
+      "codigo": "A665/2026",
+      "emision": "Lunes 7 de diciembre del 2026 a las 13:42 hrs.",
+      "fenomeno": "Viento",
+      "condicion": "Sistema frontal",
+      "desde": "la mañana del martes 08 de diciembre del 2026",
+      "hasta": "la tarde del martes 08 de diciembre del 2026",
+      "observacion": "",
+      "zonas": "Isla de Pascua",
+      "titulo": "Viento Normal a Moderado en Isla de Pascua",
+      "icono": "💨",
+      "color": "#fbbf24",
+      "regiones": []
+    },
+    {
+      "id": 6109,
+      "tipo": "Alerta",
+      "codigo": "AA207-1/2026",
+      "emision": "Lunes 7 de diciembre del 2026 a las 13:42 hrs.",
+      "fenomeno": "Precipitaciones",
+      "condicion": "Sistema frontal",
+      "desde": "la madrugada del martes 08 de diciembre del 2026",
+      "hasta": "la noche del martes 08 de diciembre del 2026",
+      "observacion": "",
+      "zonas": "Isla de Pascua",
+      "titulo": "Precipitaciones Moderadas a Fuertes en Isla de Pascua",
+      "icono": "🌧️",
+      "color": "#f97316",
+      "regiones": []
+    },
+    {
+      "id": 6108,
+      "tipo": "Aviso",
+      "codigo": "A664/2026",
+      "emision": "Lunes 7 de diciembre del 2026 a las 09:13 hrs.",
+      "fenomeno": "Tormentas Eléctricas",
+      "condicion": "Inestabilidad atmosférica",
+      "desde": "la tarde del martes 08 de diciembre del 2026",
+      "hasta": "la tarde del miércoles 09 de diciembre del 2026",
+      "observacion": "",
+      "zonas": "Magallanes (Cordillera Austral Norte, Insular Norte, Pampa Patagonica Norte)",
+      "titulo": "Probables Tormentas Eléctricas en zonas de la región de Magallanes",
+      "icono": "⚡",
+      "color": "#fbbf24",
+      "regiones": [
+        "Magallanes"
+      ]
+    },
     {
       "id": 6107,
       "tipo": "Aviso",
@@ -26,22 +76,6 @@
         "Los Lagos",
         "Los Ríos"
       ]
-    },
-    {
-      "id": 6106,
-      "tipo": "Alerta",
-      "codigo": "AA207/2026",
-      "emision": "Domingo 6 de diciembre del 2026 a las 13:14 hrs.",
-      "fenomeno": "Precipitaciones",
-      "condicion": "Sistema frontal",
-      "desde": "la madrugada del martes 08 de diciembre del 2026",
-      "hasta": "la noche del martes 08 de diciembre del 2026",
-      "observacion": "",
-      "zonas": "Isla de Pascua",
-      "titulo": "Precipitaciones Moderadas a Fuertes en Isla de Pascua",
-      "icono": "🌧️",
-      "color": "#f97316",
-      "regiones": []
     },
     {
       "id": 6105,
