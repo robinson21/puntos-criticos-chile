@@ -1,12 +1,32 @@
 {
-  "actualizado": "2026-12-07T07:01:23.254802",
+  "actualizado": "2026-12-07T12:00:54.794301",
   "totales": {
-    "avisos": 2,
+    "avisos": 3,
     "alertas": 1,
     "alarmas": 0,
-    "total": 3
+    "total": 4
   },
   "alertas": [
+    {
+      "id": 6107,
+      "tipo": "Aviso",
+      "codigo": "A663/2026",
+      "emision": "Lunes 7 de diciembre del 2026 a las 06:01 hrs.",
+      "fenomeno": "Tormentas Eléctricas",
+      "condicion": "Frente frío e inestabilidad post frontal",
+      "desde": "la tarde del lunes 07 de diciembre del 2026",
+      "hasta": "la noche del lunes 07 de diciembre del 2026",
+      "observacion": "",
+      "zonas": "La Araucanía (Valle, Precordillera) | Los Ríos (Valle, Precordillera, Cordillera) | Los Lagos (Valle, Precordillera, Cordillera, Chiloé, Litoral Interior, Cordillera Austral)",
+      "titulo": "Probables Tormentas Eléctricas en zonas de las regiones de La Araucanía, Los Ríos y Los Lagos",
+      "icono": "⚡",
+      "color": "#fbbf24",
+      "regiones": [
+        "La Araucanía",
+        "Los Lagos",
+        "Los Ríos"
+      ]
+    },
     {
       "id": 6106,
       "tipo": "Alerta",
