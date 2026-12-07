@@ -1,12 +1,30 @@
 {
-  "actualizado": "2026-12-07T18:00:55.070203",
+  "actualizado": "2026-12-07T19:01:44.426666",
   "totales": {
-    "avisos": 5,
+    "avisos": 6,
     "alertas": 1,
     "alarmas": 0,
-    "total": 6
+    "total": 7
   },
   "alertas": [
+    {
+      "id": 6111,
+      "tipo": "Aviso",
+      "codigo": "A666/2026",
+      "emision": "Lunes 7 de diciembre del 2026 a las 15:25 hrs.",
+      "fenomeno": "Altas Temperaturas",
+      "condicion": "Predominio de alta presión",
+      "desde": "la mañana del martes 08 de diciembre del 2026",
+      "hasta": "la noche del jueves 10 de diciembre del 2026",
+      "observacion": "",
+      "zonas": "Antofagasta (Litoral, Pampa)",
+      "titulo": "Altas Temperaturas en zonas de la región de Antofagasta",
+      "icono": "⚠️",
+      "color": "#fbbf24",
+      "regiones": [
+        "Antofagasta"
+      ]
+    },
     {
       "id": 6110,
       "tipo": "Aviso",
