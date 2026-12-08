@@ -1,78 +1,82 @@
 {
-  "actualizado": "2026-12-08T12:00:28.983830",
+  "actualizado": "2026-12-08T18:00:33.887518",
   "totales": {
-    "avisos": 4,
+    "avisos": 8,
     "alertas": 1,
     "alarmas": 0,
-    "total": 5
+    "total": 9
   },
   "alertas": [
     {
-      "id": 6108,
+      "id": 6116,
       "tipo": "Aviso",
-      "codigo": "A664/2026",
-      "emision": "Lunes 7 de diciembre del 2026 a las 09:13 hrs.",
+      "codigo": "A670/2026",
+      "emision": "Martes 8 de diciembre del 2026 a las 14:46 hrs.",
       "fenomeno": "Tormentas Eléctricas",
       "condicion": "Inestabilidad atmosférica",
-      "desde": "la tarde del martes 08 de diciembre del 2026",
+      "desde": "la mañana del miércoles 09 de diciembre del 2026",
       "hasta": "la tarde del miércoles 09 de diciembre del 2026",
       "observacion": "",
-      "zonas": "Magallanes (Cordillera Austral Norte, Insular Norte, Pampa Patagonica Norte)",
-      "titulo": "Probables Tormentas Eléctricas en zonas de la región de Magallanes",
+      "zonas": "La Araucanía (Cordillera) | Los Lagos (Litoral Interior) | Aysén (Litoral Interior Norte, Cordillera Austral Norte, Cordillera Austral Sur, Patagonia Subandina Sur)",
+      "titulo": "Probables Tormentas Eléctricas en zonas de las regiones de La Araucanía, Los Lagos y Aysén",
       "icono": "⚡",
       "color": "#fbbf24",
       "regiones": [
-        "Magallanes"
+        "Aysén",
+        "La Araucanía",
+        "Los Lagos"
       ]
     },
     {
-      "id": 6109,
-      "tipo": "Alerta",
-      "codigo": "AA207-1/2026",
-      "emision": "Lunes 7 de diciembre del 2026 a las 13:42 hrs.",
+      "id": 6115,
+      "tipo": "Aviso",
+      "codigo": "A669/2026",
+      "emision": "Martes 8 de diciembre del 2026 a las 14:19 hrs.",
       "fenomeno": "Precipitaciones",
       "condicion": "Sistema frontal",
-      "desde": "la madrugada del martes 08 de diciembre del 2026",
-      "hasta": "la noche del martes 08 de diciembre del 2026",
+      "desde": "la noche del jueves 10 de diciembre del 2026",
+      "hasta": "la noche del viernes 11 de diciembre del 2026",
       "observacion": "",
       "zonas": "Isla de Pascua",
-      "titulo": "Precipitaciones Moderadas a Fuertes en Isla de Pascua",
+      "titulo": "Precipitaciones Normales a Moderadas en Isla de Pascua",
       "icono": "🌧️",
-      "color": "#f97316",
-      "regiones": []
-    },
-    {
-      "id": 6110,
-      "tipo": "Aviso",
-      "codigo": "A665/2026",
-      "emision": "Lunes 7 de diciembre del 2026 a las 13:42 hrs.",
-      "fenomeno": "Viento",
-      "condicion": "Sistema frontal",
-      "desde": "la mañana del martes 08 de diciembre del 2026",
-      "hasta": "la tarde del martes 08 de diciembre del 2026",
-      "observacion": "",
-      "zonas": "Isla de Pascua",
-      "titulo": "Viento Normal a Moderado en Isla de Pascua",
-      "icono": "💨",
       "color": "#fbbf24",
       "regiones": []
     },
     {
-      "id": 6111,
+      "id": 6114,
       "tipo": "Aviso",
-      "codigo": "A666/2026",
-      "emision": "Lunes 7 de diciembre del 2026 a las 15:25 hrs.",
-      "fenomeno": "Altas Temperaturas",
-      "condicion": "Predominio de alta presión",
-      "desde": "la mañana del martes 08 de diciembre del 2026",
-      "hasta": "la noche del jueves 10 de diciembre del 2026",
-      "observacion": "",
-      "zonas": "Antofagasta (Litoral, Pampa)",
-      "titulo": "Altas Temperaturas en zonas de la región de Antofagasta",
-      "icono": "⚠️",
+      "codigo": "A668/2026",
+      "emision": "Martes 8 de diciembre del 2026 a las 13:03 hrs.",
+      "fenomeno": "Nevadas",
+      "condicion": "Vaguada en altura",
+      "desde": "la mañana del viernes 11 de diciembre del 2026",
+      "hasta": "la mañana del sábado 12 de diciembre del 2026",
+      "observacion": "Probabilidad de ventisca",
+      "zonas": "Atacama (Cordillera)",
+      "titulo": "Nevadas Normales a Moderadas en cordillera de la región de Atacama",
+      "icono": "❄️",
       "color": "#fbbf24",
       "regiones": [
-        "Antofagasta"
+        "Atacama"
+      ]
+    },
+    {
+      "id": 6113,
+      "tipo": "Aviso",
+      "codigo": "A667/2026",
+      "emision": "Martes 8 de diciembre del 2026 a las 12:54 hrs.",
+      "fenomeno": "Tormentas Eléctricas",
+      "condicion": "Vaguada en altura",
+      "desde": "la tarde del jueves 10 de diciembre del 2026",
+      "hasta": "la noche del sábado 12 de diciembre del 2026",
+      "observacion": "Asociadas con Chubascos aislados",
+      "zonas": "Atacama (Precordillera, Cordillera)",
+      "titulo": "Probables Tormentas Eléctricas en zonas de la región de Atacama",
+      "icono": "⚡",
+      "color": "#fbbf24",
+      "regiones": [
+        "Atacama"
       ]
     },
     {
@@ -94,6 +98,74 @@
         "Metropolitana",
         "O'Higgins",
         "Valparaíso"
+      ]
+    },
+    {
+      "id": 6111,
+      "tipo": "Aviso",
+      "codigo": "A666/2026",
+      "emision": "Lunes 7 de diciembre del 2026 a las 15:25 hrs.",
+      "fenomeno": "Altas Temperaturas",
+      "condicion": "Predominio de alta presión",
+      "desde": "la mañana del martes 08 de diciembre del 2026",
+      "hasta": "la noche del jueves 10 de diciembre del 2026",
+      "observacion": "",
+      "zonas": "Antofagasta (Litoral, Pampa)",
+      "titulo": "Altas Temperaturas en zonas de la región de Antofagasta",
+      "icono": "⚠️",
+      "color": "#fbbf24",
+      "regiones": [
+        "Antofagasta"
+      ]
+    },
+    {
+      "id": 6110,
+      "tipo": "Aviso",
+      "codigo": "A665/2026",
+      "emision": "Lunes 7 de diciembre del 2026 a las 13:42 hrs.",
+      "fenomeno": "Viento",
+      "condicion": "Sistema frontal",
+      "desde": "la mañana del martes 08 de diciembre del 2026",
+      "hasta": "la tarde del martes 08 de diciembre del 2026",
+      "observacion": "",
+      "zonas": "Isla de Pascua",
+      "titulo": "Viento Normal a Moderado en Isla de Pascua",
+      "icono": "💨",
+      "color": "#fbbf24",
+      "regiones": []
+    },
+    {
+      "id": 6109,
+      "tipo": "Alerta",
+      "codigo": "AA207-1/2026",
+      "emision": "Lunes 7 de diciembre del 2026 a las 13:42 hrs.",
+      "fenomeno": "Precipitaciones",
+      "condicion": "Sistema frontal",
+      "desde": "la madrugada del martes 08 de diciembre del 2026",
+      "hasta": "la noche del martes 08 de diciembre del 2026",
+      "observacion": "",
+      "zonas": "Isla de Pascua",
+      "titulo": "Precipitaciones Moderadas a Fuertes en Isla de Pascua",
+      "icono": "🌧️",
+      "color": "#f97316",
+      "regiones": []
+    },
+    {
+      "id": 6108,
+      "tipo": "Aviso",
+      "codigo": "A664/2026",
+      "emision": "Lunes 7 de diciembre del 2026 a las 09:13 hrs.",
+      "fenomeno": "Tormentas Eléctricas",
+      "condicion": "Inestabilidad atmosférica",
+      "desde": "la tarde del martes 08 de diciembre del 2026",
+      "hasta": "la tarde del miércoles 09 de diciembre del 2026",
+      "observacion": "",
+      "zonas": "Magallanes (Cordillera Austral Norte, Insular Norte, Pampa Patagonica Norte)",
+      "titulo": "Probables Tormentas Eléctricas en zonas de la región de Magallanes",
+      "icono": "⚡",
+      "color": "#fbbf24",
+      "regiones": [
+        "Magallanes"
       ]
     }
   ]
