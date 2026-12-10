@@ -7,8 +7,10 @@
   "assets": {
     "directory": "./dist",
     "binding": "ASSETS",
-    "run_worker_first": ["/data/*", "/api/*", "/health"]
+    "run_worker_first": ["/data/*", "/api/*", "/health", "/marca/*"]
   },
   // Tiles OpenWeatherMap y NASA FIRMS: los sirve el Worker owm-proxy (ver wrangler.owm-proxy.toml)
-  "services": [{ "binding": "OWM_PROXY", "service": "owm-proxy" }]
+  "services": [{ "binding": "OWM_PROXY", "service": "owm-proxy" }],
+  // Logo ESMAX (fuera del repositorio público): wrangler kv key put esmax.png --path=… --binding MARCA --remote
+  "kv_namespaces": [{ "binding": "MARCA", "id": "afced5da829e470c838e825d19ccddc0" }]
 }
