@@ -1,8 +1,9 @@
 name: Actualizar datos y publicar
 
-# Reemplaza al servidor: actualiza los datos, los deja en la rama "datos" (de ahí los lee el
-# sitio en Cloudflare, https://puntos-criticos.gesstiapp.workers.dev) y publica el respaldo en GitHub Pages.
-# Requiere Settings → Pages → Source: "GitHub Actions" y los secretos del repo
+# Reemplaza al servidor: actualiza los datos y los deja en la rama "datos" (de ahí los lee el
+# sitio en Cloudflare, https://puntos-criticos.gesstiapp.workers.dev, protegido con Cloudflare Access).
+# Ya no se publica una copia del sitio en GitHub Pages (lleva la marca ESMAX y es de uso interno).
+# Requiere los secretos del repo
 # OPENWEATHER_API_KEY (pronóstico), FIRMS_MAP_KEY (incendios NASA FIRMS) y,
 # opcional, VITE_MAPTILER_KEY (mapas base).
 on:
@@ -15,15 +16,14 @@ on:
 
 permissions:
   contents: write # guardar en el repo los datos SENAPRED cuando cambian
-  pages: write
-  id-token: write
 
 concurrency:
   group: pages
   cancel-in-progress: false
 
 env:
-  SITIO: https://puntos-criticos.gesstiapp.workers.dev
+  # Última copia publicada de los datos (el sitio pide ingreso, así que se lee la rama directamente)
+  DATOS: https://raw.githubusercontent.com/robinson21/puntos-criticos-chile/datos
 
 jobs:
   build:
@@ -97,7 +97,7 @@ jobs:
         if: steps.alertas.outcome == 'failure' || steps.pronostico.outcome == 'failure' || steps.incendios.outcome == 'failure' || steps.pronostico_lluvia.outcome == 'failure'
         run: |
           recuperar() {
-            curl -fsSL "$SITIO/data/$1" -o "/tmp/$1" && python3 -m json.tool "/tmp/$1" > /dev/null \
+            curl -fsSL "$DATOS/$1" -o "/tmp/$1" && python3 -m json.tool "/tmp/$1" > /dev/null \
               && mv "/tmp/$1" "public/data/$1" && echo "Usando $1 publicado" \
               || echo "Sin copia publicada de $1; se usa la del repo"
           }
@@ -117,24 +117,3 @@ jobs:
           git -c user.name="github-actions[bot]" -c user.email="41898282+github-actions[bot]@users.noreply.github.com" \
             commit -qm "datos $(date -u +%Y-%m-%dT%H:%MZ)"
           git push -qf "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}.git" datos
-
-      - run: npm ci
-      - name: Compilar (respaldo GitHub Pages)
-        env:
-          VITE_MAPTILER_KEY: ${{ secrets.VITE_MAPTILER_KEY }}
-          VITE_BASE: /puntos-criticos-chile/
-          VITE_TILE_PROXY: https://puntos-criticos.gesstiapp.workers.dev
-        run: npm run build
-      - uses: actions/upload-pages-artifact@v3
-        with:
-          path: dist
-
-  deploy:
-    needs: build
-    runs-on: ubuntu-latest
-    environment:
-      name: github-pages
-      url: ${{ steps.deployment.outputs.page_url }}
-    steps:
-      - id: deployment
-        uses: actions/deploy-pages@v4

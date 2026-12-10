@@ -80,9 +80,11 @@ function Dashboard() {
       <EstacionesProvider>
       <div className="wrap">
         <header>
-          <div>
-            <p className="eyebrow">🇨🇱 Chile · Temporada Invierno 2026</p>
-            <h1>Puntos Críticos <em>Chile</em></h1>
+          <div className="marca">
+            <img className="marca-logo" src="/marca/esmax.png" alt="ESMAX" width="135" height="41"
+              onError={e => { e.currentTarget.style.display = 'none'; }} />
+            <p className="eyebrow">Chile · Temporada Invierno 2026</p>
+            <h1>Punto de Control de Alertas Externas <em>ESMAX</em></h1>
             <p className="subtitle">
               {metadata
                 ? `Diagnóstico nacional de los ${metadata.total.toLocaleString('es-CL')} puntos críticos reportados a SENAPRED. Selecciona una región para explorar sus datos.`
@@ -128,8 +130,8 @@ function Dashboard() {
         <Alertas />
 
         <footer>
-          <span>Puntos Críticos Chile · GesstIA</span>
-          <span>Datos: SENAPRED</span>
+          <span>Punto de Control de Alertas Externas ESMAX · uso interno</span>
+          <span>Datos: SENAPRED, DMC, NASA FIRMS</span>
           <span>v1.0 — {new Date().getFullYear()}</span>
         </footer>
       </div>
