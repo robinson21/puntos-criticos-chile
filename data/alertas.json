@@ -1,29 +1,175 @@
 {
-  "actualizado": "2026-12-09T19:01:05.027962",
+  "actualizado": "2026-12-10T00:00:37.667400",
   "totales": {
-    "avisos": 13,
+    "avisos": 12,
     "alertas": 0,
     "alarmas": 0,
-    "total": 13
+    "total": 12
   },
   "alertas": [
     {
-      "id": 6124,
+      "id": 6111,
       "tipo": "Aviso",
-      "codigo": "A676/2026",
-      "emision": "Miércoles 9 de diciembre del 2026 a las 12:49 hrs.",
+      "codigo": "A666/2026",
+      "emision": "Lunes 7 de diciembre del 2026 a las 15:25 hrs.",
+      "fenomeno": "Altas Temperaturas",
+      "condicion": "Predominio de alta presión",
+      "desde": "la mañana del martes 08 de diciembre del 2026",
+      "hasta": "la noche del jueves 10 de diciembre del 2026",
+      "observacion": "",
+      "zonas": "Antofagasta (Litoral, Pampa)",
+      "titulo": "Altas Temperaturas en zonas de la región de Antofagasta",
+      "icono": "⚠️",
+      "color": "#fbbf24",
+      "regiones": [
+        "Antofagasta"
+      ]
+    },
+    {
+      "id": 6113,
+      "tipo": "Aviso",
+      "codigo": "A667/2026",
+      "emision": "Martes 8 de diciembre del 2026 a las 12:54 hrs.",
+      "fenomeno": "Tormentas Eléctricas",
+      "condicion": "Vaguada en altura",
+      "desde": "la tarde del jueves 10 de diciembre del 2026",
+      "hasta": "la noche del sábado 12 de diciembre del 2026",
+      "observacion": "Asociadas con Chubascos aislados",
+      "zonas": "Atacama (Precordillera, Cordillera)",
+      "titulo": "Probables Tormentas Eléctricas en zonas de la región de Atacama",
+      "icono": "⚡",
+      "color": "#fbbf24",
+      "regiones": [
+        "Atacama"
+      ]
+    },
+    {
+      "id": 6114,
+      "tipo": "Aviso",
+      "codigo": "A668/2026",
+      "emision": "Martes 8 de diciembre del 2026 a las 13:03 hrs.",
+      "fenomeno": "Nevadas",
+      "condicion": "Vaguada en altura",
+      "desde": "la mañana del viernes 11 de diciembre del 2026",
+      "hasta": "la mañana del sábado 12 de diciembre del 2026",
+      "observacion": "Probabilidad de ventisca",
+      "zonas": "Atacama (Cordillera)",
+      "titulo": "Nevadas Normales a Moderadas en cordillera de la región de Atacama",
+      "icono": "❄️",
+      "color": "#fbbf24",
+      "regiones": [
+        "Atacama"
+      ]
+    },
+    {
+      "id": 6115,
+      "tipo": "Aviso",
+      "codigo": "A669/2026",
+      "emision": "Martes 8 de diciembre del 2026 a las 14:19 hrs.",
       "fenomeno": "Precipitaciones",
       "condicion": "Sistema frontal",
-      "desde": "la madrugada del sábado 12 de diciembre del 2026",
-      "hasta": "la noche del sábado 12 de diciembre del 2026",
+      "desde": "la noche del jueves 10 de diciembre del 2026",
+      "hasta": "la noche del viernes 11 de diciembre del 2026",
       "observacion": "",
-      "zonas": "Maule (Precordillera) | &Ntilde;uble (Precordillera) | Biobío (Precordillera)",
-      "titulo": "Precipitaciones Normales a Moderadas en precordillera de las regiones del Maule, &Ntilde;uble y Biobío",
+      "zonas": "Isla de Pascua",
+      "titulo": "Precipitaciones Normales a Moderadas en Isla de Pascua",
       "icono": "🌧️",
+      "color": "#fbbf24",
+      "regiones": []
+    },
+    {
+      "id": 6118,
+      "tipo": "Aviso",
+      "codigo": "A664-1/2026",
+      "emision": "Miércoles 9 de diciembre del 2026 a las 09:09 hrs.",
+      "fenomeno": "Tormentas Eléctricas",
+      "condicion": "Inestabilidad atmosférica",
+      "desde": "la mañana del miércoles 09 de diciembre del 2026",
+      "hasta": "la tarde del jueves 10 de diciembre del 2026",
+      "observacion": "",
+      "zonas": "Magallanes (Cordillera Austral Norte, Insular Norte, Pampa Patagonica Norte)",
+      "titulo": "Probables Tormentas Eléctricas en zonas de la región de Magallanes",
+      "icono": "⚡",
+      "color": "#fbbf24",
+      "regiones": [
+        "Magallanes"
+      ]
+    },
+    {
+      "id": 6119,
+      "tipo": "Aviso",
+      "codigo": "A671/2026",
+      "emision": "Miércoles 9 de diciembre del 2026 a las 11:53 hrs.",
+      "fenomeno": "Viento",
+      "condicion": "Corriente en chorro",
+      "desde": "la tarde del miércoles 09 de diciembre del 2026",
+      "hasta": "la noche del sábado 12 de diciembre del 2026",
+      "observacion": "Probabilidad de ventisca",
+      "zonas": "Antofagasta (Cordillera Costa, Cordillera) | Atacama (Cordillera)",
+      "titulo": "Viento Normal a Moderado en zonas de las regiones de Antofagasta y Atacama",
+      "icono": "💨",
+      "color": "#fbbf24",
+      "regiones": [
+        "Antofagasta",
+        "Atacama"
+      ]
+    },
+    {
+      "id": 6120,
+      "tipo": "Aviso",
+      "codigo": "A672/2026",
+      "emision": "Miércoles 9 de diciembre del 2026 a las 12:37 hrs.",
+      "fenomeno": "Precipitaciones",
+      "condicion": "Sistema frontal",
+      "desde": "la madrugada del viernes 11 de diciembre del 2026",
+      "hasta": "la noche del viernes 11 de diciembre del 2026",
+      "observacion": "",
+      "zonas": "Archipielago Juan Fernández",
+      "titulo": "Precipitaciones Normales a Moderadas en Archipielago Juan Fernández",
+      "icono": "🌧️",
+      "color": "#fbbf24",
+      "regiones": [
+        "Archipiélago Juan Fernández"
+      ]
+    },
+    {
+      "id": 6121,
+      "tipo": "Aviso",
+      "codigo": "A673/2026",
+      "emision": "Miércoles 9 de diciembre del 2026 a las 12:38 hrs.",
+      "fenomeno": "Viento",
+      "condicion": "Sistema frontal",
+      "desde": "la mañana del viernes 11 de diciembre del 2026",
+      "hasta": "la noche del viernes 11 de diciembre del 2026",
+      "observacion": "",
+      "zonas": "Archipielago Juan Fernández",
+      "titulo": "Viento Normal a Moderado en Archipielago Juan Fernández",
+      "icono": "💨",
+      "color": "#fbbf24",
+      "regiones": [
+        "Archipiélago Juan Fernández"
+      ]
+    },
+    {
+      "id": 6122,
+      "tipo": "Aviso",
+      "codigo": "A674/2026",
+      "emision": "Miércoles 9 de diciembre del 2026 a las 12:43 hrs.",
+      "fenomeno": "Viento",
+      "condicion": "Sistema frontal",
+      "desde": "la madrugada del sábado 12 de diciembre del 2026",
+      "hasta": "la noche del domingo 13 de diciembre del 2026",
+      "observacion": "",
+      "zonas": "Valparaíso (Litoral, Cordillera Costa, Precordillera y valles precordilleranos, Cordillera) | Metropolitana (Cordillera Costa, Valle, Precordillera, Cordillera) | O'Higgins (Litoral, Cordillera Costa, Valle, Precordillera, Cordillera) | Maule (Litoral, Cordillera Costa, Valle, Precordillera, Cordillera) | &Ntilde;uble (Litoral, Cordillera Costa, Valle, Precordillera, Cordillera) | Biobío (Litoral, Cordillera Costa, Valle, Precordillera, Cordillera)",
+      "titulo": "Viento Normal a Moderado en zonas desde la región de Valparaíso a la región del Biobío",
+      "icono": "💨",
       "color": "#fbbf24",
       "regiones": [
         "Biobío",
         "Maule",
+        "Metropolitana",
+        "O'Higgins",
+        "Valparaíso",
         "Ñuble"
       ]
     },
@@ -52,210 +198,43 @@
       ]
     },
     {
-      "id": 6122,
+      "id": 6124,
       "tipo": "Aviso",
-      "codigo": "A674/2026",
-      "emision": "Miércoles 9 de diciembre del 2026 a las 12:43 hrs.",
-      "fenomeno": "Viento",
+      "codigo": "A676/2026",
+      "emision": "Miércoles 9 de diciembre del 2026 a las 12:49 hrs.",
+      "fenomeno": "Precipitaciones",
       "condicion": "Sistema frontal",
       "desde": "la madrugada del sábado 12 de diciembre del 2026",
-      "hasta": "la noche del domingo 13 de diciembre del 2026",
+      "hasta": "la noche del sábado 12 de diciembre del 2026",
       "observacion": "",
-      "zonas": "Valparaíso (Litoral, Cordillera Costa, Precordillera y valles precordilleranos, Cordillera) | Metropolitana (Cordillera Costa, Valle, Precordillera, Cordillera) | O'Higgins (Litoral, Cordillera Costa, Valle, Precordillera, Cordillera) | Maule (Litoral, Cordillera Costa, Valle, Precordillera, Cordillera) | &Ntilde;uble (Litoral, Cordillera Costa, Valle, Precordillera, Cordillera) | Biobío (Litoral, Cordillera Costa, Valle, Precordillera, Cordillera)",
-      "titulo": "Viento Normal a Moderado en zonas desde la región de Valparaíso a la región del Biobío",
-      "icono": "💨",
+      "zonas": "Maule (Precordillera) | &Ntilde;uble (Precordillera) | Biobío (Precordillera)",
+      "titulo": "Precipitaciones Normales a Moderadas en precordillera de las regiones del Maule, &Ntilde;uble y Biobío",
+      "icono": "🌧️",
       "color": "#fbbf24",
       "regiones": [
         "Biobío",
         "Maule",
-        "Metropolitana",
-        "O'Higgins",
-        "Valparaíso",
         "Ñuble"
       ]
     },
     {
-      "id": 6121,
+      "id": 6125,
       "tipo": "Aviso",
-      "codigo": "A673/2026",
-      "emision": "Miércoles 9 de diciembre del 2026 a las 12:38 hrs.",
-      "fenomeno": "Viento",
-      "condicion": "Sistema frontal",
-      "desde": "la mañana del viernes 11 de diciembre del 2026",
-      "hasta": "la noche del viernes 11 de diciembre del 2026",
-      "observacion": "",
-      "zonas": "Archipielago Juan Fernández",
-      "titulo": "Viento Normal a Moderado en Archipielago Juan Fernández",
-      "icono": "💨",
-      "color": "#fbbf24",
-      "regiones": [
-        "Archipiélago Juan Fernández"
-      ]
-    },
-    {
-      "id": 6120,
-      "tipo": "Aviso",
-      "codigo": "A672/2026",
-      "emision": "Miércoles 9 de diciembre del 2026 a las 12:37 hrs.",
-      "fenomeno": "Precipitaciones",
-      "condicion": "Sistema frontal",
-      "desde": "la madrugada del viernes 11 de diciembre del 2026",
-      "hasta": "la noche del viernes 11 de diciembre del 2026",
-      "observacion": "",
-      "zonas": "Archipielago Juan Fernández",
-      "titulo": "Precipitaciones Normales a Moderadas en Archipielago Juan Fernández",
-      "icono": "🌧️",
-      "color": "#fbbf24",
-      "regiones": [
-        "Archipiélago Juan Fernández"
-      ]
-    },
-    {
-      "id": 6119,
-      "tipo": "Aviso",
-      "codigo": "A671/2026",
-      "emision": "Miércoles 9 de diciembre del 2026 a las 11:53 hrs.",
-      "fenomeno": "Viento",
-      "condicion": "Corriente en chorro",
-      "desde": "la tarde del miércoles 09 de diciembre del 2026",
-      "hasta": "la noche del sábado 12 de diciembre del 2026",
-      "observacion": "Probabilidad de ventisca",
-      "zonas": "Antofagasta (Cordillera Costa, Cordillera) | Atacama (Cordillera)",
-      "titulo": "Viento Normal a Moderado en zonas de las regiones de Antofagasta y Atacama",
-      "icono": "💨",
-      "color": "#fbbf24",
-      "regiones": [
-        "Antofagasta",
-        "Atacama"
-      ]
-    },
-    {
-      "id": 6118,
-      "tipo": "Aviso",
-      "codigo": "A664-1/2026",
-      "emision": "Miércoles 9 de diciembre del 2026 a las 09:09 hrs.",
+      "codigo": "A677/2026",
+      "emision": "Miércoles 9 de diciembre del 2026 a las 16:47 hrs.",
       "fenomeno": "Tormentas Eléctricas",
-      "condicion": "Inestabilidad atmosférica",
-      "desde": "la mañana del miércoles 09 de diciembre del 2026",
+      "condicion": "Inestabilidad post frontal",
+      "desde": "la mañana del jueves 10 de diciembre del 2026",
       "hasta": "la tarde del jueves 10 de diciembre del 2026",
       "observacion": "",
-      "zonas": "Magallanes (Cordillera Austral Norte, Insular Norte, Pampa Patagonica Norte)",
-      "titulo": "Probables Tormentas Eléctricas en zonas de la región de Magallanes",
-      "icono": "⚡",
-      "color": "#fbbf24",
-      "regiones": [
-        "Magallanes"
-      ]
-    },
-    {
-      "id": 6117,
-      "tipo": "Aviso",
-      "codigo": "A661-2/2026",
-      "emision": "Martes 8 de diciembre del 2026 a las 16:48 hrs.",
-      "fenomeno": "Tormentas Eléctricas",
-      "condicion": "Inestabilidad atmosférica",
-      "desde": "la tarde del martes 08 de diciembre del 2026",
-      "hasta": "la noche del miércoles 09 de diciembre del 2026",
-      "observacion": "Asociadas con Chubascos aislados",
-      "zonas": "Coquimbo (Cordillera) | Valparaíso (Cordillera) | Metropolitana (Cordillera) | O'Higgins (Cordillera)",
-      "titulo": "Probables Tormentas Eléctricas en cordillera desde la región de Coquimbo a la región de O'Higgins",
-      "icono": "⚡",
-      "color": "#fbbf24",
-      "regiones": [
-        "Coquimbo",
-        "Metropolitana",
-        "O'Higgins",
-        "Valparaíso"
-      ]
-    },
-    {
-      "id": 6116,
-      "tipo": "Aviso",
-      "codigo": "A670/2026",
-      "emision": "Martes 8 de diciembre del 2026 a las 14:46 hrs.",
-      "fenomeno": "Tormentas Eléctricas",
-      "condicion": "Inestabilidad atmosférica",
-      "desde": "la mañana del miércoles 09 de diciembre del 2026",
-      "hasta": "la tarde del miércoles 09 de diciembre del 2026",
-      "observacion": "",
-      "zonas": "La Araucanía (Cordillera) | Los Lagos (Litoral Interior) | Aysén (Litoral Interior Norte, Cordillera Austral Norte, Cordillera Austral Sur, Patagonia Subandina Sur)",
-      "titulo": "Probables Tormentas Eléctricas en zonas de las regiones de La Araucanía, Los Lagos y Aysén",
+      "zonas": "Los Ríos (Valle, Precordillera) | Los Lagos (Chiloé, Litoral Interior) | Aysén (Cordillera Austral Norte, Patagonia Subandina Norte, Cordillera Austral Sur, Patagonia Subandina Sur)",
+      "titulo": "Probables Tormentas Eléctricas en zonas de las regiones de Los Ríos, Los Lagos y Aysén",
       "icono": "⚡",
       "color": "#fbbf24",
       "regiones": [
         "Aysén",
-        "La Araucanía",
-        "Los Lagos"
-      ]
-    },
-    {
-      "id": 6115,
-      "tipo": "Aviso",
-      "codigo": "A669/2026",
-      "emision": "Martes 8 de diciembre del 2026 a las 14:19 hrs.",
-      "fenomeno": "Precipitaciones",
-      "condicion": "Sistema frontal",
-      "desde": "la noche del jueves 10 de diciembre del 2026",
-      "hasta": "la noche del viernes 11 de diciembre del 2026",
-      "observacion": "",
-      "zonas": "Isla de Pascua",
-      "titulo": "Precipitaciones Normales a Moderadas en Isla de Pascua",
-      "icono": "🌧️",
-      "color": "#fbbf24",
-      "regiones": []
-    },
-    {
-      "id": 6114,
-      "tipo": "Aviso",
-      "codigo": "A668/2026",
-      "emision": "Martes 8 de diciembre del 2026 a las 13:03 hrs.",
-      "fenomeno": "Nevadas",
-      "condicion": "Vaguada en altura",
-      "desde": "la mañana del viernes 11 de diciembre del 2026",
-      "hasta": "la mañana del sábado 12 de diciembre del 2026",
-      "observacion": "Probabilidad de ventisca",
-      "zonas": "Atacama (Cordillera)",
-      "titulo": "Nevadas Normales a Moderadas en cordillera de la región de Atacama",
-      "icono": "❄️",
-      "color": "#fbbf24",
-      "regiones": [
-        "Atacama"
-      ]
-    },
-    {
-      "id": 6113,
-      "tipo": "Aviso",
-      "codigo": "A667/2026",
-      "emision": "Martes 8 de diciembre del 2026 a las 12:54 hrs.",
-      "fenomeno": "Tormentas Eléctricas",
-      "condicion": "Vaguada en altura",
-      "desde": "la tarde del jueves 10 de diciembre del 2026",
-      "hasta": "la noche del sábado 12 de diciembre del 2026",
-      "observacion": "Asociadas con Chubascos aislados",
-      "zonas": "Atacama (Precordillera, Cordillera)",
-      "titulo": "Probables Tormentas Eléctricas en zonas de la región de Atacama",
-      "icono": "⚡",
-      "color": "#fbbf24",
-      "regiones": [
-        "Atacama"
-      ]
-    },
-    {
-      "id": 6111,
-      "tipo": "Aviso",
-      "codigo": "A666/2026",
-      "emision": "Lunes 7 de diciembre del 2026 a las 15:25 hrs.",
-      "fenomeno": "Altas Temperaturas",
-      "condicion": "Predominio de alta presión",
-      "desde": "la mañana del martes 08 de diciembre del 2026",
-      "hasta": "la noche del jueves 10 de diciembre del 2026",
-      "observacion": "",
-      "zonas": "Antofagasta (Litoral, Pampa)",
-      "titulo": "Altas Temperaturas en zonas de la región de Antofagasta",
-      "icono": "⚠️",
-      "color": "#fbbf24",
-      "regiones": [
-        "Antofagasta"
+        "Los Lagos",
+        "Los Ríos"
       ]
     }
   ]
