@@ -1,12 +1,34 @@
 {
-  "actualizado": "2026-12-10T19:01:18.070407",
+  "actualizado": "2026-12-11T00:00:43.972789",
   "totales": {
-    "avisos": 14,
+    "avisos": 13,
     "alertas": 1,
     "alarmas": 0,
-    "total": 15
+    "total": 14
   },
   "alertas": [
+    {
+      "id": 6132,
+      "tipo": "Aviso",
+      "codigo": "A680/2026",
+      "emision": "Jueves 10 de diciembre del 2026 a las 17:50 hrs.",
+      "fenomeno": "Nubes Convectivas Tornádicas",
+      "condicion": "Inestabilidad atmosférica",
+      "desde": "la mañana del sábado 12 de diciembre del 2026",
+      "hasta": "la noche del sábado 12 de diciembre del 2026",
+      "observacion": "Probabilidad de intensos vientos locales arrachados y tornádicos",
+      "zonas": "&Ntilde;uble (Cordillera Costa, Valle) | Biobío (Cordillera Costa, Valle) | La Araucanía (Cordillera Costa, Valle) | Los Ríos (Cordillera Costa, Valle) | Los Lagos (Cordillera Costa, Valle)",
+      "titulo": "Probable desarrollo de Nubes Convectivas con características tornádicas en zonas desde la región de &Ntilde;uble a la región de Los Lagos",
+      "icono": "⚠️",
+      "color": "#fbbf24",
+      "regiones": [
+        "Biobío",
+        "La Araucanía",
+        "Los Lagos",
+        "Los Ríos",
+        "Ñuble"
+      ]
+    },
     {
       "id": 6131,
       "tipo": "Aviso",
@@ -259,26 +281,6 @@
       ]
     },
     {
-      "id": 6125,
-      "tipo": "Aviso",
-      "codigo": "A677/2026",
-      "emision": "Miércoles 9 de diciembre del 2026 a las 16:47 hrs.",
-      "fenomeno": "Tormentas Eléctricas",
-      "condicion": "Inestabilidad post frontal",
-      "desde": "la mañana del jueves 10 de diciembre del 2026",
-      "hasta": "la tarde del jueves 10 de diciembre del 2026",
-      "observacion": "",
-      "zonas": "Los Ríos (Valle, Precordillera) | Los Lagos (Chiloé, Litoral Interior) | Aysén (Cordillera Austral Norte, Patagonia Subandina Norte, Cordillera Austral Sur, Patagonia Subandina Sur)",
-      "titulo": "Probables Tormentas Eléctricas en zonas de las regiones de Los Ríos, Los Lagos y Aysén",
-      "icono": "⚡",
-      "color": "#fbbf24",
-      "regiones": [
-        "Aysén",
-        "Los Lagos",
-        "Los Ríos"
-      ]
-    },
-    {
       "id": 6123,
       "tipo": "Aviso",
       "codigo": "A675/2026",
@@ -407,24 +409,6 @@
       "color": "#fbbf24",
       "regiones": [
         "Atacama"
-      ]
-    },
-    {
-      "id": 6111,
-      "tipo": "Aviso",
-      "codigo": "A666/2026",
-      "emision": "Lunes 7 de diciembre del 2026 a las 15:25 hrs.",
-      "fenomeno": "Altas Temperaturas",
-      "condicion": "Predominio de alta presión",
-      "desde": "la mañana del martes 08 de diciembre del 2026",
-      "hasta": "la noche del jueves 10 de diciembre del 2026",
-      "observacion": "",
-      "zonas": "Antofagasta (Litoral, Pampa)",
-      "titulo": "Altas Temperaturas en zonas de la región de Antofagasta",
-      "icono": "⚠️",
-      "color": "#fbbf24",
-      "regiones": [
-        "Antofagasta"
       ]
     }
   ]
