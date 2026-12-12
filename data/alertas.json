@@ -1,22 +1,70 @@
 {
-  "actualizado": "2026-12-12T12:01:10.798356",
+  "actualizado": "2026-12-12T18:01:13.071313",
   "totales": {
-    "avisos": 10,
+    "avisos": 11,
     "alertas": 1,
     "alarmas": 0,
-    "total": 11
+    "total": 12
   },
   "alertas": [
     {
-      "id": 6113,
+      "id": 6144,
       "tipo": "Aviso",
-      "codigo": "A667/2026",
-      "emision": "Martes 8 de diciembre del 2026 a las 12:54 hrs.",
+      "codigo": "A671-1/2026",
+      "emision": "Sábado 12 de diciembre del 2026 a las 12:54 hrs.",
+      "fenomeno": "Viento",
+      "condicion": "Corriente en chorro",
+      "desde": "la tarde del sábado 12 de diciembre del 2026",
+      "hasta": "la noche del lunes 14 de diciembre del 2026",
+      "observacion": "Probabilidad de ventisca",
+      "zonas": "Tarapacá (Cordillera) | Antofagasta (Cordillera Costa, Cordillera) | Atacama (Cordillera)",
+      "titulo": "Viento Normal a Moderado en zonas de las regiones de Tarapacá, Antofagasta y Atacama",
+      "icono": "💨",
+      "color": "#fbbf24",
+      "regiones": [
+        "Antofagasta",
+        "Atacama",
+        "Tarapacá"
+      ]
+    },
+    {
+      "id": 6143,
+      "tipo": "Aviso",
+      "codigo": "A675-4/2026",
+      "emision": "Sábado 12 de diciembre del 2026 a las 11:54 hrs.",
+      "fenomeno": "Tormentas Eléctricas",
+      "condicion": "Sistema frontal aproxima la zona",
+      "desde": "la mañana del sábado 12 de diciembre del 2026",
+      "hasta": "la noche del domingo 13 de diciembre del 2026",
+      "observacion": "Probabilidad de granizos y fuertes rachas de vientos locales",
+      "zonas": "Coquimbo (Precordillera y valles precordilleranos, Cordillera) | Valparaíso (Litoral, Cordillera Costa, Precordillera y valles precordilleranos, Cordillera) | Metropolitana (Cordillera Costa, Valle, Precordillera, Cordillera) | O'Higgins (Litoral, Cordillera Costa, Valle, Precordillera, Cordillera) | Maule (Litoral, Cordillera Costa, Valle, Precordillera, Cordillera) | &Ntilde;uble (Litoral, Cordillera Costa, Valle, Precordillera, Cordillera) | Biobío (Litoral, Cordillera Costa, Valle, Precordillera, Cordillera) | La Araucanía (Litoral, Cordillera Costa, Valle, Precordillera, Cordillera) | Los Ríos (Litoral, Cordillera Costa, Valle, Precordillera, Cordillera) | Los Lagos (Litoral, Cordillera Costa, Valle, Precordillera, Cordillera, Chiloé, Litoral Interior, Cordillera Austral, Patagonia Subandina) | Aysén (Cordillera Austral Norte, Patagonia Subandina Norte)",
+      "titulo": "Probables Tormentas Eléctricas en zonas desde la región de Coquimbo a la región de Aysén",
+      "icono": "⚡",
+      "color": "#fbbf24",
+      "regiones": [
+        "Aysén",
+        "Biobío",
+        "Coquimbo",
+        "La Araucanía",
+        "Los Lagos",
+        "Los Ríos",
+        "Maule",
+        "Metropolitana",
+        "O'Higgins",
+        "Valparaíso",
+        "Ñuble"
+      ]
+    },
+    {
+      "id": 6142,
+      "tipo": "Aviso",
+      "codigo": "A682/2026",
+      "emision": "Sábado 12 de diciembre del 2026 a las 11:49 hrs.",
       "fenomeno": "Tormentas Eléctricas",
       "condicion": "Vaguada en altura",
-      "desde": "la tarde del jueves 10 de diciembre del 2026",
-      "hasta": "la noche del sábado 12 de diciembre del 2026",
-      "observacion": "Asociadas con Chubascos aislados",
+      "desde": "la mañana del lunes 14 de diciembre del 2026",
+      "hasta": "la noche del lunes 14 de diciembre del 2026",
+      "observacion": "",
       "zonas": "Atacama (Precordillera, Cordillera)",
       "titulo": "Probables Tormentas Eléctricas en zonas de la región de Atacama",
       "icono": "⚡",
@@ -26,61 +74,339 @@
       ]
     },
     {
-      "id": 6114,
+      "id": 6141,
       "tipo": "Aviso",
-      "codigo": "A668/2026",
-      "emision": "Martes 8 de diciembre del 2026 a las 13:03 hrs.",
-      "fenomeno": "Nevadas",
+      "codigo": "A681/2026",
+      "emision": "Sábado 12 de diciembre del 2026 a las 11:49 hrs.",
+      "fenomeno": "Tormentas Eléctricas",
       "condicion": "Vaguada en altura",
-      "desde": "la mañana del viernes 11 de diciembre del 2026",
-      "hasta": "la mañana del sábado 12 de diciembre del 2026",
-      "observacion": "Probabilidad de ventisca",
-      "zonas": "Atacama (Cordillera)",
-      "titulo": "Nevadas Normales a Moderadas en cordillera de la región de Atacama",
-      "icono": "❄️",
+      "desde": "la mañana del lunes 14 de diciembre del 2026",
+      "hasta": "la noche del lunes 14 de diciembre del 2026",
+      "observacion": "",
+      "zonas": "Tramo sur de Región de Antofagasta",
+      "titulo": "Probables Tormentas Eléctricas en Tramo sur de Región de Antofagasta",
+      "icono": "⚡",
       "color": "#fbbf24",
+      "poligono": [
+        [
+          -25.3763,
+          -70.4471
+        ],
+        [
+          -25.2298,
+          -69.9994
+        ],
+        [
+          -25.0955,
+          -69.527
+        ],
+        [
+          -24.9811,
+          -69.0436
+        ],
+        [
+          -24.8864,
+          -68.8074
+        ],
+        [
+          -24.7768,
+          -68.5602
+        ],
+        [
+          -24.8815,
+          -68.5052
+        ],
+        [
+          -24.9412,
+          -68.4338
+        ],
+        [
+          -25.0159,
+          -68.4174
+        ],
+        [
+          -25.0657,
+          -68.3679
+        ],
+        [
+          -25.1105,
+          -68.3569
+        ],
+        [
+          -25.1304,
+          -68.4283
+        ],
+        [
+          -25.2298,
+          -68.5272
+        ],
+        [
+          -25.3043,
+          -68.5492
+        ],
+        [
+          -25.3093,
+          -68.6371
+        ],
+        [
+          -25.3887,
+          -68.736
+        ],
+        [
+          -25.3688,
+          -69.0161
+        ],
+        [
+          -25.4631,
+          -68.9996
+        ],
+        [
+          -25.5325,
+          -69.0271
+        ],
+        [
+          -25.592,
+          -69.082
+        ],
+        [
+          -25.6811,
+          -69.0656
+        ],
+        [
+          -25.79,
+          -69.093
+        ],
+        [
+          -25.8345,
+          -69.1809
+        ],
+        [
+          -25.8741,
+          -69.3622
+        ],
+        [
+          -25.8691,
+          -69.4666
+        ],
+        [
+          -25.9333,
+          -69.4995
+        ],
+        [
+          -25.9432,
+          -69.6204
+        ],
+        [
+          -25.9086,
+          -69.7852
+        ],
+        [
+          -25.9432,
+          -69.8621
+        ],
+        [
+          -25.9037,
+          -69.9609
+        ],
+        [
+          -25.9729,
+          -70.0763
+        ],
+        [
+          -25.9185,
+          -70.2301
+        ],
+        [
+          -25.9086,
+          -70.2686
+        ],
+        [
+          -25.9235,
+          -70.351
+        ],
+        [
+          -25.9482,
+          -70.4498
+        ],
+        [
+          -25.9877,
+          -70.5377
+        ],
+        [
+          -26.0124,
+          -70.5872
+        ],
+        [
+          -26.0617,
+          -70.6366
+        ],
+        [
+          -26.0025,
+          -70.6366
+        ],
+        [
+          -25.8988,
+          -70.686
+        ],
+        [
+          -25.8246,
+          -70.7245
+        ],
+        [
+          -25.7603,
+          -70.7025
+        ],
+        [
+          -25.6613,
+          -70.6805
+        ],
+        [
+          -25.5524,
+          -70.6366
+        ],
+        [
+          -25.5028,
+          -70.6146
+        ],
+        [
+          -25.4532,
+          -70.5157
+        ],
+        [
+          -25.4036,
+          -70.4828
+        ]
+      ],
+      "puntos_area": {
+        "ANTOFAGASTA": {
+          "Flujos de barro/detritos (Aluvión)": {
+            "n": 5,
+            "alto": 5,
+            "af": 0
+          },
+          "Activación de quebradas": {
+            "n": 4,
+            "alto": 0,
+            "af": 0
+          },
+          "Subsidencia/Licuefacción/Socavamiento/Erosión": {
+            "n": 1,
+            "alto": 0,
+            "af": 0
+          },
+          "Congelamiento de caminos": {
+            "n": 1,
+            "alto": 1,
+            "af": 0
+          }
+        }
+      },
       "regiones": [
-        "Atacama"
+        "Antofagasta"
       ]
     },
     {
-      "id": 6119,
+      "id": 6139,
       "tipo": "Aviso",
-      "codigo": "A671/2026",
-      "emision": "Miércoles 9 de diciembre del 2026 a las 11:53 hrs.",
+      "codigo": "A678-1/2026",
+      "emision": "Viernes 11 de diciembre del 2026 a las 14:03 hrs.",
       "fenomeno": "Viento",
-      "condicion": "Corriente en chorro",
-      "desde": "la tarde del miércoles 09 de diciembre del 2026",
-      "hasta": "la noche del sábado 12 de diciembre del 2026",
-      "observacion": "Probabilidad de ventisca",
-      "zonas": "Antofagasta (Cordillera Costa, Cordillera) | Atacama (Cordillera)",
-      "titulo": "Viento Normal a Moderado en zonas de las regiones de Antofagasta y Atacama",
+      "condicion": "Sistema frontal",
+      "desde": "la mañana del sábado 12 de diciembre del 2026",
+      "hasta": "la mañana del domingo 13 de diciembre del 2026",
+      "observacion": "",
+      "zonas": "La Araucanía (Litoral, Cordillera Costa, Valle) | Los Ríos (Litoral, Cordillera Costa) | Los Lagos (Litoral, Cordillera Costa)",
+      "titulo": "Viento Normal a Moderado en zonas de las regiones de La Araucanía, Los Ríos y Los Lagos",
       "icono": "💨",
       "color": "#fbbf24",
       "regiones": [
-        "Antofagasta",
-        "Atacama"
+        "La Araucanía",
+        "Los Lagos",
+        "Los Ríos"
       ]
     },
     {
-      "id": 6126,
+      "id": 6138,
       "tipo": "Aviso",
-      "codigo": "A676-1/2026",
-      "emision": "Jueves 10 de diciembre del 2026 a las 09:51 hrs.",
-      "fenomeno": "Precipitaciones",
+      "codigo": "A674-2/2026",
+      "emision": "Viernes 11 de diciembre del 2026 a las 11:30 hrs.",
+      "fenomeno": "Viento",
       "condicion": "Sistema frontal",
       "desde": "la madrugada del sábado 12 de diciembre del 2026",
-      "hasta": "la noche del sábado 12 de diciembre del 2026",
+      "hasta": "la mañana del lunes 14 de diciembre del 2026",
       "observacion": "",
-      "zonas": "Metropolitana (Valle, Precordillera) | O'Higgins (Valle, Precordillera) | Maule (Valle, Precordillera) | &Ntilde;uble (Precordillera) | Biobío (Precordillera)",
-      "titulo": "Precipitaciones Normales a Moderadas en zonas desde la región Metropolitana a la región del Biobío",
-      "icono": "🌧️",
+      "zonas": "Coquimbo (Cordillera) | Valparaíso (Litoral, Cordillera Costa, Precordillera y valles precordilleranos, Cordillera) | Metropolitana (Cordillera Costa, Valle, Precordillera, Cordillera) | O'Higgins (Litoral, Cordillera Costa, Valle, Precordillera, Cordillera) | Maule (Litoral, Cordillera Costa, Valle, Precordillera, Cordillera) | &Ntilde;uble (Valle, Precordillera, Cordillera) | Biobío (Valle, Precordillera, Cordillera)",
+      "titulo": "Viento Normal a Moderado en zonas desde la región de Coquimbo a la región del Biobío",
+      "icono": "💨",
       "color": "#fbbf24",
       "regiones": [
         "Biobío",
+        "Coquimbo",
         "Maule",
         "Metropolitana",
         "O'Higgins",
+        "Valparaíso",
+        "Ñuble"
+      ]
+    },
+    {
+      "id": 6134,
+      "tipo": "Aviso",
+      "codigo": "A664-3/2026",
+      "emision": "Viernes 11 de diciembre del 2026 a las 10:08 hrs.",
+      "fenomeno": "Tormentas Eléctricas",
+      "condicion": "Inestabilidad atmosférica",
+      "desde": "la mañana del viernes 11 de diciembre del 2026",
+      "hasta": "la tarde del sábado 12 de diciembre del 2026",
+      "observacion": "",
+      "zonas": "Magallanes (Cordillera Austral Norte, Insular Norte, Pampa Patagonica Norte)",
+      "titulo": "Probables Tormentas Eléctricas en zonas de la región de Magallanes",
+      "icono": "⚡",
+      "color": "#fbbf24",
+      "regiones": [
+        "Magallanes"
+      ]
+    },
+    {
+      "id": 6133,
+      "tipo": "Alerta",
+      "codigo": "AA208-1/2026",
+      "emision": "Viernes 11 de diciembre del 2026 a las 07:17 hrs.",
+      "fenomeno": "Viento",
+      "condicion": "Sistema frontal",
+      "desde": "la noche del viernes 11 de diciembre del 2026",
+      "hasta": "la tarde del sábado 12 de diciembre del 2026",
+      "observacion": "",
+      "zonas": "O'Higgins (Cordillera) | Maule (Valle, Cordillera) | &Ntilde;uble (Litoral, Cordillera Costa) | Biobío (Litoral, Cordillera Costa)",
+      "titulo": "Viento Moderado a Fuerte en zonas desde la región de O'Higgins a la región del Biobío",
+      "icono": "💨",
+      "color": "#f97316",
+      "regiones": [
+        "Biobío",
+        "Maule",
+        "O'Higgins",
+        "Ñuble"
+      ]
+    },
+    {
+      "id": 6132,
+      "tipo": "Aviso",
+      "codigo": "A680/2026",
+      "emision": "Jueves 10 de diciembre del 2026 a las 17:50 hrs.",
+      "fenomeno": "Nubes Convectivas Tornádicas",
+      "condicion": "Inestabilidad atmosférica",
+      "desde": "la mañana del sábado 12 de diciembre del 2026",
+      "hasta": "la noche del sábado 12 de diciembre del 2026",
+      "observacion": "Probabilidad de intensos vientos locales arrachados y tornádicos",
+      "zonas": "&Ntilde;uble (Cordillera Costa, Valle) | Biobío (Cordillera Costa, Valle) | La Araucanía (Cordillera Costa, Valle) | Los Ríos (Cordillera Costa, Valle) | Los Lagos (Cordillera Costa, Valle)",
+      "titulo": "Probable desarrollo de Nubes Convectivas con características tornádicas en zonas desde la región de &Ntilde;uble a la región de Los Lagos",
+      "icono": "⚠️",
+      "color": "#fbbf24",
+      "regiones": [
+        "Biobío",
+        "La Araucanía",
+        "Los Lagos",
+        "Los Ríos",
         "Ñuble"
       ]
     },
@@ -231,135 +557,43 @@
       ]
     },
     {
-      "id": 6132,
+      "id": 6126,
       "tipo": "Aviso",
-      "codigo": "A680/2026",
-      "emision": "Jueves 10 de diciembre del 2026 a las 17:50 hrs.",
-      "fenomeno": "Nubes Convectivas Tornádicas",
-      "condicion": "Inestabilidad atmosférica",
-      "desde": "la mañana del sábado 12 de diciembre del 2026",
-      "hasta": "la noche del sábado 12 de diciembre del 2026",
-      "observacion": "Probabilidad de intensos vientos locales arrachados y tornádicos",
-      "zonas": "&Ntilde;uble (Cordillera Costa, Valle) | Biobío (Cordillera Costa, Valle) | La Araucanía (Cordillera Costa, Valle) | Los Ríos (Cordillera Costa, Valle) | Los Lagos (Cordillera Costa, Valle)",
-      "titulo": "Probable desarrollo de Nubes Convectivas con características tornádicas en zonas desde la región de &Ntilde;uble a la región de Los Lagos",
-      "icono": "⚠️",
-      "color": "#fbbf24",
-      "regiones": [
-        "Biobío",
-        "La Araucanía",
-        "Los Lagos",
-        "Los Ríos",
-        "Ñuble"
-      ]
-    },
-    {
-      "id": 6133,
-      "tipo": "Alerta",
-      "codigo": "AA208-1/2026",
-      "emision": "Viernes 11 de diciembre del 2026 a las 07:17 hrs.",
-      "fenomeno": "Viento",
-      "condicion": "Sistema frontal",
-      "desde": "la noche del viernes 11 de diciembre del 2026",
-      "hasta": "la tarde del sábado 12 de diciembre del 2026",
-      "observacion": "",
-      "zonas": "O'Higgins (Cordillera) | Maule (Valle, Cordillera) | &Ntilde;uble (Litoral, Cordillera Costa) | Biobío (Litoral, Cordillera Costa)",
-      "titulo": "Viento Moderado a Fuerte en zonas desde la región de O'Higgins a la región del Biobío",
-      "icono": "💨",
-      "color": "#f97316",
-      "regiones": [
-        "Biobío",
-        "Maule",
-        "O'Higgins",
-        "Ñuble"
-      ]
-    },
-    {
-      "id": 6134,
-      "tipo": "Aviso",
-      "codigo": "A664-3/2026",
-      "emision": "Viernes 11 de diciembre del 2026 a las 10:08 hrs.",
-      "fenomeno": "Tormentas Eléctricas",
-      "condicion": "Inestabilidad atmosférica",
-      "desde": "la mañana del viernes 11 de diciembre del 2026",
-      "hasta": "la tarde del sábado 12 de diciembre del 2026",
-      "observacion": "",
-      "zonas": "Magallanes (Cordillera Austral Norte, Insular Norte, Pampa Patagonica Norte)",
-      "titulo": "Probables Tormentas Eléctricas en zonas de la región de Magallanes",
-      "icono": "⚡",
-      "color": "#fbbf24",
-      "regiones": [
-        "Magallanes"
-      ]
-    },
-    {
-      "id": 6137,
-      "tipo": "Aviso",
-      "codigo": "A675-2/2026",
-      "emision": "Viernes 11 de diciembre del 2026 a las 11:25 hrs.",
-      "fenomeno": "Tormentas Eléctricas",
-      "condicion": "Sistema frontal aproxima la zona",
-      "desde": "la tarde del viernes 11 de diciembre del 2026",
-      "hasta": "la noche del domingo 13 de diciembre del 2026",
-      "observacion": "Probabilidad de granizos y fuertes rachas de vientos locales",
-      "zonas": "Coquimbo (Precordillera y valles precordilleranos, Cordillera) | Valparaíso (Litoral, Cordillera Costa, Precordillera y valles precordilleranos, Cordillera) | Metropolitana (Cordillera Costa, Valle, Precordillera, Cordillera) | O'Higgins (Litoral, Cordillera Costa, Valle, Precordillera, Cordillera) | Maule (Litoral, Cordillera Costa, Valle, Precordillera, Cordillera) | &Ntilde;uble (Litoral, Cordillera Costa, Valle, Precordillera, Cordillera) | Biobío (Litoral, Cordillera Costa, Valle, Precordillera, Cordillera) | La Araucanía (Litoral, Cordillera Costa, Valle, Precordillera) | Los Ríos (Litoral, Cordillera Costa, Valle, Precordillera) | Los Lagos (Litoral, Cordillera Costa, Valle, Precordillera)",
-      "titulo": "Probables Tormentas Eléctricas en zonas desde la región de Coquimbo a la región de Los Lagos",
-      "icono": "⚡",
-      "color": "#fbbf24",
-      "regiones": [
-        "Biobío",
-        "Coquimbo",
-        "La Araucanía",
-        "Los Lagos",
-        "Los Ríos",
-        "Maule",
-        "Metropolitana",
-        "O'Higgins",
-        "Valparaíso",
-        "Ñuble"
-      ]
-    },
-    {
-      "id": 6138,
-      "tipo": "Aviso",
-      "codigo": "A674-2/2026",
-      "emision": "Viernes 11 de diciembre del 2026 a las 11:30 hrs.",
-      "fenomeno": "Viento",
+      "codigo": "A676-1/2026",
+      "emision": "Jueves 10 de diciembre del 2026 a las 09:51 hrs.",
+      "fenomeno": "Precipitaciones",
       "condicion": "Sistema frontal",
       "desde": "la madrugada del sábado 12 de diciembre del 2026",
-      "hasta": "la mañana del lunes 14 de diciembre del 2026",
+      "hasta": "la noche del sábado 12 de diciembre del 2026",
       "observacion": "",
-      "zonas": "Coquimbo (Cordillera) | Valparaíso (Litoral, Cordillera Costa, Precordillera y valles precordilleranos, Cordillera) | Metropolitana (Cordillera Costa, Valle, Precordillera, Cordillera) | O'Higgins (Litoral, Cordillera Costa, Valle, Precordillera, Cordillera) | Maule (Litoral, Cordillera Costa, Valle, Precordillera, Cordillera) | &Ntilde;uble (Valle, Precordillera, Cordillera) | Biobío (Valle, Precordillera, Cordillera)",
-      "titulo": "Viento Normal a Moderado en zonas desde la región de Coquimbo a la región del Biobío",
-      "icono": "💨",
+      "zonas": "Metropolitana (Valle, Precordillera) | O'Higgins (Valle, Precordillera) | Maule (Valle, Precordillera) | &Ntilde;uble (Precordillera) | Biobío (Precordillera)",
+      "titulo": "Precipitaciones Normales a Moderadas en zonas desde la región Metropolitana a la región del Biobío",
+      "icono": "🌧️",
       "color": "#fbbf24",
       "regiones": [
         "Biobío",
-        "Coquimbo",
         "Maule",
         "Metropolitana",
         "O'Higgins",
-        "Valparaíso",
         "Ñuble"
       ]
     },
     {
-      "id": 6139,
+      "id": 6113,
       "tipo": "Aviso",
-      "codigo": "A678-1/2026",
-      "emision": "Viernes 11 de diciembre del 2026 a las 14:03 hrs.",
-      "fenomeno": "Viento",
-      "condicion": "Sistema frontal",
-      "desde": "la mañana del sábado 12 de diciembre del 2026",
-      "hasta": "la mañana del domingo 13 de diciembre del 2026",
-      "observacion": "",
-      "zonas": "La Araucanía (Litoral, Cordillera Costa, Valle) | Los Ríos (Litoral, Cordillera Costa) | Los Lagos (Litoral, Cordillera Costa)",
-      "titulo": "Viento Normal a Moderado en zonas de las regiones de La Araucanía, Los Ríos y Los Lagos",
-      "icono": "💨",
+      "codigo": "A667/2026",
+      "emision": "Martes 8 de diciembre del 2026 a las 12:54 hrs.",
+      "fenomeno": "Tormentas Eléctricas",
+      "condicion": "Vaguada en altura",
+      "desde": "la tarde del jueves 10 de diciembre del 2026",
+      "hasta": "la noche del sábado 12 de diciembre del 2026",
+      "observacion": "Asociadas con Chubascos aislados",
+      "zonas": "Atacama (Precordillera, Cordillera)",
+      "titulo": "Probables Tormentas Eléctricas en zonas de la región de Atacama",
+      "icono": "⚡",
       "color": "#fbbf24",
       "regiones": [
-        "La Araucanía",
-        "Los Lagos",
-        "Los Ríos"
+        "Atacama"
       ]
     }
   ]
