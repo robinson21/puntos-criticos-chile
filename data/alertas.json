@@ -1,12 +1,30 @@
 {
-  "actualizado": "2026-12-12T18:01:13.071313",
+  "actualizado": "2026-12-12T19:01:40.273726",
   "totales": {
-    "avisos": 11,
+    "avisos": 12,
     "alertas": 1,
     "alarmas": 0,
-    "total": 12
+    "total": 13
   },
   "alertas": [
+    {
+      "id": 6145,
+      "tipo": "Aviso",
+      "codigo": "A683/2026",
+      "emision": "Sábado 12 de diciembre del 2026 a las 15:25 hrs.",
+      "fenomeno": "Precipitaciones",
+      "condicion": "Sistema frontal",
+      "desde": "la mañana del lunes 14 de diciembre del 2026",
+      "hasta": "la mañana del miércoles 16 de diciembre del 2026",
+      "observacion": "",
+      "zonas": "Magallanes (Cordillera Austral Norte, Cordillera Austral Sur, Insular Norte, Insular Central, Pampa Patagonica Norte)",
+      "titulo": "Precipitaciones Normales a Moderadas en zonas de la región de Magallanes",
+      "icono": "🌧️",
+      "color": "#fbbf24",
+      "regiones": [
+        "Magallanes"
+      ]
+    },
     {
       "id": 6144,
       "tipo": "Aviso",
