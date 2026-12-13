@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-13T12:01:12.980345",
+  "actualizado": "2026-12-13T18:01:11.374314",
   "totales": {
     "avisos": 9,
     "alertas": 0,
@@ -8,108 +8,173 @@
   },
   "alertas": [
     {
-      "id": 6150,
+      "id": 6131,
       "tipo": "Aviso",
-      "codigo": "A675-5/2026",
-      "emision": "Domingo 13 de diciembre del 2026 a las 07:05 hrs.",
-      "fenomeno": "Tormentas Eléctricas",
-      "condicion": "Vaguada en altura",
-      "desde": "la tarde del domingo 13 de diciembre del 2026",
-      "hasta": "la noche del domingo 13 de diciembre del 2026",
-      "observacion": "Probabilidad de granizos y fuertes rachas de vientos locales",
-      "zonas": "Coquimbo (Cordillera) | Valparaíso (Precordillera y valles precordilleranos, Cordillera) | Metropolitana (Precordillera, Cordillera) | O'Higgins (Valle, Precordillera, Cordillera) | Maule (Valle, Precordillera, Cordillera) | &Ntilde;uble (Precordillera, Cordillera) | Biobío (Precordillera, Cordillera) | La Araucanía (Valle) | Los Ríos (Valle, Precordillera) | Los Lagos (Valle, Litoral Interior)",
-      "titulo": "Probables Tormentas Eléctricas en zonas desde la región de Coquimbo a la región de Los Lagos",
-      "icono": "⚡",
-      "color": "#fbbf24",
-      "regiones": [
-        "Biobío",
-        "Coquimbo",
-        "La Araucanía",
-        "Los Lagos",
-        "Los Ríos",
-        "Maule",
-        "Metropolitana",
-        "O'Higgins",
-        "Valparaíso",
-        "Ñuble"
-      ]
-    },
-    {
-      "id": 6149,
-      "tipo": "Aviso",
-      "codigo": "A685/2026",
-      "emision": "Sábado 12 de diciembre del 2026 a las 19:17 hrs.",
-      "fenomeno": "Tormentas Eléctricas",
-      "condicion": "Vaguada en altura",
-      "desde": "la mañana del lunes 14 de diciembre del 2026",
+      "codigo": "A679/2026",
+      "emision": "Jueves 10 de diciembre del 2026 a las 15:09 hrs.",
+      "fenomeno": "Viento",
+      "condicion": "Jet costero",
+      "desde": "la mañana del domingo 13 de diciembre del 2026",
       "hasta": "la noche del lunes 14 de diciembre del 2026",
-      "observacion": "",
-      "zonas": "Atacama (Precordillera, Cordillera)",
-      "titulo": "Probables Tormentas Eléctricas en zonas de la región de Atacama",
-      "icono": "⚡",
+      "observacion": "Probabilidad de tormentas de arena",
+      "zonas": "Litoral de la Provincia de Huasco",
+      "titulo": "Viento Normal a Moderado en Litoral de la Provincia de Huasco",
+      "icono": "💨",
       "color": "#fbbf24",
+      "poligono": [
+        [
+          -29.1953,
+          -71.4908
+        ],
+        [
+          -29.1809,
+          -71.3947
+        ],
+        [
+          -29.133,
+          -71.3589
+        ],
+        [
+          -29.1402,
+          -71.3287
+        ],
+        [
+          -28.64,
+          -71.1392
+        ],
+        [
+          -28.4397,
+          -71.0733
+        ],
+        [
+          -27.9968,
+          -71.0294
+        ],
+        [
+          -27.9871,
+          -71.1475
+        ],
+        [
+          -28.1011,
+          -71.1475
+        ],
+        [
+          -28.135,
+          -71.1804
+        ],
+        [
+          -28.2342,
+          -71.1557
+        ],
+        [
+          -28.302,
+          -71.1914
+        ],
+        [
+          -28.3503,
+          -71.1584
+        ],
+        [
+          -28.3793,
+          -71.1914
+        ],
+        [
+          -28.4639,
+          -71.2079
+        ],
+        [
+          -28.4832,
+          -71.2573
+        ],
+        [
+          -28.5411,
+          -71.2518
+        ],
+        [
+          -28.5725,
+          -71.3068
+        ],
+        [
+          -28.6376,
+          -71.2793
+        ],
+        [
+          -28.7099,
+          -71.3177
+        ],
+        [
+          -28.7508,
+          -71.3644
+        ],
+        [
+          -28.7821,
+          -71.3727
+        ],
+        [
+          -28.8639,
+          -71.4825
+        ],
+        [
+          -28.9385,
+          -71.5182
+        ],
+        [
+          -28.9865,
+          -71.5073
+        ],
+        [
+          -29.0201,
+          -71.4963
+        ],
+        [
+          -29.0706,
+          -71.4771
+        ],
+        [
+          -29.145,
+          -71.5018
+        ]
+      ],
+      "puntos_area": {
+        "ATACAMA": {
+          "Interrupción de caminos": {
+            "n": 2,
+            "alto": 1,
+            "af": 0
+          },
+          "Activación de quebradas": {
+            "n": 20,
+            "alto": 20,
+            "af": 0
+          }
+        }
+      },
       "regiones": [
         "Atacama"
       ]
     },
     {
-      "id": 6148,
+      "id": 6138,
       "tipo": "Aviso",
-      "codigo": "A684-1/2026",
-      "emision": "Sábado 12 de diciembre del 2026 a las 16:45 hrs.",
-      "fenomeno": "Altas Temperaturas",
-      "condicion": "Dorsal en altura",
-      "desde": "la tarde del lunes 14 de diciembre del 2026",
-      "hasta": "la tarde del jueves 17 de diciembre del 2026",
-      "observacion": "",
-      "zonas": "Tarapacá (Pampa) | Antofagasta (Pampa) | Atacama (Cordillera Costa y sectores de valles, Pampa, Precordillera) | Coquimbo (Litoral, Cordillera Costa, Precordillera y valles precordilleranos) | Valparaíso (Litoral)",
-      "titulo": "Altas Temperaturas en zonas desde la región de Tarapacá a la región de Valparaíso",
-      "icono": "⚠️",
-      "color": "#fbbf24",
-      "regiones": [
-        "Antofagasta",
-        "Atacama",
-        "Coquimbo",
-        "Tarapacá",
-        "Valparaíso"
-      ]
-    },
-    {
-      "id": 6145,
-      "tipo": "Aviso",
-      "codigo": "A683/2026",
-      "emision": "Sábado 12 de diciembre del 2026 a las 15:25 hrs.",
-      "fenomeno": "Precipitaciones",
-      "condicion": "Sistema frontal",
-      "desde": "la mañana del lunes 14 de diciembre del 2026",
-      "hasta": "la mañana del miércoles 16 de diciembre del 2026",
-      "observacion": "",
-      "zonas": "Magallanes (Cordillera Austral Norte, Cordillera Austral Sur, Insular Norte, Insular Central, Pampa Patagonica Norte)",
-      "titulo": "Precipitaciones Normales a Moderadas en zonas de la región de Magallanes",
-      "icono": "🌧️",
-      "color": "#fbbf24",
-      "regiones": [
-        "Magallanes"
-      ]
-    },
-    {
-      "id": 6144,
-      "tipo": "Aviso",
-      "codigo": "A671-1/2026",
-      "emision": "Sábado 12 de diciembre del 2026 a las 12:54 hrs.",
+      "codigo": "A674-2/2026",
+      "emision": "Viernes 11 de diciembre del 2026 a las 11:30 hrs.",
       "fenomeno": "Viento",
-      "condicion": "Corriente en chorro",
-      "desde": "la tarde del sábado 12 de diciembre del 2026",
-      "hasta": "la noche del lunes 14 de diciembre del 2026",
-      "observacion": "Probabilidad de ventisca",
-      "zonas": "Tarapacá (Cordillera) | Antofagasta (Cordillera Costa, Cordillera) | Atacama (Cordillera)",
-      "titulo": "Viento Normal a Moderado en zonas de las regiones de Tarapacá, Antofagasta y Atacama",
+      "condicion": "Sistema frontal",
+      "desde": "la madrugada del sábado 12 de diciembre del 2026",
+      "hasta": "la mañana del lunes 14 de diciembre del 2026",
+      "observacion": "",
+      "zonas": "Coquimbo (Cordillera) | Valparaíso (Litoral, Cordillera Costa, Precordillera y valles precordilleranos, Cordillera) | Metropolitana (Cordillera Costa, Valle, Precordillera, Cordillera) | O'Higgins (Litoral, Cordillera Costa, Valle, Precordillera, Cordillera) | Maule (Litoral, Cordillera Costa, Valle, Precordillera, Cordillera) | &Ntilde;uble (Valle, Precordillera, Cordillera) | Biobío (Valle, Precordillera, Cordillera)",
+      "titulo": "Viento Normal a Moderado en zonas desde la región de Coquimbo a la región del Biobío",
       "icono": "💨",
       "color": "#fbbf24",
       "regiones": [
-        "Antofagasta",
-        "Atacama",
-        "Tarapacá"
+        "Biobío",
+        "Coquimbo",
+        "Maule",
+        "Metropolitana",
+        "O'Higgins",
+        "Valparaíso",
+        "Ñuble"
       ]
     },
     {
@@ -345,193 +410,126 @@
       ]
     },
     {
-      "id": 6139,
+      "id": 6144,
       "tipo": "Aviso",
-      "codigo": "A678-1/2026",
-      "emision": "Viernes 11 de diciembre del 2026 a las 14:03 hrs.",
+      "codigo": "A671-1/2026",
+      "emision": "Sábado 12 de diciembre del 2026 a las 12:54 hrs.",
       "fenomeno": "Viento",
-      "condicion": "Sistema frontal",
-      "desde": "la mañana del sábado 12 de diciembre del 2026",
-      "hasta": "la mañana del domingo 13 de diciembre del 2026",
-      "observacion": "",
-      "zonas": "La Araucanía (Litoral, Cordillera Costa, Valle) | Los Ríos (Litoral, Cordillera Costa) | Los Lagos (Litoral, Cordillera Costa)",
-      "titulo": "Viento Normal a Moderado en zonas de las regiones de La Araucanía, Los Ríos y Los Lagos",
+      "condicion": "Corriente en chorro",
+      "desde": "la tarde del sábado 12 de diciembre del 2026",
+      "hasta": "la noche del lunes 14 de diciembre del 2026",
+      "observacion": "Probabilidad de ventisca",
+      "zonas": "Tarapacá (Cordillera) | Antofagasta (Cordillera Costa, Cordillera) | Atacama (Cordillera)",
+      "titulo": "Viento Normal a Moderado en zonas de las regiones de Tarapacá, Antofagasta y Atacama",
       "icono": "💨",
       "color": "#fbbf24",
       "regiones": [
-        "La Araucanía",
-        "Los Lagos",
-        "Los Ríos"
+        "Antofagasta",
+        "Atacama",
+        "Tarapacá"
       ]
     },
     {
-      "id": 6138,
+      "id": 6145,
       "tipo": "Aviso",
-      "codigo": "A674-2/2026",
-      "emision": "Viernes 11 de diciembre del 2026 a las 11:30 hrs.",
-      "fenomeno": "Viento",
+      "codigo": "A683/2026",
+      "emision": "Sábado 12 de diciembre del 2026 a las 15:25 hrs.",
+      "fenomeno": "Precipitaciones",
       "condicion": "Sistema frontal",
-      "desde": "la madrugada del sábado 12 de diciembre del 2026",
-      "hasta": "la mañana del lunes 14 de diciembre del 2026",
+      "desde": "la mañana del lunes 14 de diciembre del 2026",
+      "hasta": "la mañana del miércoles 16 de diciembre del 2026",
       "observacion": "",
-      "zonas": "Coquimbo (Cordillera) | Valparaíso (Litoral, Cordillera Costa, Precordillera y valles precordilleranos, Cordillera) | Metropolitana (Cordillera Costa, Valle, Precordillera, Cordillera) | O'Higgins (Litoral, Cordillera Costa, Valle, Precordillera, Cordillera) | Maule (Litoral, Cordillera Costa, Valle, Precordillera, Cordillera) | &Ntilde;uble (Valle, Precordillera, Cordillera) | Biobío (Valle, Precordillera, Cordillera)",
-      "titulo": "Viento Normal a Moderado en zonas desde la región de Coquimbo a la región del Biobío",
-      "icono": "💨",
+      "zonas": "Magallanes (Cordillera Austral Norte, Cordillera Austral Sur, Insular Norte, Insular Central, Pampa Patagonica Norte)",
+      "titulo": "Precipitaciones Normales a Moderadas en zonas de la región de Magallanes",
+      "icono": "🌧️",
+      "color": "#fbbf24",
+      "regiones": [
+        "Magallanes"
+      ]
+    },
+    {
+      "id": 6149,
+      "tipo": "Aviso",
+      "codigo": "A685/2026",
+      "emision": "Sábado 12 de diciembre del 2026 a las 19:17 hrs.",
+      "fenomeno": "Tormentas Eléctricas",
+      "condicion": "Vaguada en altura",
+      "desde": "la mañana del lunes 14 de diciembre del 2026",
+      "hasta": "la noche del lunes 14 de diciembre del 2026",
+      "observacion": "",
+      "zonas": "Atacama (Precordillera, Cordillera)",
+      "titulo": "Probables Tormentas Eléctricas en zonas de la región de Atacama",
+      "icono": "⚡",
+      "color": "#fbbf24",
+      "regiones": [
+        "Atacama"
+      ]
+    },
+    {
+      "id": 6148,
+      "tipo": "Aviso",
+      "codigo": "A684-1/2026",
+      "emision": "Sábado 12 de diciembre del 2026 a las 16:45 hrs.",
+      "fenomeno": "Altas Temperaturas",
+      "condicion": "Dorsal en altura",
+      "desde": "la tarde del lunes 14 de diciembre del 2026",
+      "hasta": "la tarde del jueves 17 de diciembre del 2026",
+      "observacion": "",
+      "zonas": "Tarapacá (Pampa) | Antofagasta (Pampa) | Atacama (Cordillera Costa y sectores de valles, Pampa, Precordillera) | Coquimbo (Litoral, Cordillera Costa, Precordillera y valles precordilleranos) | Valparaíso (Litoral)",
+      "titulo": "Altas Temperaturas en zonas desde la región de Tarapacá a la región de Valparaíso",
+      "icono": "⚠️",
+      "color": "#fbbf24",
+      "regiones": [
+        "Antofagasta",
+        "Atacama",
+        "Coquimbo",
+        "Tarapacá",
+        "Valparaíso"
+      ]
+    },
+    {
+      "id": 6151,
+      "tipo": "Aviso",
+      "codigo": "A686/2026",
+      "emision": "Domingo 13 de diciembre del 2026 a las 12:14 hrs.",
+      "fenomeno": "Nevadas",
+      "condicion": "Vaguada en altura",
+      "desde": "la tarde del domingo 13 de diciembre del 2026",
+      "hasta": "la mañana del lunes 14 de diciembre del 2026",
+      "observacion": "Probabilidad de ventisca",
+      "zonas": "Atacama (Cordillera)",
+      "titulo": "Nevadas Normales a Moderadas en cordillera de la región de Atacama",
+      "icono": "❄️",
+      "color": "#fbbf24",
+      "regiones": [
+        "Atacama"
+      ]
+    },
+    {
+      "id": 6152,
+      "tipo": "Aviso",
+      "codigo": "A675-6/2026",
+      "emision": "Domingo 13 de diciembre del 2026 a las 12:16 hrs.",
+      "fenomeno": "Tormentas Eléctricas",
+      "condicion": "Vaguada en altura",
+      "desde": "la tarde del domingo 13 de diciembre del 2026",
+      "hasta": "la noche del domingo 13 de diciembre del 2026",
+      "observacion": "Probabilidad de granizos y fuertes rachas de vientos locales",
+      "zonas": "Coquimbo (Cordillera) | Valparaíso (Precordillera y valles precordilleranos, Cordillera) | Metropolitana (Precordillera, Cordillera) | O'Higgins (Valle, Precordillera, Cordillera) | Maule (Valle, Precordillera, Cordillera) | &Ntilde;uble (Valle, Precordillera, Cordillera) | Biobío (Valle, Precordillera, Cordillera) | La Araucanía (Valle) | Los Ríos (Valle, Precordillera) | Los Lagos (Valle, Litoral Interior)",
+      "titulo": "Probables Tormentas Eléctricas en zonas desde la región de Coquimbo a la región de Los Lagos",
+      "icono": "⚡",
       "color": "#fbbf24",
       "regiones": [
         "Biobío",
         "Coquimbo",
+        "La Araucanía",
+        "Los Lagos",
+        "Los Ríos",
         "Maule",
         "Metropolitana",
         "O'Higgins",
         "Valparaíso",
         "Ñuble"
-      ]
-    },
-    {
-      "id": 6131,
-      "tipo": "Aviso",
-      "codigo": "A679/2026",
-      "emision": "Jueves 10 de diciembre del 2026 a las 15:09 hrs.",
-      "fenomeno": "Viento",
-      "condicion": "Jet costero",
-      "desde": "la mañana del domingo 13 de diciembre del 2026",
-      "hasta": "la noche del lunes 14 de diciembre del 2026",
-      "observacion": "Probabilidad de tormentas de arena",
-      "zonas": "Litoral de la Provincia de Huasco",
-      "titulo": "Viento Normal a Moderado en Litoral de la Provincia de Huasco",
-      "icono": "💨",
-      "color": "#fbbf24",
-      "poligono": [
-        [
-          -29.1953,
-          -71.4908
-        ],
-        [
-          -29.1809,
-          -71.3947
-        ],
-        [
-          -29.133,
-          -71.3589
-        ],
-        [
-          -29.1402,
-          -71.3287
-        ],
-        [
-          -28.64,
-          -71.1392
-        ],
-        [
-          -28.4397,
-          -71.0733
-        ],
-        [
-          -27.9968,
-          -71.0294
-        ],
-        [
-          -27.9871,
-          -71.1475
-        ],
-        [
-          -28.1011,
-          -71.1475
-        ],
-        [
-          -28.135,
-          -71.1804
-        ],
-        [
-          -28.2342,
-          -71.1557
-        ],
-        [
-          -28.302,
-          -71.1914
-        ],
-        [
-          -28.3503,
-          -71.1584
-        ],
-        [
-          -28.3793,
-          -71.1914
-        ],
-        [
-          -28.4639,
-          -71.2079
-        ],
-        [
-          -28.4832,
-          -71.2573
-        ],
-        [
-          -28.5411,
-          -71.2518
-        ],
-        [
-          -28.5725,
-          -71.3068
-        ],
-        [
-          -28.6376,
-          -71.2793
-        ],
-        [
-          -28.7099,
-          -71.3177
-        ],
-        [
-          -28.7508,
-          -71.3644
-        ],
-        [
-          -28.7821,
-          -71.3727
-        ],
-        [
-          -28.8639,
-          -71.4825
-        ],
-        [
-          -28.9385,
-          -71.5182
-        ],
-        [
-          -28.9865,
-          -71.5073
-        ],
-        [
-          -29.0201,
-          -71.4963
-        ],
-        [
-          -29.0706,
-          -71.4771
-        ],
-        [
-          -29.145,
-          -71.5018
-        ]
-      ],
-      "puntos_area": {
-        "ATACAMA": {
-          "Interrupción de caminos": {
-            "n": 2,
-            "alto": 1,
-            "af": 0
-          },
-          "Activación de quebradas": {
-            "n": 20,
-            "alto": 20,
-            "af": 0
-          }
-        }
-      },
-      "regiones": [
-        "Atacama"
       ]
     }
   ]
