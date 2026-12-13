@@ -1,12 +1,52 @@
 {
-  "actualizado": "2026-12-12T19:01:40.273726",
+  "actualizado": "2026-12-13T00:01:06.964722",
   "totales": {
-    "avisos": 12,
-    "alertas": 1,
+    "avisos": 11,
+    "alertas": 0,
     "alarmas": 0,
-    "total": 13
+    "total": 11
   },
   "alertas": [
+    {
+      "id": 6149,
+      "tipo": "Aviso",
+      "codigo": "A685/2026",
+      "emision": "Sábado 12 de diciembre del 2026 a las 19:17 hrs.",
+      "fenomeno": "Tormentas Eléctricas",
+      "condicion": "Vaguada en altura",
+      "desde": "la mañana del lunes 14 de diciembre del 2026",
+      "hasta": "la noche del lunes 14 de diciembre del 2026",
+      "observacion": "",
+      "zonas": "Atacama (Precordillera, Cordillera)",
+      "titulo": "Probables Tormentas Eléctricas en zonas de la región de Atacama",
+      "icono": "⚡",
+      "color": "#fbbf24",
+      "regiones": [
+        "Atacama"
+      ]
+    },
+    {
+      "id": 6148,
+      "tipo": "Aviso",
+      "codigo": "A684-1/2026",
+      "emision": "Sábado 12 de diciembre del 2026 a las 16:45 hrs.",
+      "fenomeno": "Altas Temperaturas",
+      "condicion": "Dorsal en altura",
+      "desde": "la tarde del lunes 14 de diciembre del 2026",
+      "hasta": "la tarde del jueves 17 de diciembre del 2026",
+      "observacion": "",
+      "zonas": "Tarapacá (Pampa) | Antofagasta (Pampa) | Atacama (Cordillera Costa y sectores de valles, Pampa, Precordillera) | Coquimbo (Litoral, Cordillera Costa, Precordillera y valles precordilleranos) | Valparaíso (Litoral)",
+      "titulo": "Altas Temperaturas en zonas desde la región de Tarapacá a la región de Valparaíso",
+      "icono": "⚠️",
+      "color": "#fbbf24",
+      "regiones": [
+        "Antofagasta",
+        "Atacama",
+        "Coquimbo",
+        "Tarapacá",
+        "Valparaíso"
+      ]
+    },
     {
       "id": 6145,
       "tipo": "Aviso",
@@ -71,24 +111,6 @@
         "O'Higgins",
         "Valparaíso",
         "Ñuble"
-      ]
-    },
-    {
-      "id": 6142,
-      "tipo": "Aviso",
-      "codigo": "A682/2026",
-      "emision": "Sábado 12 de diciembre del 2026 a las 11:49 hrs.",
-      "fenomeno": "Tormentas Eléctricas",
-      "condicion": "Vaguada en altura",
-      "desde": "la mañana del lunes 14 de diciembre del 2026",
-      "hasta": "la noche del lunes 14 de diciembre del 2026",
-      "observacion": "",
-      "zonas": "Atacama (Precordillera, Cordillera)",
-      "titulo": "Probables Tormentas Eléctricas en zonas de la región de Atacama",
-      "icono": "⚡",
-      "color": "#fbbf24",
-      "regiones": [
-        "Atacama"
       ]
     },
     {
@@ -368,45 +390,6 @@
       ]
     },
     {
-      "id": 6134,
-      "tipo": "Aviso",
-      "codigo": "A664-3/2026",
-      "emision": "Viernes 11 de diciembre del 2026 a las 10:08 hrs.",
-      "fenomeno": "Tormentas Eléctricas",
-      "condicion": "Inestabilidad atmosférica",
-      "desde": "la mañana del viernes 11 de diciembre del 2026",
-      "hasta": "la tarde del sábado 12 de diciembre del 2026",
-      "observacion": "",
-      "zonas": "Magallanes (Cordillera Austral Norte, Insular Norte, Pampa Patagonica Norte)",
-      "titulo": "Probables Tormentas Eléctricas en zonas de la región de Magallanes",
-      "icono": "⚡",
-      "color": "#fbbf24",
-      "regiones": [
-        "Magallanes"
-      ]
-    },
-    {
-      "id": 6133,
-      "tipo": "Alerta",
-      "codigo": "AA208-1/2026",
-      "emision": "Viernes 11 de diciembre del 2026 a las 07:17 hrs.",
-      "fenomeno": "Viento",
-      "condicion": "Sistema frontal",
-      "desde": "la noche del viernes 11 de diciembre del 2026",
-      "hasta": "la tarde del sábado 12 de diciembre del 2026",
-      "observacion": "",
-      "zonas": "O'Higgins (Cordillera) | Maule (Valle, Cordillera) | &Ntilde;uble (Litoral, Cordillera Costa) | Biobío (Litoral, Cordillera Costa)",
-      "titulo": "Viento Moderado a Fuerte en zonas desde la región de O'Higgins a la región del Biobío",
-      "icono": "💨",
-      "color": "#f97316",
-      "regiones": [
-        "Biobío",
-        "Maule",
-        "O'Higgins",
-        "Ñuble"
-      ]
-    },
-    {
       "id": 6132,
       "tipo": "Aviso",
       "codigo": "A680/2026",
@@ -594,24 +577,6 @@
         "Metropolitana",
         "O'Higgins",
         "Ñuble"
-      ]
-    },
-    {
-      "id": 6113,
-      "tipo": "Aviso",
-      "codigo": "A667/2026",
-      "emision": "Martes 8 de diciembre del 2026 a las 12:54 hrs.",
-      "fenomeno": "Tormentas Eléctricas",
-      "condicion": "Vaguada en altura",
-      "desde": "la tarde del jueves 10 de diciembre del 2026",
-      "hasta": "la noche del sábado 12 de diciembre del 2026",
-      "observacion": "Asociadas con Chubascos aislados",
-      "zonas": "Atacama (Precordillera, Cordillera)",
-      "titulo": "Probables Tormentas Eléctricas en zonas de la región de Atacama",
-      "icono": "⚡",
-      "color": "#fbbf24",
-      "regiones": [
-        "Atacama"
       ]
     }
   ]
