@@ -1,10 +1,10 @@
 {
-  "actualizado": "2026-12-14T00:01:06.668764",
+  "actualizado": "2026-12-14T06:01:14.369811",
   "totales": {
-    "avisos": 9,
+    "avisos": 8,
     "alertas": 0,
     "alarmas": 0,
-    "total": 9
+    "total": 8
   },
   "alertas": [
     {
@@ -503,33 +503,6 @@
       "color": "#fbbf24",
       "regiones": [
         "Atacama"
-      ]
-    },
-    {
-      "id": 6152,
-      "tipo": "Aviso",
-      "codigo": "A675-6/2026",
-      "emision": "Domingo 13 de diciembre del 2026 a las 12:16 hrs.",
-      "fenomeno": "Tormentas Eléctricas",
-      "condicion": "Vaguada en altura",
-      "desde": "la tarde del domingo 13 de diciembre del 2026",
-      "hasta": "la noche del domingo 13 de diciembre del 2026",
-      "observacion": "Probabilidad de granizos y fuertes rachas de vientos locales",
-      "zonas": "Coquimbo (Cordillera) | Valparaíso (Precordillera y valles precordilleranos, Cordillera) | Metropolitana (Precordillera, Cordillera) | O'Higgins (Valle, Precordillera, Cordillera) | Maule (Valle, Precordillera, Cordillera) | &Ntilde;uble (Valle, Precordillera, Cordillera) | Biobío (Valle, Precordillera, Cordillera) | La Araucanía (Valle) | Los Ríos (Valle, Precordillera) | Los Lagos (Valle, Litoral Interior)",
-      "titulo": "Probables Tormentas Eléctricas en zonas desde la región de Coquimbo a la región de Los Lagos",
-      "icono": "⚡",
-      "color": "#fbbf24",
-      "regiones": [
-        "Biobío",
-        "Coquimbo",
-        "La Araucanía",
-        "Los Lagos",
-        "Los Ríos",
-        "Maule",
-        "Metropolitana",
-        "O'Higgins",
-        "Valparaíso",
-        "Ñuble"
       ]
     }
   ]
