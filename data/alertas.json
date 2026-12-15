@@ -1,28 +1,145 @@
 {
-  "actualizado": "2026-12-15T18:01:12.573157",
+  "actualizado": "2026-12-15T19:01:41.772622",
   "totales": {
-    "avisos": 4,
+    "avisos": 5,
     "alertas": 0,
     "alarmas": 0,
-    "total": 4
+    "total": 5
   },
   "alertas": [
     {
-      "id": 6157,
+      "id": 6159,
       "tipo": "Aviso",
-      "codigo": "A688/2026",
-      "emision": "Martes 15 de diciembre del 2026 a las 12:53 hrs.",
+      "codigo": "A688-1/2026",
+      "emision": "Martes 15 de diciembre del 2026 a las 15:35 hrs.",
       "fenomeno": "Tormentas Eléctricas",
       "condicion": "Inestabilidad atmosférica",
       "desde": "la tarde del miércoles 16 de diciembre del 2026",
       "hasta": "la noche del miércoles 16 de diciembre del 2026",
       "observacion": "",
-      "zonas": "Aysén (Insular Norte, Cordillera Austral Norte, Insular Sur, Cordillera Austral Sur)",
+      "zonas": "Aysén (Insular Norte, Litoral Interior Norte, Cordillera Austral Norte, Insular Sur, Cordillera Austral Sur)",
       "titulo": "Probables Tormentas Eléctricas en zonas de la región de Aysén",
       "icono": "⚡",
       "color": "#fbbf24",
       "regiones": [
         "Aysén"
+      ]
+    },
+    {
+      "id": 6158,
+      "tipo": "Aviso",
+      "codigo": "A689/2026",
+      "emision": "Martes 15 de diciembre del 2026 a las 15:07 hrs.",
+      "fenomeno": "Viento",
+      "condicion": "Jet costero",
+      "desde": "la tarde del viernes 18 de diciembre del 2026",
+      "hasta": "la noche del domingo 20 de diciembre del 2026",
+      "observacion": "",
+      "zonas": "Litoral de la Provincia del Huasco",
+      "titulo": "Viento Normal a Moderado en Litoral de la Provincia del Huasco",
+      "icono": "💨",
+      "color": "#fbbf24",
+      "poligono": [
+        [
+          -28.0914,
+          -71.1694
+        ],
+        [
+          -28.1132,
+          -71.0706
+        ],
+        [
+          -28.4832,
+          -71.1502
+        ],
+        [
+          -28.6255,
+          -71.2491
+        ],
+        [
+          -28.7941,
+          -71.315
+        ],
+        [
+          -28.9048,
+          -71.4551
+        ],
+        [
+          -29.1785,
+          -71.4276
+        ],
+        [
+          -29.1761,
+          -71.5128
+        ],
+        [
+          -29.0874,
+          -71.4771
+        ],
+        [
+          -28.9096,
+          -71.5155
+        ],
+        [
+          -28.835,
+          -71.488
+        ],
+        [
+          -28.7845,
+          -71.3727
+        ],
+        [
+          -28.7388,
+          -71.3727
+        ],
+        [
+          -28.6376,
+          -71.2793
+        ],
+        [
+          -28.5725,
+          -71.326
+        ],
+        [
+          -28.5339,
+          -71.2628
+        ],
+        [
+          -28.4566,
+          -71.2793
+        ],
+        [
+          -28.447,
+          -71.2271
+        ],
+        [
+          -28.3503,
+          -71.1722
+        ],
+        [
+          -28.2971,
+          -71.2244
+        ],
+        [
+          -28.2197,
+          -71.1694
+        ],
+        [
+          -28.1011,
+          -71.1914
+        ]
+      ],
+      "puntos_area": {
+        "ATACAMA": {
+          "Activación de quebradas": {
+            "n": 18,
+            "alto": 18,
+            "af": 0
+          }
+        }
+      },
+      "regiones": [
+        "Atacama"
       ]
     },
     {
