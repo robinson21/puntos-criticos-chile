@@ -1,89 +1,12 @@
 {
-  "actualizado": "2026-12-14T19:01:42.167048",
+  "actualizado": "2026-12-15T00:01:06.282098",
   "totales": {
-    "avisos": 7,
+    "avisos": 4,
     "alertas": 0,
     "alarmas": 0,
-    "total": 7
+    "total": 4
   },
   "alertas": [
-    {
-      "id": 6154,
-      "tipo": "Aviso",
-      "codigo": "A684-2/2026",
-      "emision": "Lunes 14 de diciembre del 2026 a las 12:20 hrs.",
-      "fenomeno": "Altas Temperaturas",
-      "condicion": "Dorsal en altura",
-      "desde": "la tarde del lunes 14 de diciembre del 2026",
-      "hasta": "la tarde del jueves 17 de diciembre del 2026",
-      "observacion": "",
-      "zonas": "Tarapacá (Pampa) | Antofagasta (Pampa) | Atacama (Cordillera Costa y sectores de valles, Pampa, Precordillera) | Coquimbo (Litoral, Cordillera Costa, Precordillera y valles precordilleranos) | Valparaíso (Litoral) | O'Higgins (Litoral)",
-      "titulo": "Altas Temperaturas en zonas de las regiones de Tarapacá, Antofagasta, Atacama, Coquimbo, Valparaíso y O'Higgins",
-      "icono": "⚠️",
-      "color": "#fbbf24",
-      "regiones": [
-        "Antofagasta",
-        "Atacama",
-        "Coquimbo",
-        "O'Higgins",
-        "Tarapacá",
-        "Valparaíso"
-      ]
-    },
-    {
-      "id": 6153,
-      "tipo": "Aviso",
-      "codigo": "A686-1/2026",
-      "emision": "Lunes 14 de diciembre del 2026 a las 10:31 hrs.",
-      "fenomeno": "Nevadas",
-      "condicion": "Vaguada en altura",
-      "desde": "la mañana del lunes 14 de diciembre del 2026",
-      "hasta": "la noche del lunes 14 de diciembre del 2026",
-      "observacion": "Probabilidad de ventisca",
-      "zonas": "Atacama (Cordillera)",
-      "titulo": "Nevadas Normales a Moderadas en cordillera de la región de Atacama",
-      "icono": "❄️",
-      "color": "#fbbf24",
-      "regiones": [
-        "Atacama"
-      ]
-    },
-    {
-      "id": 6149,
-      "tipo": "Aviso",
-      "codigo": "A685/2026",
-      "emision": "Sábado 12 de diciembre del 2026 a las 19:17 hrs.",
-      "fenomeno": "Tormentas Eléctricas",
-      "condicion": "Vaguada en altura",
-      "desde": "la mañana del lunes 14 de diciembre del 2026",
-      "hasta": "la noche del lunes 14 de diciembre del 2026",
-      "observacion": "",
-      "zonas": "Atacama (Precordillera, Cordillera)",
-      "titulo": "Probables Tormentas Eléctricas en zonas de la región de Atacama",
-      "icono": "⚡",
-      "color": "#fbbf24",
-      "regiones": [
-        "Atacama"
-      ]
-    },
-    {
-      "id": 6145,
-      "tipo": "Aviso",
-      "codigo": "A683/2026",
-      "emision": "Sábado 12 de diciembre del 2026 a las 15:25 hrs.",
-      "fenomeno": "Precipitaciones",
-      "condicion": "Sistema frontal",
-      "desde": "la mañana del lunes 14 de diciembre del 2026",
-      "hasta": "la mañana del miércoles 16 de diciembre del 2026",
-      "observacion": "",
-      "zonas": "Magallanes (Cordillera Austral Norte, Cordillera Austral Sur, Insular Norte, Insular Central, Pampa Patagonica Norte)",
-      "titulo": "Precipitaciones Normales a Moderadas en zonas de la región de Magallanes",
-      "icono": "🌧️",
-      "color": "#fbbf24",
-      "regiones": [
-        "Magallanes"
-      ]
-    },
     {
       "id": 6144,
       "tipo": "Aviso",
@@ -105,381 +28,62 @@
       ]
     },
     {
-      "id": 6141,
+      "id": 6145,
       "tipo": "Aviso",
-      "codigo": "A681/2026",
-      "emision": "Sábado 12 de diciembre del 2026 a las 11:49 hrs.",
+      "codigo": "A683/2026",
+      "emision": "Sábado 12 de diciembre del 2026 a las 15:25 hrs.",
+      "fenomeno": "Precipitaciones",
+      "condicion": "Sistema frontal",
+      "desde": "la mañana del lunes 14 de diciembre del 2026",
+      "hasta": "la mañana del miércoles 16 de diciembre del 2026",
+      "observacion": "",
+      "zonas": "Magallanes (Cordillera Austral Norte, Cordillera Austral Sur, Insular Norte, Insular Central, Pampa Patagonica Norte)",
+      "titulo": "Precipitaciones Normales a Moderadas en zonas de la región de Magallanes",
+      "icono": "🌧️",
+      "color": "#fbbf24",
+      "regiones": [
+        "Magallanes"
+      ]
+    },
+    {
+      "id": 6149,
+      "tipo": "Aviso",
+      "codigo": "A685/2026",
+      "emision": "Sábado 12 de diciembre del 2026 a las 19:17 hrs.",
       "fenomeno": "Tormentas Eléctricas",
       "condicion": "Vaguada en altura",
       "desde": "la mañana del lunes 14 de diciembre del 2026",
       "hasta": "la noche del lunes 14 de diciembre del 2026",
       "observacion": "",
-      "zonas": "Tramo sur de Región de Antofagasta",
-      "titulo": "Probables Tormentas Eléctricas en Tramo sur de Región de Antofagasta",
+      "zonas": "Atacama (Precordillera, Cordillera)",
+      "titulo": "Probables Tormentas Eléctricas en zonas de la región de Atacama",
       "icono": "⚡",
       "color": "#fbbf24",
-      "poligono": [
-        [
-          -25.3763,
-          -70.4471
-        ],
-        [
-          -25.2298,
-          -69.9994
-        ],
-        [
-          -25.0955,
-          -69.527
-        ],
-        [
-          -24.9811,
-          -69.0436
-        ],
-        [
-          -24.8864,
-          -68.8074
-        ],
-        [
-          -24.7768,
-          -68.5602
-        ],
-        [
-          -24.8815,
-          -68.5052
-        ],
-        [
-          -24.9412,
-          -68.4338
-        ],
-        [
-          -25.0159,
-          -68.4174
-        ],
-        [
-          -25.0657,
-          -68.3679
-        ],
-        [
-          -25.1105,
-          -68.3569
-        ],
-        [
-          -25.1304,
-          -68.4283
-        ],
-        [
-          -25.2298,
-          -68.5272
-        ],
-        [
-          -25.3043,
-          -68.5492
-        ],
-        [
-          -25.3093,
-          -68.6371
-        ],
-        [
-          -25.3887,
-          -68.736
-        ],
-        [
-          -25.3688,
-          -69.0161
-        ],
-        [
-          -25.4631,
-          -68.9996
-        ],
-        [
-          -25.5325,
-          -69.0271
-        ],
-        [
-          -25.592,
-          -69.082
-        ],
-        [
-          -25.6811,
-          -69.0656
-        ],
-        [
-          -25.79,
-          -69.093
-        ],
-        [
-          -25.8345,
-          -69.1809
-        ],
-        [
-          -25.8741,
-          -69.3622
-        ],
-        [
-          -25.8691,
-          -69.4666
-        ],
-        [
-          -25.9333,
-          -69.4995
-        ],
-        [
-          -25.9432,
-          -69.6204
-        ],
-        [
-          -25.9086,
-          -69.7852
-        ],
-        [
-          -25.9432,
-          -69.8621
-        ],
-        [
-          -25.9037,
-          -69.9609
-        ],
-        [
-          -25.9729,
-          -70.0763
-        ],
-        [
-          -25.9185,
-          -70.2301
-        ],
-        [
-          -25.9086,
-          -70.2686
-        ],
-        [
-          -25.9235,
-          -70.351
-        ],
-        [
-          -25.9482,
-          -70.4498
-        ],
-        [
-          -25.9877,
-          -70.5377
-        ],
-        [
-          -26.0124,
-          -70.5872
-        ],
-        [
-          -26.0617,
-          -70.6366
-        ],
-        [
-          -26.0025,
-          -70.6366
-        ],
-        [
-          -25.8988,
-          -70.686
-        ],
-        [
-          -25.8246,
-          -70.7245
-        ],
-        [
-          -25.7603,
-          -70.7025
-        ],
-        [
-          -25.6613,
-          -70.6805
-        ],
-        [
-          -25.5524,
-          -70.6366
-        ],
-        [
-          -25.5028,
-          -70.6146
-        ],
-        [
-          -25.4532,
-          -70.5157
-        ],
-        [
-          -25.4036,
-          -70.4828
-        ]
-      ],
-      "puntos_area": {
-        "ANTOFAGASTA": {
-          "Flujos de barro/detritos (Aluvión)": {
-            "n": 5,
-            "alto": 5,
-            "af": 0
-          },
-          "Activación de quebradas": {
-            "n": 4,
-            "alto": 0,
-            "af": 0
-          },
-          "Subsidencia/Licuefacción/Socavamiento/Erosión": {
-            "n": 1,
-            "alto": 0,
-            "af": 0
-          },
-          "Congelamiento de caminos": {
-            "n": 1,
-            "alto": 1,
-            "af": 0
-          }
-        }
-      },
       "regiones": [
-        "Antofagasta"
+        "Atacama"
       ]
     },
     {
-      "id": 6131,
+      "id": 6154,
       "tipo": "Aviso",
-      "codigo": "A679/2026",
-      "emision": "Jueves 10 de diciembre del 2026 a las 15:09 hrs.",
-      "fenomeno": "Viento",
-      "condicion": "Jet costero",
-      "desde": "la mañana del domingo 13 de diciembre del 2026",
-      "hasta": "la noche del lunes 14 de diciembre del 2026",
-      "observacion": "Probabilidad de tormentas de arena",
-      "zonas": "Litoral de la Provincia de Huasco",
-      "titulo": "Viento Normal a Moderado en Litoral de la Provincia de Huasco",
-      "icono": "💨",
+      "codigo": "A684-2/2026",
+      "emision": "Lunes 14 de diciembre del 2026 a las 12:20 hrs.",
+      "fenomeno": "Altas Temperaturas",
+      "condicion": "Dorsal en altura",
+      "desde": "la tarde del lunes 14 de diciembre del 2026",
+      "hasta": "la tarde del jueves 17 de diciembre del 2026",
+      "observacion": "",
+      "zonas": "Tarapacá (Pampa) | Antofagasta (Pampa) | Atacama (Cordillera Costa y sectores de valles, Pampa, Precordillera) | Coquimbo (Litoral, Cordillera Costa, Precordillera y valles precordilleranos) | Valparaíso (Litoral) | O'Higgins (Litoral)",
+      "titulo": "Altas Temperaturas en zonas de las regiones de Tarapacá, Antofagasta, Atacama, Coquimbo, Valparaíso y O'Higgins",
+      "icono": "⚠️",
       "color": "#fbbf24",
-      "poligono": [
-        [
-          -29.1953,
-          -71.4908
-        ],
-        [
-          -29.1809,
-          -71.3947
-        ],
-        [
-          -29.133,
-          -71.3589
-        ],
-        [
-          -29.1402,
-          -71.3287
-        ],
-        [
-          -28.64,
-          -71.1392
-        ],
-        [
-          -28.4397,
-          -71.0733
-        ],
-        [
-          -27.9968,
-          -71.0294
-        ],
-        [
-          -27.9871,
-          -71.1475
-        ],
-        [
-          -28.1011,
-          -71.1475
-        ],
-        [
-          -28.135,
-          -71.1804
-        ],
-        [
-          -28.2342,
-          -71.1557
-        ],
-        [
-          -28.302,
-          -71.1914
-        ],
-        [
-          -28.3503,
-          -71.1584
-        ],
-        [
-          -28.3793,
-          -71.1914
-        ],
-        [
-          -28.4639,
-          -71.2079
-        ],
-        [
-          -28.4832,
-          -71.2573
-        ],
-        [
-          -28.5411,
-          -71.2518
-        ],
-        [
-          -28.5725,
-          -71.3068
-        ],
-        [
-          -28.6376,
-          -71.2793
-        ],
-        [
-          -28.7099,
-          -71.3177
-        ],
-        [
-          -28.7508,
-          -71.3644
-        ],
-        [
-          -28.7821,
-          -71.3727
-        ],
-        [
-          -28.8639,
-          -71.4825
-        ],
-        [
-          -28.9385,
-          -71.5182
-        ],
-        [
-          -28.9865,
-          -71.5073
-        ],
-        [
-          -29.0201,
-          -71.4963
-        ],
-        [
-          -29.0706,
-          -71.4771
-        ],
-        [
-          -29.145,
-          -71.5018
-        ]
-      ],
-      "puntos_area": {
-        "ATACAMA": {
-          "Interrupción de caminos": {
-            "n": 2,
-            "alto": 1,
-            "af": 0
-          },
-          "Activación de quebradas": {
-            "n": 20,
-            "alto": 20,
-            "af": 0
-          }
-        }
-      },
       "regiones": [
-        "Atacama"
+        "Antofagasta",
+        "Atacama",
+        "Coquimbo",
+        "O'Higgins",
+        "Tarapacá",
+        "Valparaíso"
       ]
     }
   ]
