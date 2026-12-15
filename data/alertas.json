@@ -1,12 +1,71 @@
 {
-  "actualizado": "2026-12-15T12:01:09.869283",
+  "actualizado": "2026-12-15T18:01:12.573157",
   "totales": {
-    "avisos": 2,
+    "avisos": 4,
     "alertas": 0,
     "alarmas": 0,
-    "total": 2
+    "total": 4
   },
   "alertas": [
+    {
+      "id": 6157,
+      "tipo": "Aviso",
+      "codigo": "A688/2026",
+      "emision": "Martes 15 de diciembre del 2026 a las 12:53 hrs.",
+      "fenomeno": "Tormentas Eléctricas",
+      "condicion": "Inestabilidad atmosférica",
+      "desde": "la tarde del miércoles 16 de diciembre del 2026",
+      "hasta": "la noche del miércoles 16 de diciembre del 2026",
+      "observacion": "",
+      "zonas": "Aysén (Insular Norte, Cordillera Austral Norte, Insular Sur, Cordillera Austral Sur)",
+      "titulo": "Probables Tormentas Eléctricas en zonas de la región de Aysén",
+      "icono": "⚡",
+      "color": "#fbbf24",
+      "regiones": [
+        "Aysén"
+      ]
+    },
+    {
+      "id": 6156,
+      "tipo": "Aviso",
+      "codigo": "A684-3/2026",
+      "emision": "Martes 15 de diciembre del 2026 a las 12:40 hrs.",
+      "fenomeno": "Altas Temperaturas",
+      "condicion": "Dorsal en altura",
+      "desde": "la tarde del martes 15 de diciembre del 2026",
+      "hasta": "la tarde del jueves 17 de diciembre del 2026",
+      "observacion": "",
+      "zonas": "Tarapacá (Pampa) | Antofagasta (Pampa, Precordillera Occidental, Precordillera Salar) | Atacama (Cordillera Costa y sectores de valles, Pampa, Precordillera) | Coquimbo (Litoral, Cordillera Costa, Precordillera y valles precordilleranos) | Valparaíso (Litoral) | O'Higgins (Litoral)",
+      "titulo": "Altas Temperaturas en zonas de las regiones de Tarapacá, Antofagasta, Atacama, Coquimbo, Valparaíso y O'Higgins",
+      "icono": "⚠️",
+      "color": "#fbbf24",
+      "regiones": [
+        "Antofagasta",
+        "Atacama",
+        "Coquimbo",
+        "O'Higgins",
+        "Tarapacá",
+        "Valparaíso"
+      ]
+    },
+    {
+      "id": 6155,
+      "tipo": "Aviso",
+      "codigo": "A687/2026",
+      "emision": "Martes 15 de diciembre del 2026 a las 10:42 hrs.",
+      "fenomeno": "Tormentas Eléctricas",
+      "condicion": "Inestabilidad atmosférica",
+      "desde": "la mañana del miércoles 16 de diciembre del 2026",
+      "hasta": "la noche del miércoles 16 de diciembre del 2026",
+      "observacion": "Probabilidad de precipitaciones fuertes en un corto período de tiempo",
+      "zonas": "Magallanes (Cordillera Austral Norte, Insular Norte, Pampa Patagonica Norte)",
+      "titulo": "Probables Tormentas Eléctricas en zonas de la región de Magallanes",
+      "icono": "⚡",
+      "color": "#fbbf24",
+      "regiones": [
+        "Magallanes"
+      ]
+    },
     {
       "id": 6145,
       "tipo": "Aviso",
@@ -23,29 +82,6 @@
       "color": "#fbbf24",
       "regiones": [
         "Magallanes"
-      ]
-    },
-    {
-      "id": 6154,
-      "tipo": "Aviso",
-      "codigo": "A684-2/2026",
-      "emision": "Lunes 14 de diciembre del 2026 a las 12:20 hrs.",
-      "fenomeno": "Altas Temperaturas",
-      "condicion": "Dorsal en altura",
-      "desde": "la tarde del lunes 14 de diciembre del 2026",
-      "hasta": "la tarde del jueves 17 de diciembre del 2026",
-      "observacion": "",
-      "zonas": "Tarapacá (Pampa) | Antofagasta (Pampa) | Atacama (Cordillera Costa y sectores de valles, Pampa, Precordillera) | Coquimbo (Litoral, Cordillera Costa, Precordillera y valles precordilleranos) | Valparaíso (Litoral) | O'Higgins (Litoral)",
-      "titulo": "Altas Temperaturas en zonas de las regiones de Tarapacá, Antofagasta, Atacama, Coquimbo, Valparaíso y O'Higgins",
-      "icono": "⚠️",
-      "color": "#fbbf24",
-      "regiones": [
-        "Antofagasta",
-        "Atacama",
-        "Coquimbo",
-        "O'Higgins",
-        "Tarapacá",
-        "Valparaíso"
       ]
     }
   ]
