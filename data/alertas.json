@@ -1,110 +1,28 @@
 {
-  "actualizado": "2026-12-16T18:01:15.096899",
+  "actualizado": "2026-12-16T19:01:39.881811",
   "totales": {
-    "avisos": 7,
+    "avisos": 6,
     "alertas": 1,
     "alarmas": 0,
-    "total": 8
+    "total": 7
   },
   "alertas": [
     {
-      "id": 6163,
+      "id": 6155,
       "tipo": "Aviso",
-      "codigo": "A684-4/2026",
-      "emision": "Miércoles 16 de diciembre del 2026 a las 11:50 hrs.",
-      "fenomeno": "Altas Temperaturas",
-      "condicion": "Dorsal en altura",
-      "desde": "la tarde del miércoles 16 de diciembre del 2026",
-      "hasta": "la tarde del jueves 17 de diciembre del 2026",
-      "observacion": "",
-      "zonas": "Antofagasta (Precordillera Occidental, Precordillera Salar) | Atacama (Cordillera Costa y sectores de valles, Pampa, Precordillera) | Coquimbo (Litoral, Cordillera Costa, Precordillera y valles precordilleranos) | Valparaíso (Litoral) | Metropolitana (Cordillera Costa) | O'Higgins (Litoral)",
-      "titulo": "Altas Temperaturas en zonas desde la región de Antofagasta a la región de O'Higgins",
-      "icono": "⚠️",
-      "color": "#fbbf24",
-      "regiones": [
-        "Antofagasta",
-        "Atacama",
-        "Coquimbo",
-        "Metropolitana",
-        "O'Higgins",
-        "Valparaíso"
-      ]
-    },
-    {
-      "id": 6162,
-      "tipo": "Alerta",
-      "codigo": "AA209/2026",
-      "emision": "Miércoles 16 de diciembre del 2026 a las 11:49 hrs.",
-      "fenomeno": "Altas Temperaturas",
-      "condicion": "Dorsal en altura",
-      "desde": "la tarde del miércoles 16 de diciembre del 2026",
-      "hasta": "la noche del miércoles 16 de diciembre del 2026",
-      "observacion": "",
-      "zonas": "Tarapacá (Pampa) | Antofagasta (Pampa)",
-      "titulo": "Evento de Altas Temperaturas Extremas en pampa de las regiones de Tarapacá y Antofagasta",
-      "icono": "⚠️",
-      "color": "#f97316",
-      "regiones": [
-        "Antofagasta",
-        "Tarapacá"
-      ]
-    },
-    {
-      "id": 6161,
-      "tipo": "Aviso",
-      "codigo": "A691/2026",
-      "emision": "Miércoles 16 de diciembre del 2026 a las 11:51 hrs.",
-      "fenomeno": "Precipitaciones",
-      "condicion": "Sistema frontal",
-      "desde": "la mañana del jueves 17 de diciembre del 2026",
-      "hasta": "la tarde del jueves 17 de diciembre del 2026",
-      "observacion": "",
-      "zonas": "La Araucanía (Precordillera, Cordillera) | Los Ríos (Precordillera, Cordillera) | Los Lagos (Precordillera, Cordillera)",
-      "titulo": "Precipitaciones Normales a Moderadas en corto periodo de tiempo en zonas de las regiones de La Araucanía, Los Ríos y Los Lagos",
-      "icono": "🌧️",
-      "color": "#fbbf24",
-      "regiones": [
-        "La Araucanía",
-        "Los Lagos",
-        "Los Ríos"
-      ]
-    },
-    {
-      "id": 6160,
-      "tipo": "Aviso",
-      "codigo": "A690/2026",
-      "emision": "Miércoles 16 de diciembre del 2026 a las 10:59 hrs.",
+      "codigo": "A687/2026",
+      "emision": "Martes 15 de diciembre del 2026 a las 10:42 hrs.",
       "fenomeno": "Tormentas Eléctricas",
       "condicion": "Inestabilidad atmosférica",
-      "desde": "la mañana del jueves 17 de diciembre del 2026",
-      "hasta": "la noche del jueves 17 de diciembre del 2026",
-      "observacion": "",
-      "zonas": "La Araucanía, Los Ríos y Los Lagos",
-      "titulo": "Probables Tormentas Eléctricas en las regiones de La Araucanía, Los Ríos y Los Lagos",
+      "desde": "la mañana del miércoles 16 de diciembre del 2026",
+      "hasta": "la noche del miércoles 16 de diciembre del 2026",
+      "observacion": "Probabilidad de precipitaciones fuertes en un corto período de tiempo",
+      "zonas": "Magallanes (Cordillera Austral Norte, Insular Norte, Pampa Patagonica Norte)",
+      "titulo": "Probables Tormentas Eléctricas en zonas de la región de Magallanes",
       "icono": "⚡",
       "color": "#fbbf24",
       "regiones": [
-        "La Araucanía",
-        "Los Lagos",
-        "Los Ríos"
-      ]
-    },
-    {
-      "id": 6159,
-      "tipo": "Aviso",
-      "codigo": "A688-1/2026",
-      "emision": "Martes 15 de diciembre del 2026 a las 15:35 hrs.",
-      "fenomeno": "Tormentas Eléctricas",
-      "condicion": "Inestabilidad atmosférica",
-      "desde": "la tarde del miércoles 16 de diciembre del 2026",
-      "hasta": "la noche del miércoles 16 de diciembre del 2026",
-      "observacion": "",
-      "zonas": "Aysén (Insular Norte, Litoral Interior Norte, Cordillera Austral Norte, Insular Sur, Cordillera Austral Sur)",
-      "titulo": "Probables Tormentas Eléctricas en zonas de la región de Aysén",
-      "icono": "⚡",
-      "color": "#fbbf24",
-      "regiones": [
-        "Aysén"
+        "Magallanes"
       ]
     },
     {
@@ -225,39 +143,103 @@
       ]
     },
     {
-      "id": 6155,
+      "id": 6159,
       "tipo": "Aviso",
-      "codigo": "A687/2026",
-      "emision": "Martes 15 de diciembre del 2026 a las 10:42 hrs.",
+      "codigo": "A688-1/2026",
+      "emision": "Martes 15 de diciembre del 2026 a las 15:35 hrs.",
       "fenomeno": "Tormentas Eléctricas",
       "condicion": "Inestabilidad atmosférica",
-      "desde": "la mañana del miércoles 16 de diciembre del 2026",
+      "desde": "la tarde del miércoles 16 de diciembre del 2026",
       "hasta": "la noche del miércoles 16 de diciembre del 2026",
-      "observacion": "Probabilidad de precipitaciones fuertes en un corto período de tiempo",
-      "zonas": "Magallanes (Cordillera Austral Norte, Insular Norte, Pampa Patagonica Norte)",
-      "titulo": "Probables Tormentas Eléctricas en zonas de la región de Magallanes",
+      "observacion": "",
+      "zonas": "Aysén (Insular Norte, Litoral Interior Norte, Cordillera Austral Norte, Insular Sur, Cordillera Austral Sur)",
+      "titulo": "Probables Tormentas Eléctricas en zonas de la región de Aysén",
       "icono": "⚡",
       "color": "#fbbf24",
       "regiones": [
-        "Magallanes"
+        "Aysén"
       ]
     },
     {
-      "id": 6145,
+      "id": 6160,
       "tipo": "Aviso",
-      "codigo": "A683/2026",
-      "emision": "Sábado 12 de diciembre del 2026 a las 15:25 hrs.",
+      "codigo": "A690/2026",
+      "emision": "Miércoles 16 de diciembre del 2026 a las 10:59 hrs.",
+      "fenomeno": "Tormentas Eléctricas",
+      "condicion": "Inestabilidad atmosférica",
+      "desde": "la mañana del jueves 17 de diciembre del 2026",
+      "hasta": "la noche del jueves 17 de diciembre del 2026",
+      "observacion": "",
+      "zonas": "La Araucanía, Los Ríos y Los Lagos",
+      "titulo": "Probables Tormentas Eléctricas en las regiones de La Araucanía, Los Ríos y Los Lagos",
+      "icono": "⚡",
+      "color": "#fbbf24",
+      "regiones": [
+        "La Araucanía",
+        "Los Lagos",
+        "Los Ríos"
+      ]
+    },
+    {
+      "id": 6161,
+      "tipo": "Aviso",
+      "codigo": "A691/2026",
+      "emision": "Miércoles 16 de diciembre del 2026 a las 11:51 hrs.",
       "fenomeno": "Precipitaciones",
       "condicion": "Sistema frontal",
-      "desde": "la mañana del lunes 14 de diciembre del 2026",
-      "hasta": "la mañana del miércoles 16 de diciembre del 2026",
+      "desde": "la mañana del jueves 17 de diciembre del 2026",
+      "hasta": "la tarde del jueves 17 de diciembre del 2026",
       "observacion": "",
-      "zonas": "Magallanes (Cordillera Austral Norte, Cordillera Austral Sur, Insular Norte, Insular Central, Pampa Patagonica Norte)",
-      "titulo": "Precipitaciones Normales a Moderadas en zonas de la región de Magallanes",
+      "zonas": "La Araucanía (Precordillera, Cordillera) | Los Ríos (Precordillera, Cordillera) | Los Lagos (Precordillera, Cordillera)",
+      "titulo": "Precipitaciones Normales a Moderadas en corto periodo de tiempo en zonas de las regiones de La Araucanía, Los Ríos y Los Lagos",
       "icono": "🌧️",
       "color": "#fbbf24",
       "regiones": [
-        "Magallanes"
+        "La Araucanía",
+        "Los Lagos",
+        "Los Ríos"
+      ]
+    },
+    {
+      "id": 6162,
+      "tipo": "Alerta",
+      "codigo": "AA209/2026",
+      "emision": "Miércoles 16 de diciembre del 2026 a las 11:49 hrs.",
+      "fenomeno": "Altas Temperaturas",
+      "condicion": "Dorsal en altura",
+      "desde": "la tarde del miércoles 16 de diciembre del 2026",
+      "hasta": "la noche del miércoles 16 de diciembre del 2026",
+      "observacion": "",
+      "zonas": "Tarapacá (Pampa) | Antofagasta (Pampa)",
+      "titulo": "Evento de Altas Temperaturas Extremas en pampa de las regiones de Tarapacá y Antofagasta",
+      "icono": "⚠️",
+      "color": "#f97316",
+      "regiones": [
+        "Antofagasta",
+        "Tarapacá"
+      ]
+    },
+    {
+      "id": 6163,
+      "tipo": "Aviso",
+      "codigo": "A684-4/2026",
+      "emision": "Miércoles 16 de diciembre del 2026 a las 11:50 hrs.",
+      "fenomeno": "Altas Temperaturas",
+      "condicion": "Dorsal en altura",
+      "desde": "la tarde del miércoles 16 de diciembre del 2026",
+      "hasta": "la tarde del jueves 17 de diciembre del 2026",
+      "observacion": "",
+      "zonas": "Antofagasta (Precordillera Occidental, Precordillera Salar) | Atacama (Cordillera Costa y sectores de valles, Pampa, Precordillera) | Coquimbo (Litoral, Cordillera Costa, Precordillera y valles precordilleranos) | Valparaíso (Litoral) | Metropolitana (Cordillera Costa) | O'Higgins (Litoral)",
+      "titulo": "Altas Temperaturas en zonas desde la región de Antofagasta a la región de O'Higgins",
+      "icono": "⚠️",
+      "color": "#fbbf24",
+      "regiones": [
+        "Antofagasta",
+        "Atacama",
+        "Coquimbo",
+        "Metropolitana",
+        "O'Higgins",
+        "Valparaíso"
       ]
     }
   ]
