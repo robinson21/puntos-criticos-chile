@@ -1,12 +1,94 @@
 {
-  "actualizado": "2026-12-16T12:01:10.761130",
+  "actualizado": "2026-12-16T18:01:15.096899",
   "totales": {
-    "avisos": 5,
-    "alertas": 0,
+    "avisos": 7,
+    "alertas": 1,
     "alarmas": 0,
-    "total": 5
+    "total": 8
   },
   "alertas": [
+    {
+      "id": 6163,
+      "tipo": "Aviso",
+      "codigo": "A684-4/2026",
+      "emision": "Miércoles 16 de diciembre del 2026 a las 11:50 hrs.",
+      "fenomeno": "Altas Temperaturas",
+      "condicion": "Dorsal en altura",
+      "desde": "la tarde del miércoles 16 de diciembre del 2026",
+      "hasta": "la tarde del jueves 17 de diciembre del 2026",
+      "observacion": "",
+      "zonas": "Antofagasta (Precordillera Occidental, Precordillera Salar) | Atacama (Cordillera Costa y sectores de valles, Pampa, Precordillera) | Coquimbo (Litoral, Cordillera Costa, Precordillera y valles precordilleranos) | Valparaíso (Litoral) | Metropolitana (Cordillera Costa) | O'Higgins (Litoral)",
+      "titulo": "Altas Temperaturas en zonas desde la región de Antofagasta a la región de O'Higgins",
+      "icono": "⚠️",
+      "color": "#fbbf24",
+      "regiones": [
+        "Antofagasta",
+        "Atacama",
+        "Coquimbo",
+        "Metropolitana",
+        "O'Higgins",
+        "Valparaíso"
+      ]
+    },
+    {
+      "id": 6162,
+      "tipo": "Alerta",
+      "codigo": "AA209/2026",
+      "emision": "Miércoles 16 de diciembre del 2026 a las 11:49 hrs.",
+      "fenomeno": "Altas Temperaturas",
+      "condicion": "Dorsal en altura",
+      "desde": "la tarde del miércoles 16 de diciembre del 2026",
+      "hasta": "la noche del miércoles 16 de diciembre del 2026",
+      "observacion": "",
+      "zonas": "Tarapacá (Pampa) | Antofagasta (Pampa)",
+      "titulo": "Evento de Altas Temperaturas Extremas en pampa de las regiones de Tarapacá y Antofagasta",
+      "icono": "⚠️",
+      "color": "#f97316",
+      "regiones": [
+        "Antofagasta",
+        "Tarapacá"
+      ]
+    },
+    {
+      "id": 6161,
+      "tipo": "Aviso",
+      "codigo": "A691/2026",
+      "emision": "Miércoles 16 de diciembre del 2026 a las 11:51 hrs.",
+      "fenomeno": "Precipitaciones",
+      "condicion": "Sistema frontal",
+      "desde": "la mañana del jueves 17 de diciembre del 2026",
+      "hasta": "la tarde del jueves 17 de diciembre del 2026",
+      "observacion": "",
+      "zonas": "La Araucanía (Precordillera, Cordillera) | Los Ríos (Precordillera, Cordillera) | Los Lagos (Precordillera, Cordillera)",
+      "titulo": "Precipitaciones Normales a Moderadas en corto periodo de tiempo en zonas de las regiones de La Araucanía, Los Ríos y Los Lagos",
+      "icono": "🌧️",
+      "color": "#fbbf24",
+      "regiones": [
+        "La Araucanía",
+        "Los Lagos",
+        "Los Ríos"
+      ]
+    },
+    {
+      "id": 6160,
+      "tipo": "Aviso",
+      "codigo": "A690/2026",
+      "emision": "Miércoles 16 de diciembre del 2026 a las 10:59 hrs.",
+      "fenomeno": "Tormentas Eléctricas",
+      "condicion": "Inestabilidad atmosférica",
+      "desde": "la mañana del jueves 17 de diciembre del 2026",
+      "hasta": "la noche del jueves 17 de diciembre del 2026",
+      "observacion": "",
+      "zonas": "La Araucanía, Los Ríos y Los Lagos",
+      "titulo": "Probables Tormentas Eléctricas en las regiones de La Araucanía, Los Ríos y Los Lagos",
+      "icono": "⚡",
+      "color": "#fbbf24",
+      "regiones": [
+        "La Araucanía",
+        "Los Lagos",
+        "Los Ríos"
+      ]
+    },
     {
       "id": 6159,
       "tipo": "Aviso",
@@ -140,29 +222,6 @@
       },
       "regiones": [
         "Atacama"
-      ]
-    },
-    {
-      "id": 6156,
-      "tipo": "Aviso",
-      "codigo": "A684-3/2026",
-      "emision": "Martes 15 de diciembre del 2026 a las 12:40 hrs.",
-      "fenomeno": "Altas Temperaturas",
-      "condicion": "Dorsal en altura",
-      "desde": "la tarde del martes 15 de diciembre del 2026",
-      "hasta": "la tarde del jueves 17 de diciembre del 2026",
-      "observacion": "",
-      "zonas": "Tarapacá (Pampa) | Antofagasta (Pampa, Precordillera Occidental, Precordillera Salar) | Atacama (Cordillera Costa y sectores de valles, Pampa, Precordillera) | Coquimbo (Litoral, Cordillera Costa, Precordillera y valles precordilleranos) | Valparaíso (Litoral) | O'Higgins (Litoral)",
-      "titulo": "Altas Temperaturas en zonas de las regiones de Tarapacá, Antofagasta, Atacama, Coquimbo, Valparaíso y O'Higgins",
-      "icono": "⚠️",
-      "color": "#fbbf24",
-      "regiones": [
-        "Antofagasta",
-        "Atacama",
-        "Coquimbo",
-        "O'Higgins",
-        "Tarapacá",
-        "Valparaíso"
       ]
     },
     {
