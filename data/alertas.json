@@ -1,30 +1,12 @@
 {
-  "actualizado": "2026-12-17T00:01:06.774324",
+  "actualizado": "2026-12-17T06:01:12.870365",
   "totales": {
-    "avisos": 6,
+    "avisos": 4,
     "alertas": 0,
     "alarmas": 0,
-    "total": 6
+    "total": 4
   },
   "alertas": [
-    {
-      "id": 6155,
-      "tipo": "Aviso",
-      "codigo": "A687/2026",
-      "emision": "Martes 15 de diciembre del 2026 a las 10:42 hrs.",
-      "fenomeno": "Tormentas Eléctricas",
-      "condicion": "Inestabilidad atmosférica",
-      "desde": "la mañana del miércoles 16 de diciembre del 2026",
-      "hasta": "la noche del miércoles 16 de diciembre del 2026",
-      "observacion": "Probabilidad de precipitaciones fuertes en un corto período de tiempo",
-      "zonas": "Magallanes (Cordillera Austral Norte, Insular Norte, Pampa Patagonica Norte)",
-      "titulo": "Probables Tormentas Eléctricas en zonas de la región de Magallanes",
-      "icono": "⚡",
-      "color": "#fbbf24",
-      "regiones": [
-        "Magallanes"
-      ]
-    },
     {
       "id": 6158,
       "tipo": "Aviso",
@@ -140,24 +122,6 @@
       },
       "regiones": [
         "Atacama"
-      ]
-    },
-    {
-      "id": 6159,
-      "tipo": "Aviso",
-      "codigo": "A688-1/2026",
-      "emision": "Martes 15 de diciembre del 2026 a las 15:35 hrs.",
-      "fenomeno": "Tormentas Eléctricas",
-      "condicion": "Inestabilidad atmosférica",
-      "desde": "la tarde del miércoles 16 de diciembre del 2026",
-      "hasta": "la noche del miércoles 16 de diciembre del 2026",
-      "observacion": "",
-      "zonas": "Aysén (Insular Norte, Litoral Interior Norte, Cordillera Austral Norte, Insular Sur, Cordillera Austral Sur)",
-      "titulo": "Probables Tormentas Eléctricas en zonas de la región de Aysén",
-      "icono": "⚡",
-      "color": "#fbbf24",
-      "regiones": [
-        "Aysén"
       ]
     },
     {
