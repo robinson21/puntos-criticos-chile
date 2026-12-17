@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-17T07:01:52.674380",
+  "actualizado": "2026-12-17T12:01:09.684971",
   "totales": {
     "avisos": 4,
     "alertas": 0,
@@ -7,6 +7,70 @@
     "total": 4
   },
   "alertas": [
+    {
+      "id": 6165,
+      "tipo": "Aviso",
+      "codigo": "A691-2/2026",
+      "emision": "Jueves 17 de diciembre del 2026 a las 06:53 hrs.",
+      "fenomeno": "Precipitaciones",
+      "condicion": "Sistema frontal",
+      "desde": "la mañana del jueves 17 de diciembre del 2026",
+      "hasta": "la tarde del jueves 17 de diciembre del 2026",
+      "observacion": "",
+      "zonas": "Biobío (Precordillera) | La Araucanía (Precordillera, Cordillera) | Los Ríos (Precordillera, Cordillera) | Los Lagos (Precordillera, Cordillera)",
+      "titulo": "Precipitaciones Normales a Moderadas en corto periodo de tiempo en zonas desde la región del Biobío a la región de Los Lagos",
+      "icono": "🌧️",
+      "color": "#fbbf24",
+      "regiones": [
+        "Biobío",
+        "La Araucanía",
+        "Los Lagos",
+        "Los Ríos"
+      ]
+    },
+    {
+      "id": 6163,
+      "tipo": "Aviso",
+      "codigo": "A684-4/2026",
+      "emision": "Miércoles 16 de diciembre del 2026 a las 11:50 hrs.",
+      "fenomeno": "Altas Temperaturas",
+      "condicion": "Dorsal en altura",
+      "desde": "la tarde del miércoles 16 de diciembre del 2026",
+      "hasta": "la tarde del jueves 17 de diciembre del 2026",
+      "observacion": "",
+      "zonas": "Antofagasta (Precordillera Occidental, Precordillera Salar) | Atacama (Cordillera Costa y sectores de valles, Pampa, Precordillera) | Coquimbo (Litoral, Cordillera Costa, Precordillera y valles precordilleranos) | Valparaíso (Litoral) | Metropolitana (Cordillera Costa) | O'Higgins (Litoral)",
+      "titulo": "Altas Temperaturas en zonas desde la región de Antofagasta a la región de O'Higgins",
+      "icono": "⚠️",
+      "color": "#fbbf24",
+      "regiones": [
+        "Antofagasta",
+        "Atacama",
+        "Coquimbo",
+        "Metropolitana",
+        "O'Higgins",
+        "Valparaíso"
+      ]
+    },
+    {
+      "id": 6160,
+      "tipo": "Aviso",
+      "codigo": "A690/2026",
+      "emision": "Miércoles 16 de diciembre del 2026 a las 10:59 hrs.",
+      "fenomeno": "Tormentas Eléctricas",
+      "condicion": "Inestabilidad atmosférica",
+      "desde": "la mañana del jueves 17 de diciembre del 2026",
+      "hasta": "la noche del jueves 17 de diciembre del 2026",
+      "observacion": "",
+      "zonas": "La Araucanía, Los Ríos y Los Lagos",
+      "titulo": "Probables Tormentas Eléctricas en las regiones de La Araucanía, Los Ríos y Los Lagos",
+      "icono": "⚡",
+      "color": "#fbbf24",
+      "regiones": [
+        "La Araucanía",
+        "Los Lagos",
+        "Los Ríos"
+      ]
+    },
     {
       "id": 6158,
       "tipo": "Aviso",
@@ -122,70 +186,6 @@
       },
       "regiones": [
         "Atacama"
-      ]
-    },
-    {
-      "id": 6160,
-      "tipo": "Aviso",
-      "codigo": "A690/2026",
-      "emision": "Miércoles 16 de diciembre del 2026 a las 10:59 hrs.",
-      "fenomeno": "Tormentas Eléctricas",
-      "condicion": "Inestabilidad atmosférica",
-      "desde": "la mañana del jueves 17 de diciembre del 2026",
-      "hasta": "la noche del jueves 17 de diciembre del 2026",
-      "observacion": "",
-      "zonas": "La Araucanía, Los Ríos y Los Lagos",
-      "titulo": "Probables Tormentas Eléctricas en las regiones de La Araucanía, Los Ríos y Los Lagos",
-      "icono": "⚡",
-      "color": "#fbbf24",
-      "regiones": [
-        "La Araucanía",
-        "Los Lagos",
-        "Los Ríos"
-      ]
-    },
-    {
-      "id": 6163,
-      "tipo": "Aviso",
-      "codigo": "A684-4/2026",
-      "emision": "Miércoles 16 de diciembre del 2026 a las 11:50 hrs.",
-      "fenomeno": "Altas Temperaturas",
-      "condicion": "Dorsal en altura",
-      "desde": "la tarde del miércoles 16 de diciembre del 2026",
-      "hasta": "la tarde del jueves 17 de diciembre del 2026",
-      "observacion": "",
-      "zonas": "Antofagasta (Precordillera Occidental, Precordillera Salar) | Atacama (Cordillera Costa y sectores de valles, Pampa, Precordillera) | Coquimbo (Litoral, Cordillera Costa, Precordillera y valles precordilleranos) | Valparaíso (Litoral) | Metropolitana (Cordillera Costa) | O'Higgins (Litoral)",
-      "titulo": "Altas Temperaturas en zonas desde la región de Antofagasta a la región de O'Higgins",
-      "icono": "⚠️",
-      "color": "#fbbf24",
-      "regiones": [
-        "Antofagasta",
-        "Atacama",
-        "Coquimbo",
-        "Metropolitana",
-        "O'Higgins",
-        "Valparaíso"
-      ]
-    },
-    {
-      "id": 6164,
-      "tipo": "Aviso",
-      "codigo": "A691-1/2026",
-      "emision": "Miércoles 16 de diciembre del 2026 a las 18:46 hrs.",
-      "fenomeno": "Precipitaciones",
-      "condicion": "Sistema frontal",
-      "desde": "la mañana del jueves 17 de diciembre del 2026",
-      "hasta": "la tarde del jueves 17 de diciembre del 2026",
-      "observacion": "",
-      "zonas": "Biobío (Precordillera) | La Araucanía (Precordillera, Cordillera) | Los Ríos (Precordillera, Cordillera) | Los Lagos (Precordillera, Cordillera)",
-      "titulo": "Precipitaciones Normales a Moderadas en corto periodo de tiempo en zonas desde la región del Biobío a la región de Los Lagos",
-      "icono": "🌧️",
-      "color": "#fbbf24",
-      "regiones": [
-        "Biobío",
-        "La Araucanía",
-        "Los Lagos",
-        "Los Ríos"
       ]
     }
   ]
