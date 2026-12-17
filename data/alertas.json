@@ -1,10 +1,10 @@
 {
-  "actualizado": "2026-12-16T19:01:39.881811",
+  "actualizado": "2026-12-17T00:01:06.774324",
   "totales": {
     "avisos": 6,
-    "alertas": 1,
+    "alertas": 0,
     "alarmas": 0,
-    "total": 7
+    "total": 6
   },
   "alertas": [
     {
@@ -181,45 +181,6 @@
       ]
     },
     {
-      "id": 6161,
-      "tipo": "Aviso",
-      "codigo": "A691/2026",
-      "emision": "Miércoles 16 de diciembre del 2026 a las 11:51 hrs.",
-      "fenomeno": "Precipitaciones",
-      "condicion": "Sistema frontal",
-      "desde": "la mañana del jueves 17 de diciembre del 2026",
-      "hasta": "la tarde del jueves 17 de diciembre del 2026",
-      "observacion": "",
-      "zonas": "La Araucanía (Precordillera, Cordillera) | Los Ríos (Precordillera, Cordillera) | Los Lagos (Precordillera, Cordillera)",
-      "titulo": "Precipitaciones Normales a Moderadas en corto periodo de tiempo en zonas de las regiones de La Araucanía, Los Ríos y Los Lagos",
-      "icono": "🌧️",
-      "color": "#fbbf24",
-      "regiones": [
-        "La Araucanía",
-        "Los Lagos",
-        "Los Ríos"
-      ]
-    },
-    {
-      "id": 6162,
-      "tipo": "Alerta",
-      "codigo": "AA209/2026",
-      "emision": "Miércoles 16 de diciembre del 2026 a las 11:49 hrs.",
-      "fenomeno": "Altas Temperaturas",
-      "condicion": "Dorsal en altura",
-      "desde": "la tarde del miércoles 16 de diciembre del 2026",
-      "hasta": "la noche del miércoles 16 de diciembre del 2026",
-      "observacion": "",
-      "zonas": "Tarapacá (Pampa) | Antofagasta (Pampa)",
-      "titulo": "Evento de Altas Temperaturas Extremas en pampa de las regiones de Tarapacá y Antofagasta",
-      "icono": "⚠️",
-      "color": "#f97316",
-      "regiones": [
-        "Antofagasta",
-        "Tarapacá"
-      ]
-    },
-    {
       "id": 6163,
       "tipo": "Aviso",
       "codigo": "A684-4/2026",
@@ -240,6 +201,27 @@
         "Metropolitana",
         "O'Higgins",
         "Valparaíso"
+      ]
+    },
+    {
+      "id": 6164,
+      "tipo": "Aviso",
+      "codigo": "A691-1/2026",
+      "emision": "Miércoles 16 de diciembre del 2026 a las 18:46 hrs.",
+      "fenomeno": "Precipitaciones",
+      "condicion": "Sistema frontal",
+      "desde": "la mañana del jueves 17 de diciembre del 2026",
+      "hasta": "la tarde del jueves 17 de diciembre del 2026",
+      "observacion": "",
+      "zonas": "Biobío (Precordillera) | La Araucanía (Precordillera, Cordillera) | Los Ríos (Precordillera, Cordillera) | Los Lagos (Precordillera, Cordillera)",
+      "titulo": "Precipitaciones Normales a Moderadas en corto periodo de tiempo en zonas desde la región del Biobío a la región de Los Lagos",
+      "icono": "🌧️",
+      "color": "#fbbf24",
+      "regiones": [
+        "Biobío",
+        "La Araucanía",
+        "Los Lagos",
+        "Los Ríos"
       ]
     }
   ]
