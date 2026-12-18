@@ -1,12 +1,31 @@
 {
-  "actualizado": "2026-12-17T19:01:44.385609",
+  "actualizado": "2026-12-18T00:01:06.383009",
   "totales": {
-    "avisos": 5,
+    "avisos": 6,
     "alertas": 0,
     "alarmas": 0,
-    "total": 5
+    "total": 6
   },
   "alertas": [
+    {
+      "id": 6168,
+      "tipo": "Aviso",
+      "codigo": "A693/2026",
+      "emision": "Jueves 17 de diciembre del 2026 a las 16:31 hrs.",
+      "fenomeno": "Tormentas Eléctricas",
+      "condicion": "Inestabilidad atmosférica",
+      "desde": "la tarde del jueves 17 de diciembre del 2026",
+      "hasta": "la noche del jueves 17 de diciembre del 2026",
+      "observacion": "Asociadas con Chubascos aislados",
+      "zonas": "&Ntilde;uble (Valle, Precordillera, Cordillera) | Biobío (Valle, Precordillera, Cordillera)",
+      "titulo": "Probables Tormentas Eléctricas en zonas de las regiones de &Ntilde;uble y Biobío",
+      "icono": "⚡",
+      "color": "#fbbf24",
+      "regiones": [
+        "Biobío",
+        "Ñuble"
+      ]
+    },
     {
       "id": 6167,
       "tipo": "Aviso",
