@@ -1,111 +1,12 @@
 {
-  "actualizado": "2026-12-18T00:01:06.383009",
+  "actualizado": "2026-12-18T06:01:13.482013",
   "totales": {
-    "avisos": 6,
+    "avisos": 4,
     "alertas": 0,
     "alarmas": 0,
-    "total": 6
+    "total": 4
   },
   "alertas": [
-    {
-      "id": 6168,
-      "tipo": "Aviso",
-      "codigo": "A693/2026",
-      "emision": "Jueves 17 de diciembre del 2026 a las 16:31 hrs.",
-      "fenomeno": "Tormentas Eléctricas",
-      "condicion": "Inestabilidad atmosférica",
-      "desde": "la tarde del jueves 17 de diciembre del 2026",
-      "hasta": "la noche del jueves 17 de diciembre del 2026",
-      "observacion": "Asociadas con Chubascos aislados",
-      "zonas": "&Ntilde;uble (Valle, Precordillera, Cordillera) | Biobío (Valle, Precordillera, Cordillera)",
-      "titulo": "Probables Tormentas Eléctricas en zonas de las regiones de &Ntilde;uble y Biobío",
-      "icono": "⚡",
-      "color": "#fbbf24",
-      "regiones": [
-        "Biobío",
-        "Ñuble"
-      ]
-    },
-    {
-      "id": 6167,
-      "tipo": "Aviso",
-      "codigo": "A684-5/2026",
-      "emision": "Jueves 17 de diciembre del 2026 a las 14:22 hrs.",
-      "fenomeno": "Altas Temperaturas",
-      "condicion": "Dorsal en altura",
-      "desde": "la tarde del jueves 17 de diciembre del 2026",
-      "hasta": "la tarde del domingo 20 de diciembre del 2026",
-      "observacion": "",
-      "zonas": "Antofagasta (Precordillera Occidental, Precordillera Salar) | Atacama (Cordillera Costa y sectores de valles, Pampa, Precordillera) | Coquimbo (Litoral, Cordillera Costa, Precordillera y valles precordilleranos) | Valparaíso (Litoral, Cordillera Costa)",
-      "titulo": "Altas Temperaturas en zonas desde la región de Antofagasta a la región de Valparaíso",
-      "icono": "⚠️",
-      "color": "#fbbf24",
-      "regiones": [
-        "Antofagasta",
-        "Atacama",
-        "Coquimbo",
-        "Valparaíso"
-      ]
-    },
-    {
-      "id": 6166,
-      "tipo": "Aviso",
-      "codigo": "A692/2026",
-      "emision": "Jueves 17 de diciembre del 2026 a las 14:22 hrs.",
-      "fenomeno": "Tormentas Eléctricas",
-      "condicion": "Inestabilidad atmosférica",
-      "desde": "la tarde del viernes 18 de diciembre del 2026",
-      "hasta": "la noche del viernes 18 de diciembre del 2026",
-      "observacion": "",
-      "zonas": "Magallanes (Cordillera Austral Norte, Insular Norte)",
-      "titulo": "Probables Tormentas Eléctricas en zonas de la región de Magallanes",
-      "icono": "⚡",
-      "color": "#fbbf24",
-      "regiones": [
-        "Magallanes"
-      ]
-    },
-    {
-      "id": 6165,
-      "tipo": "Aviso",
-      "codigo": "A691-2/2026",
-      "emision": "Jueves 17 de diciembre del 2026 a las 06:53 hrs.",
-      "fenomeno": "Precipitaciones",
-      "condicion": "Sistema frontal",
-      "desde": "la mañana del jueves 17 de diciembre del 2026",
-      "hasta": "la tarde del jueves 17 de diciembre del 2026",
-      "observacion": "",
-      "zonas": "Biobío (Precordillera) | La Araucanía (Precordillera, Cordillera) | Los Ríos (Precordillera, Cordillera) | Los Lagos (Precordillera, Cordillera)",
-      "titulo": "Precipitaciones Normales a Moderadas en corto periodo de tiempo en zonas desde la región del Biobío a la región de Los Lagos",
-      "icono": "🌧️",
-      "color": "#fbbf24",
-      "regiones": [
-        "Biobío",
-        "La Araucanía",
-        "Los Lagos",
-        "Los Ríos"
-      ]
-    },
-    {
-      "id": 6160,
-      "tipo": "Aviso",
-      "codigo": "A690/2026",
-      "emision": "Miércoles 16 de diciembre del 2026 a las 10:59 hrs.",
-      "fenomeno": "Tormentas Eléctricas",
-      "condicion": "Inestabilidad atmosférica",
-      "desde": "la mañana del jueves 17 de diciembre del 2026",
-      "hasta": "la noche del jueves 17 de diciembre del 2026",
-      "observacion": "",
-      "zonas": "La Araucanía, Los Ríos y Los Lagos",
-      "titulo": "Probables Tormentas Eléctricas en las regiones de La Araucanía, Los Ríos y Los Lagos",
-      "icono": "⚡",
-      "color": "#fbbf24",
-      "regiones": [
-        "La Araucanía",
-        "Los Lagos",
-        "Los Ríos"
-      ]
-    },
     {
       "id": 6158,
       "tipo": "Aviso",
@@ -221,6 +122,63 @@
       },
       "regiones": [
         "Atacama"
+      ]
+    },
+    {
+      "id": 6166,
+      "tipo": "Aviso",
+      "codigo": "A692/2026",
+      "emision": "Jueves 17 de diciembre del 2026 a las 14:22 hrs.",
+      "fenomeno": "Tormentas Eléctricas",
+      "condicion": "Inestabilidad atmosférica",
+      "desde": "la tarde del viernes 18 de diciembre del 2026",
+      "hasta": "la noche del viernes 18 de diciembre del 2026",
+      "observacion": "",
+      "zonas": "Magallanes (Cordillera Austral Norte, Insular Norte)",
+      "titulo": "Probables Tormentas Eléctricas en zonas de la región de Magallanes",
+      "icono": "⚡",
+      "color": "#fbbf24",
+      "regiones": [
+        "Magallanes"
+      ]
+    },
+    {
+      "id": 6167,
+      "tipo": "Aviso",
+      "codigo": "A684-5/2026",
+      "emision": "Jueves 17 de diciembre del 2026 a las 14:22 hrs.",
+      "fenomeno": "Altas Temperaturas",
+      "condicion": "Dorsal en altura",
+      "desde": "la tarde del jueves 17 de diciembre del 2026",
+      "hasta": "la tarde del domingo 20 de diciembre del 2026",
+      "observacion": "",
+      "zonas": "Antofagasta (Precordillera Occidental, Precordillera Salar) | Atacama (Cordillera Costa y sectores de valles, Pampa, Precordillera) | Coquimbo (Litoral, Cordillera Costa, Precordillera y valles precordilleranos) | Valparaíso (Litoral, Cordillera Costa)",
+      "titulo": "Altas Temperaturas en zonas desde la región de Antofagasta a la región de Valparaíso",
+      "icono": "⚠️",
+      "color": "#fbbf24",
+      "regiones": [
+        "Antofagasta",
+        "Atacama",
+        "Coquimbo",
+        "Valparaíso"
+      ]
+    },
+    {
+      "id": 6169,
+      "tipo": "Aviso",
+      "codigo": "A690-1/2026",
+      "emision": "Jueves 17 de diciembre del 2026 a las 22:43 hrs.",
+      "fenomeno": "Tormentas Eléctricas",
+      "condicion": "Inestabilidad atmosférica",
+      "desde": "la mañana del jueves 17 de diciembre del 2026",
+      "hasta": "la madrugada del viernes 18 de diciembre del 2026",
+      "observacion": "",
+      "zonas": "Los Lagos",
+      "titulo": "Probables Tormentas Eléctricas en la región de Los Lagos",
+      "icono": "⚡",
+      "color": "#fbbf24",
+      "regiones": [
+        "Los Lagos"
       ]
     }
   ]
