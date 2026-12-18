@@ -1,10 +1,10 @@
 {
-  "actualizado": "2026-12-18T07:01:44.475338",
+  "actualizado": "2026-12-18T12:01:10.179104",
   "totales": {
-    "avisos": 4,
+    "avisos": 3,
     "alertas": 0,
     "alarmas": 0,
-    "total": 4
+    "total": 3
   },
   "alertas": [
     {
@@ -161,24 +161,6 @@
         "Atacama",
         "Coquimbo",
         "Valparaíso"
-      ]
-    },
-    {
-      "id": 6169,
-      "tipo": "Aviso",
-      "codigo": "A690-1/2026",
-      "emision": "Jueves 17 de diciembre del 2026 a las 22:43 hrs.",
-      "fenomeno": "Tormentas Eléctricas",
-      "condicion": "Inestabilidad atmosférica",
-      "desde": "la mañana del jueves 17 de diciembre del 2026",
-      "hasta": "la madrugada del viernes 18 de diciembre del 2026",
-      "observacion": "",
-      "zonas": "Los Lagos",
-      "titulo": "Probables Tormentas Eléctricas en la región de Los Lagos",
-      "icono": "⚡",
-      "color": "#fbbf24",
-      "regiones": [
-        "Los Lagos"
       ]
     }
   ]
