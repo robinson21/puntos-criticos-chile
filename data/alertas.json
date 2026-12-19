@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-19T00:01:06.700167",
+  "actualizado": "2026-12-19T06:01:13.079798",
   "totales": {
     "avisos": 5,
     "alertas": 1,
@@ -7,6 +7,24 @@
     "total": 6
   },
   "alertas": [
+    {
+      "id": 6176,
+      "tipo": "Aviso",
+      "codigo": "A694-1/2026",
+      "emision": "Viernes 18 de diciembre del 2026 a las 23:34 hrs.",
+      "fenomeno": "Tormentas Eléctricas",
+      "condicion": "Inestabilidad atmosférica",
+      "desde": "la noche del viernes 18 de diciembre del 2026",
+      "hasta": "la mañana del sábado 19 de diciembre del 2026",
+      "observacion": "",
+      "zonas": "Aysén (Patagonia Subandina Norte, Insular Sur, Cordillera Austral Sur, Patagonia Subandina Sur)",
+      "titulo": "Probables Tormentas Eléctricas en zonas de la región de Aysén",
+      "icono": "⚡",
+      "color": "#fbbf24",
+      "regiones": [
+        "Aysén"
+      ]
+    },
     {
       "id": 6175,
       "tipo": "Aviso",
@@ -64,26 +82,6 @@
       "color": "#f97316",
       "regiones": [
         "Coquimbo"
-      ]
-    },
-    {
-      "id": 6171,
-      "tipo": "Aviso",
-      "codigo": "A694/2026",
-      "emision": "Viernes 18 de diciembre del 2026 a las 13:32 hrs.",
-      "fenomeno": "Tormentas Eléctricas",
-      "condicion": "Inestabilidad atmosférica",
-      "desde": "la tarde del viernes 18 de diciembre del 2026",
-      "hasta": "la noche del viernes 18 de diciembre del 2026",
-      "observacion": "",
-      "zonas": "Los Ríos (Precordillera) | Los Lagos (Valle, Precordillera, Litoral Interior) | Aysén (Patagonia Subandina Norte, Insular Sur, Cordillera Austral Sur, Patagonia Subandina Sur)",
-      "titulo": "Probables Tormentas Eléctricas en zonas de las regiones de Los Ríos, Los Lagos y Aysén",
-      "icono": "⚡",
-      "color": "#fbbf24",
-      "regiones": [
-        "Aysén",
-        "Los Lagos",
-        "Los Ríos"
       ]
     },
     {
