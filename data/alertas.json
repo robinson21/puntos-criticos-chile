@@ -1,56 +1,36 @@
 {
-  "actualizado": "2026-12-19T12:01:10.580052",
+  "actualizado": "2026-12-19T18:01:10.963657",
   "totales": {
-    "avisos": 6,
+    "avisos": 8,
     "alertas": 1,
     "alarmas": 0,
-    "total": 7
+    "total": 9
   },
   "alertas": [
     {
-      "id": 6177,
-      "tipo": "Aviso",
-      "codigo": "A696/2026",
-      "emision": "Sábado 19 de diciembre del 2026 a las 08:03 hrs.",
-      "fenomeno": "Tormentas Eléctricas",
-      "condicion": "Corriente en chorro",
+      "id": 6183,
+      "tipo": "Alerta",
+      "codigo": "AA210-1/2026",
+      "emision": "Sábado 19 de diciembre del 2026 a las 12:39 hrs.",
+      "fenomeno": "Altas Temperaturas",
+      "condicion": "Dorsal en altura",
       "desde": "la tarde del sábado 19 de diciembre del 2026",
-      "hasta": "la noche del sábado 19 de diciembre del 2026",
-      "observacion": "Asociadas con Chubascos aislados",
-      "zonas": "Coquimbo (Cordillera) | Valparaíso (Cordillera) | Metropolitana (Cordillera) | O'Higgins (Cordillera)",
-      "titulo": "Probables Tormentas Eléctricas en cordillera desde la región de Coquimbo a la región de O'Higgins",
-      "icono": "⚡",
-      "color": "#fbbf24",
+      "hasta": "la tarde del lunes 21 de diciembre del 2026",
+      "observacion": "",
+      "zonas": "Coquimbo (Litoral, Cordillera Costa, Precordillera y valles precordilleranos) | Valparaíso (Litoral)",
+      "titulo": "Evento de Altas Temperaturas Extremas en zonas de las regiones de Coquimbo y Valparaíso",
+      "icono": "⚠️",
+      "color": "#f97316",
       "regiones": [
         "Coquimbo",
-        "Metropolitana",
-        "O'Higgins",
         "Valparaíso"
       ]
     },
     {
-      "id": 6176,
+      "id": 6182,
       "tipo": "Aviso",
-      "codigo": "A694-1/2026",
-      "emision": "Viernes 18 de diciembre del 2026 a las 23:34 hrs.",
-      "fenomeno": "Tormentas Eléctricas",
-      "condicion": "Inestabilidad atmosférica",
-      "desde": "la noche del viernes 18 de diciembre del 2026",
-      "hasta": "la mañana del sábado 19 de diciembre del 2026",
-      "observacion": "",
-      "zonas": "Aysén (Patagonia Subandina Norte, Insular Sur, Cordillera Austral Sur, Patagonia Subandina Sur)",
-      "titulo": "Probables Tormentas Eléctricas en zonas de la región de Aysén",
-      "icono": "⚡",
-      "color": "#fbbf24",
-      "regiones": [
-        "Aysén"
-      ]
-    },
-    {
-      "id": 6175,
-      "tipo": "Aviso",
-      "codigo": "A684-7/2026",
-      "emision": "Viernes 18 de diciembre del 2026 a las 18:45 hrs.",
+      "codigo": "A684-8/2026",
+      "emision": "Sábado 19 de diciembre del 2026 a las 12:39 hrs.",
       "fenomeno": "Altas Temperaturas",
       "condicion": "Dorsal en altura",
       "desde": "la tarde del sábado 19 de diciembre del 2026",
@@ -68,70 +48,54 @@
       ]
     },
     {
-      "id": 6174,
+      "id": 6181,
       "tipo": "Aviso",
-      "codigo": "A695/2026",
-      "emision": "Viernes 18 de diciembre del 2026 a las 14:56 hrs.",
-      "fenomeno": "Tormentas Eléctricas",
-      "condicion": "Alta de Bolivia",
+      "codigo": "A699/2026",
+      "emision": "Sábado 19 de diciembre del 2026 a las 12:19 hrs.",
+      "fenomeno": "Viento",
+      "condicion": "Corriente en chorro",
       "desde": "la tarde del domingo 20 de diciembre del 2026",
-      "hasta": "la noche del miércoles 23 de diciembre del 2026",
-      "observacion": "Preferentemente durante la tarde-noche, con precipitaciones aisladas",
-      "zonas": "Arica y Parinacota (Precordillera, Cordillera) | Tarapacá (Precordillera, Cordillera) | Antofagasta (Cordillera)",
-      "titulo": "Probables Tormentas Eléctricas en zonas de las regiones de Arica y Parinacota, Tarapacá y Antofagasta",
-      "icono": "⚡",
-      "color": "#fbbf24",
-      "regiones": [
-        "Antofagasta",
-        "Arica y Parinacota",
-        "Tarapacá"
-      ]
-    },
-    {
-      "id": 6173,
-      "tipo": "Alerta",
-      "codigo": "AA210/2026",
-      "emision": "Viernes 18 de diciembre del 2026 a las 14:41 hrs.",
-      "fenomeno": "Altas Temperaturas",
-      "condicion": "Dorsal en altura",
-      "desde": "la tarde del sábado 19 de diciembre del 2026",
       "hasta": "la tarde del lunes 21 de diciembre del 2026",
       "observacion": "",
-      "zonas": "Coquimbo (Litoral, Cordillera Costa, Precordillera y valles precordilleranos)",
-      "titulo": "Evento de Altas Temperaturas Extremas en zonas de la región de Coquimbo",
-      "icono": "⚠️",
-      "color": "#f97316",
-      "regiones": [
-        "Coquimbo"
-      ]
-    },
-    {
-      "id": 6170,
-      "tipo": "Aviso",
-      "codigo": "A692-1/2026",
-      "emision": "Viernes 18 de diciembre del 2026 a las 12:33 hrs.",
-      "fenomeno": "Tormentas Eléctricas",
-      "condicion": "Inestabilidad atmosférica",
-      "desde": "la tarde del viernes 18 de diciembre del 2026",
-      "hasta": "la noche del sábado 19 de diciembre del 2026",
-      "observacion": "",
-      "zonas": "Magallanes (Cordillera Austral Norte, Insular Norte, Pampa Patagonica Norte, Pampa Patagonica Sur)",
-      "titulo": "Probables Tormentas Eléctricas en zonas de la región de Magallanes",
-      "icono": "⚡",
+      "zonas": "Metropolitana (Cordillera) | O'Higgins (Cordillera) | Maule (Cordillera) | &Ntilde;uble (Cordillera) | Biobío (Cordillera)",
+      "titulo": "Viento Normal a Moderado en cordillera desde la región Metropolitana a la región del Biobío",
+      "icono": "💨",
       "color": "#fbbf24",
       "regiones": [
-        "Magallanes"
+        "Biobío",
+        "Maule",
+        "Metropolitana",
+        "O'Higgins",
+        "Ñuble"
       ]
     },
     {
-      "id": 6158,
+      "id": 6180,
       "tipo": "Aviso",
-      "codigo": "A689/2026",
-      "emision": "Martes 15 de diciembre del 2026 a las 15:07 hrs.",
+      "codigo": "A698/2026",
+      "emision": "Sábado 19 de diciembre del 2026 a las 12:16 hrs.",
+      "fenomeno": "Viento",
+      "condicion": "Jet de bajo nivel",
+      "desde": "la mañana del domingo 20 de diciembre del 2026",
+      "hasta": "la tarde del lunes 21 de diciembre del 2026",
+      "observacion": "Probabilidad de tormentas de arena",
+      "zonas": "Atacama (Litoral)",
+      "titulo": "Viento Normal a Moderado en litoral de la región de Atacama",
+      "icono": "💨",
+      "color": "#fbbf24",
+      "regiones": [
+        "Atacama"
+      ]
+    },
+    {
+      "id": 6179,
+      "tipo": "Aviso",
+      "codigo": "A689-1/2026",
+      "emision": "Sábado 19 de diciembre del 2026 a las 12:16 hrs.",
       "fenomeno": "Viento",
       "condicion": "Jet costero",
-      "desde": "la tarde del viernes 18 de diciembre del 2026",
-      "hasta": "la noche del domingo 20 de diciembre del 2026",
+      "desde": "la tarde del sábado 19 de diciembre del 2026",
+      "hasta": "la noche del sábado 19 de diciembre del 2026",
       "observacion": "",
       "zonas": "Litoral de la Provincia del Huasco",
       "titulo": "Viento Normal a Moderado en Litoral de la Provincia del Huasco",
@@ -238,6 +202,86 @@
       },
       "regiones": [
         "Atacama"
+      ]
+    },
+    {
+      "id": 6178,
+      "tipo": "Aviso",
+      "codigo": "A697/2026",
+      "emision": "Sábado 19 de diciembre del 2026 a las 10:49 hrs.",
+      "fenomeno": "Viento",
+      "condicion": "Sistema frontal",
+      "desde": "la madrugada del lunes 21 de diciembre del 2026",
+      "hasta": "la noche del lunes 21 de diciembre del 2026",
+      "observacion": "",
+      "zonas": "La Araucanía (Litoral) | Los Ríos (Litoral) | Los Lagos (Litoral, Chiloé, Litoral Interior) | Aysén (Insular Norte)",
+      "titulo": "Viento Normal a Moderado en zonas desde la región de La Araucanía a la región de Aysén",
+      "icono": "💨",
+      "color": "#fbbf24",
+      "regiones": [
+        "Aysén",
+        "La Araucanía",
+        "Los Lagos",
+        "Los Ríos"
+      ]
+    },
+    {
+      "id": 6177,
+      "tipo": "Aviso",
+      "codigo": "A696/2026",
+      "emision": "Sábado 19 de diciembre del 2026 a las 08:03 hrs.",
+      "fenomeno": "Tormentas Eléctricas",
+      "condicion": "Corriente en chorro",
+      "desde": "la tarde del sábado 19 de diciembre del 2026",
+      "hasta": "la noche del sábado 19 de diciembre del 2026",
+      "observacion": "Asociadas con Chubascos aislados",
+      "zonas": "Coquimbo (Cordillera) | Valparaíso (Cordillera) | Metropolitana (Cordillera) | O'Higgins (Cordillera)",
+      "titulo": "Probables Tormentas Eléctricas en cordillera desde la región de Coquimbo a la región de O'Higgins",
+      "icono": "⚡",
+      "color": "#fbbf24",
+      "regiones": [
+        "Coquimbo",
+        "Metropolitana",
+        "O'Higgins",
+        "Valparaíso"
+      ]
+    },
+    {
+      "id": 6174,
+      "tipo": "Aviso",
+      "codigo": "A695/2026",
+      "emision": "Viernes 18 de diciembre del 2026 a las 14:56 hrs.",
+      "fenomeno": "Tormentas Eléctricas",
+      "condicion": "Alta de Bolivia",
+      "desde": "la tarde del domingo 20 de diciembre del 2026",
+      "hasta": "la noche del miércoles 23 de diciembre del 2026",
+      "observacion": "Preferentemente durante la tarde-noche, con precipitaciones aisladas",
+      "zonas": "Arica y Parinacota (Precordillera, Cordillera) | Tarapacá (Precordillera, Cordillera) | Antofagasta (Cordillera)",
+      "titulo": "Probables Tormentas Eléctricas en zonas de las regiones de Arica y Parinacota, Tarapacá y Antofagasta",
+      "icono": "⚡",
+      "color": "#fbbf24",
+      "regiones": [
+        "Antofagasta",
+        "Arica y Parinacota",
+        "Tarapacá"
+      ]
+    },
+    {
+      "id": 6170,
+      "tipo": "Aviso",
+      "codigo": "A692-1/2026",
+      "emision": "Viernes 18 de diciembre del 2026 a las 12:33 hrs.",
+      "fenomeno": "Tormentas Eléctricas",
+      "condicion": "Inestabilidad atmosférica",
+      "desde": "la tarde del viernes 18 de diciembre del 2026",
+      "hasta": "la noche del sábado 19 de diciembre del 2026",
+      "observacion": "",
+      "zonas": "Magallanes (Cordillera Austral Norte, Insular Norte, Pampa Patagonica Norte, Pampa Patagonica Sur)",
+      "titulo": "Probables Tormentas Eléctricas en zonas de la región de Magallanes",
+      "icono": "⚡",
+      "color": "#fbbf24",
+      "regiones": [
+        "Magallanes"
       ]
     }
   ]
