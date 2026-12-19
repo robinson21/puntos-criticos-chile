@@ -1,12 +1,33 @@
 {
-  "actualizado": "2026-12-19T07:01:41.674642",
+  "actualizado": "2026-12-19T12:01:10.580052",
   "totales": {
-    "avisos": 5,
+    "avisos": 6,
     "alertas": 1,
     "alarmas": 0,
-    "total": 6
+    "total": 7
   },
   "alertas": [
+    {
+      "id": 6177,
+      "tipo": "Aviso",
+      "codigo": "A696/2026",
+      "emision": "Sábado 19 de diciembre del 2026 a las 08:03 hrs.",
+      "fenomeno": "Tormentas Eléctricas",
+      "condicion": "Corriente en chorro",
+      "desde": "la tarde del sábado 19 de diciembre del 2026",
+      "hasta": "la noche del sábado 19 de diciembre del 2026",
+      "observacion": "Asociadas con Chubascos aislados",
+      "zonas": "Coquimbo (Cordillera) | Valparaíso (Cordillera) | Metropolitana (Cordillera) | O'Higgins (Cordillera)",
+      "titulo": "Probables Tormentas Eléctricas en cordillera desde la región de Coquimbo a la región de O'Higgins",
+      "icono": "⚡",
+      "color": "#fbbf24",
+      "regiones": [
+        "Coquimbo",
+        "Metropolitana",
+        "O'Higgins",
+        "Valparaíso"
+      ]
+    },
     {
       "id": 6176,
       "tipo": "Aviso",
