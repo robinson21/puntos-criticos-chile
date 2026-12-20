@@ -1,12 +1,52 @@
 {
-  "actualizado": "2026-12-19T19:01:42.003037",
+  "actualizado": "2026-12-20T00:01:07.370116",
   "totales": {
     "avisos": 8,
-    "alertas": 1,
+    "alertas": 2,
     "alarmas": 0,
-    "total": 9
+    "total": 10
   },
   "alertas": [
+    {
+      "id": 6185,
+      "tipo": "Aviso",
+      "codigo": "A684-9/2026",
+      "emision": "Sábado 19 de diciembre del 2026 a las 17:46 hrs.",
+      "fenomeno": "Altas Temperaturas",
+      "condicion": "Dorsal en altura",
+      "desde": "la tarde del domingo 20 de diciembre del 2026",
+      "hasta": "la tarde del miércoles 23 de diciembre del 2026",
+      "observacion": "",
+      "zonas": "Antofagasta (Pampa, Precordillera Occidental, Precordillera Salar) | Atacama (Litoral) | Coquimbo (Litoral, Cordillera Costa, Precordillera y valles precordilleranos) | Valparaíso (Litoral, Cordillera Costa)",
+      "titulo": "Altas Temperaturas en zonas desde la región de Antofagasta a la región de Valparaíso",
+      "icono": "⚠️",
+      "color": "#fbbf24",
+      "regiones": [
+        "Antofagasta",
+        "Atacama",
+        "Coquimbo",
+        "Valparaíso"
+      ]
+    },
+    {
+      "id": 6184,
+      "tipo": "Alerta",
+      "codigo": "AA211/2026",
+      "emision": "Sábado 19 de diciembre del 2026 a las 17:46 hrs.",
+      "fenomeno": "Altas Temperaturas",
+      "condicion": "Dorsal en altura",
+      "desde": "la mañana del domingo 20 de diciembre del 2026",
+      "hasta": "la noche del martes 22 de diciembre del 2026",
+      "observacion": "",
+      "zonas": "Antofagasta (Precordillera Salar) | Atacama (Cordillera Costa y sectores de valles, Pampa, Precordillera)",
+      "titulo": "Evento de Altas Temperaturas Extremas en zonas de las regiones de Antofagasta y Atacama",
+      "icono": "⚠️",
+      "color": "#f97316",
+      "regiones": [
+        "Antofagasta",
+        "Atacama"
+      ]
+    },
     {
       "id": 6183,
       "tipo": "Alerta",
@@ -22,27 +62,6 @@
       "icono": "⚠️",
       "color": "#f97316",
       "regiones": [
-        "Coquimbo",
-        "Valparaíso"
-      ]
-    },
-    {
-      "id": 6182,
-      "tipo": "Aviso",
-      "codigo": "A684-8/2026",
-      "emision": "Sábado 19 de diciembre del 2026 a las 12:39 hrs.",
-      "fenomeno": "Altas Temperaturas",
-      "condicion": "Dorsal en altura",
-      "desde": "la tarde del sábado 19 de diciembre del 2026",
-      "hasta": "la tarde del martes 22 de diciembre del 2026",
-      "observacion": "",
-      "zonas": "Antofagasta (Litoral, Pampa, Precordillera Occidental, Precordillera Salar) | Atacama (Litoral, Cordillera Costa y sectores de valles, Pampa, Precordillera) | Coquimbo (Litoral, Cordillera Costa, Precordillera y valles precordilleranos) | Valparaíso (Litoral, Cordillera Costa)",
-      "titulo": "Altas Temperaturas en zonas desde la región de Antofagasta a la región de Valparaíso",
-      "icono": "⚠️",
-      "color": "#fbbf24",
-      "regiones": [
-        "Antofagasta",
-        "Atacama",
         "Coquimbo",
         "Valparaíso"
       ]
