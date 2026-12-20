@@ -1,45 +1,25 @@
 {
-  "actualizado": "2026-12-20T12:01:09.677865",
+  "actualizado": "2026-12-20T18:01:12.689625",
   "totales": {
-    "avisos": 5,
+    "avisos": 9,
     "alertas": 2,
     "alarmas": 0,
-    "total": 7
+    "total": 11
   },
   "alertas": [
     {
-      "id": 6174,
+      "id": 6190,
       "tipo": "Aviso",
-      "codigo": "A695/2026",
-      "emision": "Viernes 18 de diciembre del 2026 a las 14:56 hrs.",
-      "fenomeno": "Tormentas Eléctricas",
-      "condicion": "Alta de Bolivia",
-      "desde": "la tarde del domingo 20 de diciembre del 2026",
-      "hasta": "la noche del miércoles 23 de diciembre del 2026",
-      "observacion": "Preferentemente durante la tarde-noche, con precipitaciones aisladas",
-      "zonas": "Arica y Parinacota (Precordillera, Cordillera) | Tarapacá (Precordillera, Cordillera) | Antofagasta (Cordillera)",
-      "titulo": "Probables Tormentas Eléctricas en zonas de las regiones de Arica y Parinacota, Tarapacá y Antofagasta",
-      "icono": "⚡",
-      "color": "#fbbf24",
-      "regiones": [
-        "Antofagasta",
-        "Arica y Parinacota",
-        "Tarapacá"
-      ]
-    },
-    {
-      "id": 6178,
-      "tipo": "Aviso",
-      "codigo": "A697/2026",
-      "emision": "Sábado 19 de diciembre del 2026 a las 10:49 hrs.",
-      "fenomeno": "Viento",
-      "condicion": "Sistema frontal",
-      "desde": "la madrugada del lunes 21 de diciembre del 2026",
-      "hasta": "la noche del lunes 21 de diciembre del 2026",
+      "codigo": "A703/2026",
+      "emision": "Domingo 20 de diciembre del 2026 a las 13:07 hrs.",
+      "fenomeno": "Nubes Convectivas Tornádicas",
+      "condicion": "Inestabilidad atmosférica",
+      "desde": "la mañana del lunes 21 de diciembre del 2026",
+      "hasta": "la tarde del lunes 21 de diciembre del 2026",
       "observacion": "",
-      "zonas": "La Araucanía (Litoral) | Los Ríos (Litoral) | Los Lagos (Litoral, Chiloé, Litoral Interior) | Aysén (Insular Norte)",
-      "titulo": "Viento Normal a Moderado en zonas desde la región de La Araucanía a la región de Aysén",
-      "icono": "💨",
+      "zonas": "La Araucanía (Litoral, Valle, Precordillera) | Los Ríos (Litoral, Cordillera Costa, Valle, Precordillera, Cordillera) | Los Lagos (Litoral, Valle, Precordillera, Chiloé, Litoral Interior) | Aysén (Insular Norte)",
+      "titulo": "Probable desarrollo de Nubes Convectivas con características tornádicas en zonas desde la región de La Araucanía a la región de Aysén",
+      "icono": "⚠️",
       "color": "#fbbf24",
       "regiones": [
         "Aysén",
@@ -49,35 +29,311 @@
       ]
     },
     {
-      "id": 6180,
+      "id": 6189,
       "tipo": "Aviso",
-      "codigo": "A698/2026",
-      "emision": "Sábado 19 de diciembre del 2026 a las 12:16 hrs.",
+      "codigo": "A702/2026",
+      "emision": "Domingo 20 de diciembre del 2026 a las 13:06 hrs.",
+      "fenomeno": "Tormentas Eléctricas",
+      "condicion": "Inestabilidad atmosférica",
+      "desde": "la mañana del lunes 21 de diciembre del 2026",
+      "hasta": "la noche del lunes 21 de diciembre del 2026",
+      "observacion": "Probabilidad de granizos y fuertes rachas de vientos locales",
+      "zonas": "La Araucanía (Precordillera) | Los Ríos (Litoral, Cordillera Costa, Valle, Precordillera, Cordillera) | Los Lagos (Litoral, Cordillera Costa, Valle, Precordillera, Cordillera, Chiloé, Litoral Interior, Cordillera Austral) | Aysén (Insular Norte)",
+      "titulo": "Probables Tormentas Eléctricas en zonas desde la región de La Araucanía a la región de Aysén",
+      "icono": "⚡",
+      "color": "#fbbf24",
+      "regiones": [
+        "Aysén",
+        "La Araucanía",
+        "Los Lagos",
+        "Los Ríos"
+      ]
+    },
+    {
+      "id": 6188,
+      "tipo": "Aviso",
+      "codigo": "A701/2026",
+      "emision": "Domingo 20 de diciembre del 2026 a las 13:05 hrs.",
       "fenomeno": "Viento",
-      "condicion": "Jet de bajo nivel",
-      "desde": "la mañana del domingo 20 de diciembre del 2026",
-      "hasta": "la tarde del lunes 21 de diciembre del 2026",
+      "condicion": "Jet costero",
+      "desde": "la mañana del martes 22 de diciembre del 2026",
+      "hasta": "la noche del jueves 24 de diciembre del 2026",
       "observacion": "Probabilidad de tormentas de arena",
-      "zonas": "Atacama (Litoral)",
-      "titulo": "Viento Normal a Moderado en litoral de la región de Atacama",
+      "zonas": "Litoral de la Provincia del Huasco",
+      "titulo": "Viento Normal a Moderado en Litoral de la Provincia del Huasco",
       "icono": "💨",
       "color": "#fbbf24",
+      "poligono": [
+        [
+          -27.9532,
+          -71.1475
+        ],
+        [
+          -28.1156,
+          -71.0266
+        ],
+        [
+          -28.6713,
+          -71.0788
+        ],
+        [
+          -29.0922,
+          -71.1804
+        ],
+        [
+          -29.1905,
+          -71.2216
+        ],
+        [
+          -29.1785,
+          -71.2491
+        ],
+        [
+          -29.1833,
+          -71.282
+        ],
+        [
+          -29.1522,
+          -71.3205
+        ],
+        [
+          -29.145,
+          -71.3672
+        ],
+        [
+          -29.1785,
+          -71.3947
+        ],
+        [
+          -29.1761,
+          -71.4908
+        ],
+        [
+          -29.1378,
+          -71.499
+        ],
+        [
+          -29.1042,
+          -71.4661
+        ],
+        [
+          -29.061,
+          -71.488
+        ],
+        [
+          -29.0274,
+          -71.4935
+        ],
+        [
+          -28.9841,
+          -71.4908
+        ],
+        [
+          -28.9721,
+          -71.5155
+        ],
+        [
+          -28.924,
+          -71.51
+        ],
+        [
+          -28.8567,
+          -71.499
+        ],
+        [
+          -28.8471,
+          -71.4688
+        ],
+        [
+          -28.8158,
+          -71.4166
+        ],
+        [
+          -28.7773,
+          -71.3809
+        ],
+        [
+          -28.7147,
+          -71.337
+        ],
+        [
+          -28.6641,
+          -71.2903
+        ],
+        [
+          -28.6159,
+          -71.2807
+        ],
+        [
+          -28.6002,
+          -71.2944
+        ],
+        [
+          -28.5749,
+          -71.3136
+        ],
+        [
+          -28.57,
+          -71.2985
+        ],
+        [
+          -28.5688,
+          -71.3054
+        ],
+        [
+          -28.5411,
+          -71.2587
+        ],
+        [
+          -28.5133,
+          -71.2587
+        ],
+        [
+          -28.5025,
+          -71.2738
+        ],
+        [
+          -28.4892,
+          -71.256
+        ],
+        [
+          -28.4796,
+          -71.2573
+        ],
+        [
+          -28.4663,
+          -71.256
+        ],
+        [
+          -28.4723,
+          -71.2271
+        ],
+        [
+          -28.4361,
+          -71.201
+        ],
+        [
+          -28.4168,
+          -71.1955
+        ],
+        [
+          -28.3926,
+          -71.1859
+        ],
+        [
+          -28.3842,
+          -71.1928
+        ],
+        [
+          -28.3636,
+          -71.1584
+        ],
+        [
+          -28.3286,
+          -71.1694
+        ],
+        [
+          -28.3201,
+          -71.179
+        ],
+        [
+          -28.3068,
+          -71.1942
+        ],
+        [
+          -28.2995,
+          -71.1845
+        ],
+        [
+          -28.2802,
+          -71.1763
+        ],
+        [
+          -28.2572,
+          -71.1653
+        ],
+        [
+          -28.2342,
+          -71.1543
+        ],
+        [
+          -28.2161,
+          -71.1516
+        ],
+        [
+          -28.1798,
+          -71.1626
+        ],
+        [
+          -28.1665,
+          -71.1639
+        ],
+        [
+          -28.1374,
+          -71.1639
+        ],
+        [
+          -28.118,
+          -71.1777
+        ],
+        [
+          -28.0974,
+          -71.1667
+        ],
+        [
+          -28.0841,
+          -71.1502
+        ],
+        [
+          -28.0393,
+          -71.1461
+        ]
+      ],
+      "puntos_area": {
+        "ATACAMA": {
+          "Flujos de barro/detritos (Aluvión)": {
+            "n": 2,
+            "alto": 2,
+            "af": 0
+          },
+          "Colapso colectores de aguas lluvia/alcantarillados": {
+            "n": 1,
+            "alto": 0,
+            "af": 1
+          },
+          "Interrupción de caminos": {
+            "n": 2,
+            "alto": 1,
+            "af": 0
+          },
+          "Subsidencia/Licuefacción/Socavamiento/Erosión": {
+            "n": 1,
+            "alto": 0,
+            "af": 1
+          },
+          "Activación de quebradas": {
+            "n": 20,
+            "alto": 20,
+            "af": 0
+          }
+        }
+      },
       "regiones": [
         "Atacama"
       ]
     },
     {
-      "id": 6181,
+      "id": 6187,
       "tipo": "Aviso",
-      "codigo": "A699/2026",
-      "emision": "Sábado 19 de diciembre del 2026 a las 12:19 hrs.",
+      "codigo": "A699-1/2026",
+      "emision": "Domingo 20 de diciembre del 2026 a las 12:21 hrs.",
       "fenomeno": "Viento",
       "condicion": "Corriente en chorro",
       "desde": "la tarde del domingo 20 de diciembre del 2026",
-      "hasta": "la tarde del lunes 21 de diciembre del 2026",
+      "hasta": "la noche del miércoles 23 de diciembre del 2026",
       "observacion": "",
-      "zonas": "Metropolitana (Cordillera) | O'Higgins (Cordillera) | Maule (Cordillera) | &Ntilde;uble (Cordillera) | Biobío (Cordillera)",
-      "titulo": "Viento Normal a Moderado en cordillera desde la región Metropolitana a la región del Biobío",
+      "zonas": "Valparaíso (Cordillera) | Metropolitana (Cordillera) | O'Higgins (Cordillera) | Maule (Cordillera) | &Ntilde;uble (Cordillera) | Biobío (Cordillera)",
+      "titulo": "Viento Normal a Moderado en cordillera desde la región de Valparaíso a la región del Biobío",
       "icono": "💨",
       "color": "#fbbf24",
       "regiones": [
@@ -85,24 +341,48 @@
         "Maule",
         "Metropolitana",
         "O'Higgins",
+        "Valparaíso",
         "Ñuble"
       ]
     },
     {
-      "id": 6183,
-      "tipo": "Alerta",
-      "codigo": "AA210-1/2026",
-      "emision": "Sábado 19 de diciembre del 2026 a las 12:39 hrs.",
+      "id": 6186,
+      "tipo": "Aviso",
+      "codigo": "A700/2026",
+      "emision": "Domingo 20 de diciembre del 2026 a las 12:24 hrs.",
+      "fenomeno": "Precipitaciones",
+      "condicion": "Inestabilidad atmosférica",
+      "desde": "la madrugada del lunes 21 de diciembre del 2026",
+      "hasta": "la madrugada del jueves 24 de diciembre del 2026",
+      "observacion": "",
+      "zonas": "La Araucanía (Precordillera) | Los Ríos (Precordillera) | Los Lagos (Precordillera, Chiloé, Litoral Interior, Cordillera Austral) | Aysén (Cordillera Austral Norte)",
+      "titulo": "Precipitaciones Normales a Moderadas en zonas desde la región de La Araucanía a la región de Aysén",
+      "icono": "🌧️",
+      "color": "#fbbf24",
+      "regiones": [
+        "Aysén",
+        "La Araucanía",
+        "Los Lagos",
+        "Los Ríos"
+      ]
+    },
+    {
+      "id": 6185,
+      "tipo": "Aviso",
+      "codigo": "A684-9/2026",
+      "emision": "Sábado 19 de diciembre del 2026 a las 17:46 hrs.",
       "fenomeno": "Altas Temperaturas",
       "condicion": "Dorsal en altura",
-      "desde": "la tarde del sábado 19 de diciembre del 2026",
-      "hasta": "la tarde del lunes 21 de diciembre del 2026",
+      "desde": "la tarde del domingo 20 de diciembre del 2026",
+      "hasta": "la tarde del miércoles 23 de diciembre del 2026",
       "observacion": "",
-      "zonas": "Coquimbo (Litoral, Cordillera Costa, Precordillera y valles precordilleranos) | Valparaíso (Litoral)",
-      "titulo": "Evento de Altas Temperaturas Extremas en zonas de las regiones de Coquimbo y Valparaíso",
+      "zonas": "Antofagasta (Pampa, Precordillera Occidental, Precordillera Salar) | Atacama (Litoral) | Coquimbo (Litoral, Cordillera Costa, Precordillera y valles precordilleranos) | Valparaíso (Litoral, Cordillera Costa)",
+      "titulo": "Altas Temperaturas en zonas desde la región de Antofagasta a la región de Valparaíso",
       "icono": "⚠️",
-      "color": "#f97316",
+      "color": "#fbbf24",
       "regiones": [
+        "Antofagasta",
+        "Atacama",
         "Coquimbo",
         "Valparaíso"
       ]
@@ -127,24 +407,81 @@
       ]
     },
     {
-      "id": 6185,
-      "tipo": "Aviso",
-      "codigo": "A684-9/2026",
-      "emision": "Sábado 19 de diciembre del 2026 a las 17:46 hrs.",
+      "id": 6183,
+      "tipo": "Alerta",
+      "codigo": "AA210-1/2026",
+      "emision": "Sábado 19 de diciembre del 2026 a las 12:39 hrs.",
       "fenomeno": "Altas Temperaturas",
       "condicion": "Dorsal en altura",
-      "desde": "la tarde del domingo 20 de diciembre del 2026",
-      "hasta": "la tarde del miércoles 23 de diciembre del 2026",
+      "desde": "la tarde del sábado 19 de diciembre del 2026",
+      "hasta": "la tarde del lunes 21 de diciembre del 2026",
       "observacion": "",
-      "zonas": "Antofagasta (Pampa, Precordillera Occidental, Precordillera Salar) | Atacama (Litoral) | Coquimbo (Litoral, Cordillera Costa, Precordillera y valles precordilleranos) | Valparaíso (Litoral, Cordillera Costa)",
-      "titulo": "Altas Temperaturas en zonas desde la región de Antofagasta a la región de Valparaíso",
+      "zonas": "Coquimbo (Litoral, Cordillera Costa, Precordillera y valles precordilleranos) | Valparaíso (Litoral)",
+      "titulo": "Evento de Altas Temperaturas Extremas en zonas de las regiones de Coquimbo y Valparaíso",
       "icono": "⚠️",
+      "color": "#f97316",
+      "regiones": [
+        "Coquimbo",
+        "Valparaíso"
+      ]
+    },
+    {
+      "id": 6180,
+      "tipo": "Aviso",
+      "codigo": "A698/2026",
+      "emision": "Sábado 19 de diciembre del 2026 a las 12:16 hrs.",
+      "fenomeno": "Viento",
+      "condicion": "Jet de bajo nivel",
+      "desde": "la mañana del domingo 20 de diciembre del 2026",
+      "hasta": "la tarde del lunes 21 de diciembre del 2026",
+      "observacion": "Probabilidad de tormentas de arena",
+      "zonas": "Atacama (Litoral)",
+      "titulo": "Viento Normal a Moderado en litoral de la región de Atacama",
+      "icono": "💨",
+      "color": "#fbbf24",
+      "regiones": [
+        "Atacama"
+      ]
+    },
+    {
+      "id": 6178,
+      "tipo": "Aviso",
+      "codigo": "A697/2026",
+      "emision": "Sábado 19 de diciembre del 2026 a las 10:49 hrs.",
+      "fenomeno": "Viento",
+      "condicion": "Sistema frontal",
+      "desde": "la madrugada del lunes 21 de diciembre del 2026",
+      "hasta": "la noche del lunes 21 de diciembre del 2026",
+      "observacion": "",
+      "zonas": "La Araucanía (Litoral) | Los Ríos (Litoral) | Los Lagos (Litoral, Chiloé, Litoral Interior) | Aysén (Insular Norte)",
+      "titulo": "Viento Normal a Moderado en zonas desde la región de La Araucanía a la región de Aysén",
+      "icono": "💨",
+      "color": "#fbbf24",
+      "regiones": [
+        "Aysén",
+        "La Araucanía",
+        "Los Lagos",
+        "Los Ríos"
+      ]
+    },
+    {
+      "id": 6174,
+      "tipo": "Aviso",
+      "codigo": "A695/2026",
+      "emision": "Viernes 18 de diciembre del 2026 a las 14:56 hrs.",
+      "fenomeno": "Tormentas Eléctricas",
+      "condicion": "Alta de Bolivia",
+      "desde": "la tarde del domingo 20 de diciembre del 2026",
+      "hasta": "la noche del miércoles 23 de diciembre del 2026",
+      "observacion": "Preferentemente durante la tarde-noche, con precipitaciones aisladas",
+      "zonas": "Arica y Parinacota (Precordillera, Cordillera) | Tarapacá (Precordillera, Cordillera) | Antofagasta (Cordillera)",
+      "titulo": "Probables Tormentas Eléctricas en zonas de las regiones de Arica y Parinacota, Tarapacá y Antofagasta",
+      "icono": "⚡",
       "color": "#fbbf24",
       "regiones": [
         "Antofagasta",
-        "Atacama",
-        "Coquimbo",
-        "Valparaíso"
+        "Arica y Parinacota",
+        "Tarapacá"
       ]
     }
   ]
