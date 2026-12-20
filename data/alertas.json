@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-20T18:01:12.689625",
+  "actualizado": "2026-12-20T19:01:45.461484",
   "totales": {
     "avisos": 9,
     "alertas": 2,
@@ -7,6 +7,29 @@
     "total": 11
   },
   "alertas": [
+    {
+      "id": 6191,
+      "tipo": "Aviso",
+      "codigo": "A684-10/2026",
+      "emision": "Domingo 20 de diciembre del 2026 a las 15:55 hrs.",
+      "fenomeno": "Altas Temperaturas",
+      "condicion": "Dorsal en altura",
+      "desde": "la tarde del domingo 20 de diciembre del 2026",
+      "hasta": "la tarde del jueves 24 de diciembre del 2026",
+      "observacion": "",
+      "zonas": "Arica y Parinacota (Litoral) | Tarapacá (Litoral) | Antofagasta (Litoral, Pampa, Precordillera Occidental, Precordillera Salar) | Atacama (Litoral, Cordillera Costa y sectores de valles, Pampa) | Coquimbo (Litoral, Cordillera Costa, Precordillera y valles precordilleranos) | Valparaíso (Litoral)",
+      "titulo": "Altas Temperaturas en zonas desde la región de Arica y Parinacota a la región de Valparaíso",
+      "icono": "⚠️",
+      "color": "#fbbf24",
+      "regiones": [
+        "Antofagasta",
+        "Arica y Parinacota",
+        "Atacama",
+        "Coquimbo",
+        "Tarapacá",
+        "Valparaíso"
+      ]
+    },
     {
       "id": 6190,
       "tipo": "Aviso",
@@ -364,27 +387,6 @@
         "La Araucanía",
         "Los Lagos",
         "Los Ríos"
-      ]
-    },
-    {
-      "id": 6185,
-      "tipo": "Aviso",
-      "codigo": "A684-9/2026",
-      "emision": "Sábado 19 de diciembre del 2026 a las 17:46 hrs.",
-      "fenomeno": "Altas Temperaturas",
-      "condicion": "Dorsal en altura",
-      "desde": "la tarde del domingo 20 de diciembre del 2026",
-      "hasta": "la tarde del miércoles 23 de diciembre del 2026",
-      "observacion": "",
-      "zonas": "Antofagasta (Pampa, Precordillera Occidental, Precordillera Salar) | Atacama (Litoral) | Coquimbo (Litoral, Cordillera Costa, Precordillera y valles precordilleranos) | Valparaíso (Litoral, Cordillera Costa)",
-      "titulo": "Altas Temperaturas en zonas desde la región de Antofagasta a la región de Valparaíso",
-      "icono": "⚠️",
-      "color": "#fbbf24",
-      "regiones": [
-        "Antofagasta",
-        "Atacama",
-        "Coquimbo",
-        "Valparaíso"
       ]
     },
     {
