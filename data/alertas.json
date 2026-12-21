@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-20T19:01:45.461484",
+  "actualizado": "2026-12-21T00:01:05.968654",
   "totales": {
     "avisos": 9,
     "alertas": 2,
@@ -7,6 +7,26 @@
     "total": 11
   },
   "alertas": [
+    {
+      "id": 6192,
+      "tipo": "Alerta",
+      "codigo": "AA211-1/2026",
+      "emision": "Domingo 20 de diciembre del 2026 a las 19:14 hrs.",
+      "fenomeno": "Altas Temperaturas",
+      "condicion": "Dorsal en altura",
+      "desde": "la tarde del lunes 21 de diciembre del 2026",
+      "hasta": "la noche del martes 22 de diciembre del 2026",
+      "observacion": "",
+      "zonas": "Tarapacá (Pampa) | Antofagasta (Precordillera Salar) | Atacama (Precordillera)",
+      "titulo": "Evento de Altas Temperaturas Extremas en zonas de las regiones de Tarapacá, Antofagasta y Atacama",
+      "icono": "⚠️",
+      "color": "#f97316",
+      "regiones": [
+        "Antofagasta",
+        "Atacama",
+        "Tarapacá"
+      ]
+    },
     {
       "id": 6191,
       "tipo": "Aviso",
@@ -387,25 +407,6 @@
         "La Araucanía",
         "Los Lagos",
         "Los Ríos"
-      ]
-    },
-    {
-      "id": 6184,
-      "tipo": "Alerta",
-      "codigo": "AA211/2026",
-      "emision": "Sábado 19 de diciembre del 2026 a las 17:46 hrs.",
-      "fenomeno": "Altas Temperaturas",
-      "condicion": "Dorsal en altura",
-      "desde": "la mañana del domingo 20 de diciembre del 2026",
-      "hasta": "la noche del martes 22 de diciembre del 2026",
-      "observacion": "",
-      "zonas": "Antofagasta (Precordillera Salar) | Atacama (Cordillera Costa y sectores de valles, Pampa, Precordillera)",
-      "titulo": "Evento de Altas Temperaturas Extremas en zonas de las regiones de Antofagasta y Atacama",
-      "icono": "⚠️",
-      "color": "#f97316",
-      "regiones": [
-        "Antofagasta",
-        "Atacama"
       ]
     },
     {
