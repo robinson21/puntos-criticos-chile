@@ -1,12 +1,54 @@
 {
-  "actualizado": "2026-12-21T12:01:10.490637",
+  "actualizado": "2026-12-21T18:01:13.169117",
   "totales": {
-    "avisos": 9,
+    "avisos": 10,
     "alertas": 2,
     "alarmas": 0,
-    "total": 11
+    "total": 12
   },
   "alertas": [
+    {
+      "id": 6194,
+      "tipo": "Aviso",
+      "codigo": "A700-1/2026",
+      "emision": "Lunes 21 de diciembre del 2026 a las 13:03 hrs.",
+      "fenomeno": "Precipitaciones",
+      "condicion": "Inestabilidad atmosférica",
+      "desde": "la mañana del lunes 21 de diciembre del 2026",
+      "hasta": "la madrugada del jueves 24 de diciembre del 2026",
+      "observacion": "",
+      "zonas": "Biobío (Precordillera, Cordillera) | La Araucanía (Precordillera) | Los Ríos (Precordillera) | Los Lagos (Litoral, Cordillera Costa, Precordillera, Cordillera, Chiloé, Litoral Interior, Cordillera Austral) | Aysén (Cordillera Austral Norte)",
+      "titulo": "Precipitaciones Normales a Moderadas en zonas desde la región del Biobío a la región de Aysén",
+      "icono": "🌧️",
+      "color": "#fbbf24",
+      "regiones": [
+        "Aysén",
+        "Biobío",
+        "La Araucanía",
+        "Los Lagos",
+        "Los Ríos"
+      ]
+    },
+    {
+      "id": 6193,
+      "tipo": "Aviso",
+      "codigo": "A704/2026",
+      "emision": "Lunes 21 de diciembre del 2026 a las 12:18 hrs.",
+      "fenomeno": "Tormentas Eléctricas",
+      "condicion": "Inestabilidad atmosférica",
+      "desde": "la mañana del miércoles 23 de diciembre del 2026",
+      "hasta": "la noche del miércoles 23 de diciembre del 2026",
+      "observacion": "Probabilidad de granizos y fuertes rachas de vientos locales",
+      "zonas": "Maule (Cordillera) | &Ntilde;uble (Precordillera, Cordillera) | Biobío (Litoral, Cordillera Costa, Valle, Precordillera, Cordillera)",
+      "titulo": "Probables Tormentas Eléctricas en zonas de las regiones del Maule, &Ntilde;uble y Biobío",
+      "icono": "⚡",
+      "color": "#fbbf24",
+      "regiones": [
+        "Biobío",
+        "Maule",
+        "Ñuble"
+      ]
+    },
     {
       "id": 6192,
       "tipo": "Alerta",
@@ -386,27 +428,6 @@
         "O'Higgins",
         "Valparaíso",
         "Ñuble"
-      ]
-    },
-    {
-      "id": 6186,
-      "tipo": "Aviso",
-      "codigo": "A700/2026",
-      "emision": "Domingo 20 de diciembre del 2026 a las 12:24 hrs.",
-      "fenomeno": "Precipitaciones",
-      "condicion": "Inestabilidad atmosférica",
-      "desde": "la madrugada del lunes 21 de diciembre del 2026",
-      "hasta": "la madrugada del jueves 24 de diciembre del 2026",
-      "observacion": "",
-      "zonas": "La Araucanía (Precordillera) | Los Ríos (Precordillera) | Los Lagos (Precordillera, Chiloé, Litoral Interior, Cordillera Austral) | Aysén (Cordillera Austral Norte)",
-      "titulo": "Precipitaciones Normales a Moderadas en zonas desde la región de La Araucanía a la región de Aysén",
-      "icono": "🌧️",
-      "color": "#fbbf24",
-      "regiones": [
-        "Aysén",
-        "La Araucanía",
-        "Los Lagos",
-        "Los Ríos"
       ]
     },
     {
