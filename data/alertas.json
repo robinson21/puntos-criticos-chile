@@ -1,12 +1,54 @@
 {
-  "actualizado": "2026-12-21T18:01:13.169117",
+  "actualizado": "2026-12-21T19:01:41.473816",
   "totales": {
-    "avisos": 10,
+    "avisos": 12,
     "alertas": 2,
     "alarmas": 0,
-    "total": 12
+    "total": 14
   },
   "alertas": [
+    {
+      "id": 6196,
+      "tipo": "Aviso",
+      "codigo": "A706/2026",
+      "emision": "Lunes 21 de diciembre del 2026 a las 15:49 hrs.",
+      "fenomeno": "Nubes Convectivas Tornádicas",
+      "condicion": "Inestabilidad atmosférica",
+      "desde": "la mañana del martes 22 de diciembre del 2026",
+      "hasta": "la tarde del martes 22 de diciembre del 2026",
+      "observacion": "",
+      "zonas": "La Araucanía (Valle, Precordillera) | Los Ríos (Litoral, Valle, Precordillera) | Los Lagos (Litoral, Valle, Precordillera, Chiloé, Litoral Interior) | Aysén (Insular Norte)",
+      "titulo": "Probable desarrollo de Nubes Convectivas con características tornádicas en zonas desde la región de La Araucanía a la región de Aysén",
+      "icono": "⚠️",
+      "color": "#fbbf24",
+      "regiones": [
+        "Aysén",
+        "La Araucanía",
+        "Los Lagos",
+        "Los Ríos"
+      ]
+    },
+    {
+      "id": 6195,
+      "tipo": "Aviso",
+      "codigo": "A705/2026",
+      "emision": "Lunes 21 de diciembre del 2026 a las 15:48 hrs.",
+      "fenomeno": "Tormentas Eléctricas",
+      "condicion": "Inestabilidad atmosférica",
+      "desde": "la madrugada del martes 22 de diciembre del 2026",
+      "hasta": "la tarde del martes 22 de diciembre del 2026",
+      "observacion": "",
+      "zonas": "La Araucanía (Precordillera) | Los Ríos (Valle, Precordillera, Cordillera) | Los Lagos (Litoral, Valle, Precordillera, Cordillera, Chiloé, Litoral Interior, Cordillera Austral) | Aysén (Insular Norte)",
+      "titulo": "Probables Tormentas Eléctricas en zonas desde la región de La Araucanía a la región de Aysén",
+      "icono": "⚡",
+      "color": "#fbbf24",
+      "regiones": [
+        "Aysén",
+        "La Araucanía",
+        "Los Lagos",
+        "Los Ríos"
+      ]
+    },
     {
       "id": 6194,
       "tipo": "Aviso",
