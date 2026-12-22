@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-22T18:01:12.495783",
+  "actualizado": "2026-12-22T19:01:51.779377",
   "totales": {
     "avisos": 8,
     "alertas": 1,
@@ -7,6 +7,29 @@
     "total": 9
   },
   "alertas": [
+    {
+      "id": 6202,
+      "tipo": "Aviso",
+      "codigo": "A684-12/2026",
+      "emision": "Martes 22 de diciembre del 2026 a las 15:51 hrs.",
+      "fenomeno": "Altas Temperaturas",
+      "condicion": "Dorsal en altura",
+      "desde": "la tarde del martes 22 de diciembre del 2026",
+      "hasta": "la tarde del jueves 24 de diciembre del 2026",
+      "observacion": "",
+      "zonas": "Arica y Parinacota (Litoral) | Tarapacá (Litoral) | Antofagasta (Litoral, Pampa, Precordillera Occidental, Precordillera Salar) | Atacama (Cordillera Costa y sectores de valles, Pampa, Precordillera) | Coquimbo (Litoral, Cordillera Costa, Precordillera y valles precordilleranos) | Valparaíso (Litoral)",
+      "titulo": "Altas Temperaturas en zonas desde la región de Arica y Parinacota a la región de Valparaíso",
+      "icono": "⚠️",
+      "color": "#fbbf24",
+      "regiones": [
+        "Antofagasta",
+        "Arica y Parinacota",
+        "Atacama",
+        "Coquimbo",
+        "Tarapacá",
+        "Valparaíso"
+      ]
+    },
     {
       "id": 6201,
       "tipo": "Aviso",
@@ -51,28 +74,6 @@
         "Los Lagos",
         "Los Ríos",
         "Ñuble"
-      ]
-    },
-    {
-      "id": 6199,
-      "tipo": "Aviso",
-      "codigo": "A684-11/2026",
-      "emision": "Martes 22 de diciembre del 2026 a las 10:08 hrs.",
-      "fenomeno": "Altas Temperaturas",
-      "condicion": "Dorsal en altura",
-      "desde": "la mañana del martes 22 de diciembre del 2026",
-      "hasta": "la tarde del jueves 24 de diciembre del 2026",
-      "observacion": "",
-      "zonas": "Arica y Parinacota (Litoral) | Tarapacá (Litoral) | Antofagasta (Litoral, Pampa, Precordillera Occidental, Precordillera Salar) | Coquimbo (Litoral, Cordillera Costa, Precordillera y valles precordilleranos) | Valparaíso (Litoral)",
-      "titulo": "Altas Temperaturas en zonas de las regiones de Arica y Parinacota, Tarapacá, Antofagasta, Coquimbo y Valparaíso",
-      "icono": "⚠️",
-      "color": "#fbbf24",
-      "regiones": [
-        "Antofagasta",
-        "Arica y Parinacota",
-        "Coquimbo",
-        "Tarapacá",
-        "Valparaíso"
       ]
     },
     {
