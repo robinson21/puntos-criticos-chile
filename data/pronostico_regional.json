@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-22T19:01:03.889732",
+  "actualizado": "2026-12-23T07:01:07.164298",
   "fuente": "OpenWeatherMap 5 días / 3 horas. Alertas oficiales DMC se muestran en sección separada.",
   "nota": "Pronóstico operacional por ciudad de referencia regional; no reemplaza avisos/alertas/alarma DMC.",
   "regiones": {
@@ -11,113 +11,113 @@
         "lon": -70.65
       },
       "actual": {
-        "temp": 28,
-        "sensacion": 28,
-        "temp_min_hoy": 27,
-        "temp_max_hoy": 30,
-        "humedad": 40,
-        "presion": 1010,
-        "viento_ms": 2.6,
-        "viento_kmh": 9.3,
-        "rafaga_ms": 0.0,
-        "rafaga_kmh": 0.0,
-        "dir_viento": 0,
-        "icono": "🌥️",
-        "desc": "Nuboso",
-        "nubes": 75,
-        "visibilidad_m": 7000,
-        "uvi": 8.1
+        "temp": 15,
+        "sensacion": 15,
+        "temp_min_hoy": 14,
+        "temp_max_hoy": 19,
+        "humedad": 64,
+        "presion": 1012,
+        "viento_ms": 0.9,
+        "viento_kmh": 3.2,
+        "rafaga_ms": 1.8,
+        "rafaga_kmh": 6.4,
+        "dir_viento": 293,
+        "icono": "🌤️",
+        "desc": "Pocas nubes",
+        "nubes": 22,
+        "visibilidad_m": 10000,
+        "uvi": 0.0
       },
       "horas24": [
         {
-          "hora": "21:00",
-          "temp": 27,
-          "pop": 0,
-          "lluvia_mm": 0.0,
-          "viento_ms": 5.9,
-          "icono": "🌥️",
-          "desc": "Nuboso"
-        },
-        {
-          "hora": "00:00",
-          "temp": 23,
-          "pop": 0,
-          "lluvia_mm": 0.0,
-          "viento_ms": 3.1,
-          "icono": "⛅",
-          "desc": "Nubes dispersas"
-        },
-        {
-          "hora": "03:00",
-          "temp": 19,
-          "pop": 0,
-          "lluvia_mm": 0.0,
-          "viento_ms": 1.7,
-          "icono": "🌤️",
-          "desc": "Pocas nubes"
-        },
-        {
-          "hora": "06:00",
-          "temp": 18,
-          "pop": 0,
-          "lluvia_mm": 0.0,
-          "viento_ms": 1.4,
-          "icono": "⛅",
-          "desc": "Nubes dispersas"
-        },
-        {
           "hora": "09:00",
-          "temp": 17,
+          "temp": 15,
           "pop": 0,
           "lluvia_mm": 0.0,
-          "viento_ms": 0.7,
-          "icono": "🌥️",
-          "desc": "Nuboso"
+          "viento_ms": 0.6,
+          "icono": "⛅",
+          "desc": "Nubes dispersas"
         },
         {
           "hora": "12:00",
           "temp": 16,
           "pop": 0,
           "lluvia_mm": 0.0,
-          "viento_ms": 1.1,
-          "icono": "☁️",
-          "desc": "Cubierto"
+          "viento_ms": 1.9,
+          "icono": "🌥️",
+          "desc": "Nuboso"
         },
         {
           "hora": "15:00",
-          "temp": 19,
+          "temp": 20,
           "pop": 0,
           "lluvia_mm": 0.0,
-          "viento_ms": 1.7,
+          "viento_ms": 1.5,
           "icono": "☁️",
           "desc": "Cubierto"
         },
         {
           "hora": "18:00",
-          "temp": 22,
+          "temp": 23,
           "pop": 0,
           "lluvia_mm": 0.0,
-          "viento_ms": 1.4,
+          "viento_ms": 1.9,
+          "icono": "☁️",
+          "desc": "Cubierto"
+        },
+        {
+          "hora": "21:00",
+          "temp": 24,
+          "pop": 0,
+          "lluvia_mm": 0.0,
+          "viento_ms": 4.6,
+          "icono": "☁️",
+          "desc": "Cubierto"
+        },
+        {
+          "hora": "00:00",
+          "temp": 17,
+          "pop": 0,
+          "lluvia_mm": 0.0,
+          "viento_ms": 3.0,
+          "icono": "☁️",
+          "desc": "Cubierto"
+        },
+        {
+          "hora": "03:00",
+          "temp": 15,
+          "pop": 0,
+          "lluvia_mm": 0.0,
+          "viento_ms": 2.0,
+          "icono": "☁️",
+          "desc": "Cubierto"
+        },
+        {
+          "hora": "06:00",
+          "temp": 12,
+          "pop": 0,
+          "lluvia_mm": 0.0,
+          "viento_ms": 1.5,
           "icono": "☁️",
           "desc": "Cubierto"
         }
       ],
       "dias": [
         {
-          "fecha": "2026-12-22",
-          "temp_min": 27,
-          "temp_max": 27,
+          "fecha": "2026-12-23",
+          "temp_min": 15,
+          "temp_max": 24,
           "pop_max": 0,
           "lluvia_mm": 0.0,
-          "viento_max_ms": 5.9,
-          "icono": "🌥️",
-          "desc": "Nuboso",
+          "viento_max_ms": 4.6,
+          "icono": "☁️",
+          "desc": "Cubierto",
           "riesgo_operacional": "normal"
         },
         {
-          "fecha": "2026-12-23",
-          "temp_min": 16,
-          "temp_max": 23,
+          "fecha": "2026-12-24",
+          "temp_min": 11,
+          "temp_max": 26,
           "pop_max": 0,
           "lluvia_mm": 0.0,
           "viento_max_ms": 5.2,
@@ -126,34 +126,34 @@
           "riesgo_operacional": "normal"
         },
         {
-          "fecha": "2026-12-24",
-          "temp_min": 16,
-          "temp_max": 27,
-          "pop_max": 0,
-          "lluvia_mm": 0.0,
-          "viento_max_ms": 5.5,
-          "icono": "☁️",
-          "desc": "Cubierto",
-          "riesgo_operacional": "normal"
-        },
-        {
           "fecha": "2026-12-25",
           "temp_min": 15,
-          "temp_max": 27,
+          "temp_max": 26,
           "pop_max": 0,
           "lluvia_mm": 0.0,
-          "viento_max_ms": 3.5,
+          "viento_max_ms": 4.4,
           "icono": "☁️",
           "desc": "Cubierto",
           "riesgo_operacional": "normal"
         },
         {
           "fecha": "2026-12-26",
-          "temp_min": 18,
+          "temp_min": 17,
           "temp_max": 33,
           "pop_max": 0,
           "lluvia_mm": 0.0,
-          "viento_max_ms": 3.9,
+          "viento_max_ms": 3.8,
+          "icono": "☀️",
+          "desc": "Despejado",
+          "riesgo_operacional": "normal"
+        },
+        {
+          "fecha": "2026-12-27",
+          "temp_min": 21,
+          "temp_max": 33,
+          "pop_max": 0,
+          "lluvia_mm": 0.0,
+          "viento_max_ms": 5.9,
           "icono": "☀️",
           "desc": "Despejado",
           "riesgo_operacional": "normal"
@@ -168,72 +168,81 @@
         "lon": -71.55
       },
       "actual": {
-        "temp": 28,
-        "sensacion": 28,
-        "temp_min_hoy": 26,
-        "temp_max_hoy": 29,
-        "humedad": 34,
-        "presion": 1010,
-        "viento_ms": 5.1,
-        "viento_kmh": 18.5,
+        "temp": 15,
+        "sensacion": 15,
+        "temp_min_hoy": 15,
+        "temp_max_hoy": 15,
+        "humedad": 72,
+        "presion": 1011,
+        "viento_ms": 2.1,
+        "viento_kmh": 7.4,
         "rafaga_ms": 0.0,
         "rafaga_kmh": 0.0,
-        "dir_viento": 200,
+        "dir_viento": 100,
         "icono": "☀️",
         "desc": "Despejado",
         "nubes": 0,
         "visibilidad_m": 10000,
-        "uvi": 8.0
+        "uvi": 0.0
       },
       "horas24": [
         {
-          "hora": "21:00",
-          "temp": 28,
+          "hora": "09:00",
+          "temp": 16,
           "pop": 0,
           "lluvia_mm": 0.0,
-          "viento_ms": 7.1,
-          "icono": "🌤️",
-          "desc": "Pocas nubes"
-        },
-        {
-          "hora": "00:00",
-          "temp": 23,
-          "pop": 0,
-          "lluvia_mm": 0.0,
-          "viento_ms": 5.2,
-          "icono": "🌤️",
-          "desc": "Pocas nubes"
-        },
-        {
-          "hora": "03:00",
-          "temp": 13,
-          "pop": 0,
-          "lluvia_mm": 0.0,
-          "viento_ms": 3.3,
-          "icono": "☀️",
-          "desc": "Despejado"
-        },
-        {
-          "hora": "06:00",
-          "temp": 13,
-          "pop": 0,
-          "lluvia_mm": 0.0,
-          "viento_ms": 3.4,
+          "viento_ms": 3.0,
           "icono": "⛅",
           "desc": "Nubes dispersas"
         },
         {
-          "hora": "09:00",
+          "hora": "12:00",
           "temp": 17,
           "pop": 0,
           "lluvia_mm": 0.0,
-          "viento_ms": 3.0,
+          "viento_ms": 3.1,
+          "icono": "🌥️",
+          "desc": "Nuboso"
+        },
+        {
+          "hora": "15:00",
+          "temp": 20,
+          "pop": 0,
+          "lluvia_mm": 0.0,
+          "viento_ms": 4.3,
           "icono": "☁️",
           "desc": "Cubierto"
         },
         {
-          "hora": "12:00",
-          "temp": 16,
+          "hora": "18:00",
+          "temp": 21,
+          "pop": 0,
+          "lluvia_mm": 0.0,
+          "viento_ms": 6.2,
+          "icono": "☁️",
+          "desc": "Cubierto"
+        },
+        {
+          "hora": "21:00",
+          "temp": 23,
+          "pop": 0,
+          "lluvia_mm": 0.0,
+          "viento_ms": 4.6,
+          "icono": "☁️",
+          "desc": "Cubierto"
+        },
+        {
+          "hora": "00:00",
+          "temp": 21,
+          "pop": 0,
+          "lluvia_mm": 0.0,
+          "viento_ms": 3.2,
+          "icono": "☁️",
+          "desc": "Cubierto"
+        },
+        {
+          "hora": "03:00",
+          "temp": 15,
           "pop": 0,
           "lluvia_mm": 0.0,
           "viento_ms": 2.9,
@@ -241,65 +250,45 @@
           "desc": "Cubierto"
         },
         {
-          "hora": "15:00",
-          "temp": 20,
+          "hora": "06:00",
+          "temp": 13,
           "pop": 0,
           "lluvia_mm": 0.0,
-          "viento_ms": 4.0,
-          "icono": "☁️",
-          "desc": "Cubierto"
-        },
-        {
-          "hora": "18:00",
-          "temp": 23,
-          "pop": 0,
-          "lluvia_mm": 0.0,
-          "viento_ms": 6.9,
+          "viento_ms": 3.1,
           "icono": "☁️",
           "desc": "Cubierto"
         }
       ],
       "dias": [
         {
-          "fecha": "2026-12-22",
-          "temp_min": 28,
-          "temp_max": 28,
-          "pop_max": 0,
-          "lluvia_mm": 0.0,
-          "viento_max_ms": 7.1,
-          "icono": "🌤️",
-          "desc": "Pocas nubes",
-          "riesgo_operacional": "normal"
-        },
-        {
           "fecha": "2026-12-23",
-          "temp_min": 13,
+          "temp_min": 16,
           "temp_max": 23,
           "pop_max": 0,
           "lluvia_mm": 0.0,
-          "viento_max_ms": 6.9,
+          "viento_max_ms": 6.2,
           "icono": "☁️",
           "desc": "Cubierto",
           "riesgo_operacional": "normal"
         },
         {
           "fecha": "2026-12-24",
-          "temp_min": 14,
-          "temp_max": 24,
+          "temp_min": 13,
+          "temp_max": 27,
           "pop_max": 0,
           "lluvia_mm": 0.0,
-          "viento_max_ms": 8.2,
+          "viento_max_ms": 7.8,
           "icono": "☁️",
           "desc": "Cubierto",
-          "riesgo_operacional": "medio"
+          "riesgo_operacional": "normal"
         },
         {
           "fecha": "2026-12-25",
           "temp_min": 11,
-          "temp_max": 25,
+          "temp_max": 23,
           "pop_max": 0,
           "lluvia_mm": 0.0,
-          "viento_max_ms": 9.6,
+          "viento_max_ms": 9.2,
           "icono": "☀️",
           "desc": "Despejado",
           "riesgo_operacional": "medio"
@@ -310,10 +299,21 @@
           "temp_max": 28,
           "pop_max": 0,
           "lluvia_mm": 0.0,
-          "viento_max_ms": 8.0,
+          "viento_max_ms": 8.7,
           "icono": "☀️",
           "desc": "Despejado",
           "riesgo_operacional": "medio"
+        },
+        {
+          "fecha": "2026-12-27",
+          "temp_min": 14,
+          "temp_max": 24,
+          "pop_max": 0,
+          "lluvia_mm": 0.0,
+          "viento_max_ms": 6.3,
+          "icono": "☀️",
+          "desc": "Despejado",
+          "riesgo_operacional": "normal"
         }
       ]
     },
@@ -325,116 +325,105 @@
         "lon": -73.05
       },
       "actual": {
-        "temp": 22,
-        "sensacion": 21,
-        "temp_min_hoy": 22,
-        "temp_max_hoy": 22,
-        "humedad": 49,
-        "presion": 1010,
-        "viento_ms": 6.7,
-        "viento_kmh": 24.1,
+        "temp": 17,
+        "sensacion": 16,
+        "temp_min_hoy": 14,
+        "temp_max_hoy": 17,
+        "humedad": 77,
+        "presion": 1011,
+        "viento_ms": 0.5,
+        "viento_kmh": 1.8,
         "rafaga_ms": 0.0,
         "rafaga_kmh": 0.0,
-        "dir_viento": 290,
-        "icono": "🌤️",
-        "desc": "Pocas nubes",
-        "nubes": 20,
+        "dir_viento": 0,
+        "icono": "🌥️",
+        "desc": "Nuboso",
+        "nubes": 75,
         "visibilidad_m": 10000,
-        "uvi": 7.8
+        "uvi": 0.0
       },
       "horas24": [
         {
-          "hora": "21:00",
-          "temp": 22,
-          "pop": 0,
-          "lluvia_mm": 0.0,
-          "viento_ms": 4.1,
-          "icono": "🌤️",
-          "desc": "Pocas nubes"
-        },
-        {
-          "hora": "00:00",
-          "temp": 20,
+          "hora": "09:00",
+          "temp": 16,
           "pop": 0,
           "lluvia_mm": 0.0,
           "viento_ms": 1.6,
-          "icono": "☀️",
-          "desc": "Despejado"
-        },
-        {
-          "hora": "03:00",
-          "temp": 17,
-          "pop": 44,
-          "lluvia_mm": 0.2,
-          "viento_ms": 2.0,
-          "icono": "🌧️",
-          "desc": "Lluvia ligera"
-        },
-        {
-          "hora": "06:00",
-          "temp": 17,
-          "pop": 17,
-          "lluvia_mm": 0.0,
-          "viento_ms": 0.9,
-          "icono": "🌤️",
-          "desc": "Pocas nubes"
-        },
-        {
-          "hora": "09:00",
-          "temp": 14,
-          "pop": 25,
-          "lluvia_mm": 0.1,
-          "viento_ms": 1.0,
-          "icono": "🌧️",
-          "desc": "Lluvia ligera"
+          "icono": "🌥️",
+          "desc": "Nuboso"
         },
         {
           "hora": "12:00",
-          "temp": 19,
-          "pop": 99,
-          "lluvia_mm": 0.7,
-          "viento_ms": 2.4,
+          "temp": 17,
+          "pop": 29,
+          "lluvia_mm": 0.4,
+          "viento_ms": 2.5,
           "icono": "🌧️",
           "desc": "Lluvia ligera"
         },
         {
           "hora": "15:00",
-          "temp": 21,
-          "pop": 26,
-          "lluvia_mm": 0.2,
-          "viento_ms": 4.5,
+          "temp": 20,
+          "pop": 89,
+          "lluvia_mm": 0.5,
+          "viento_ms": 4.4,
           "icono": "🌧️",
           "desc": "Lluvia ligera"
         },
         {
           "hora": "18:00",
-          "temp": 22,
-          "pop": 0,
+          "temp": 21,
+          "pop": 24,
           "lluvia_mm": 0.0,
-          "viento_ms": 5.2,
-          "icono": "🌥️",
-          "desc": "Nuboso"
+          "viento_ms": 5.4,
+          "icono": "☁️",
+          "desc": "Cubierto"
+        },
+        {
+          "hora": "21:00",
+          "temp": 20,
+          "pop": 100,
+          "lluvia_mm": 1.8,
+          "viento_ms": 5.3,
+          "icono": "🌧️",
+          "desc": "Lluvia ligera"
+        },
+        {
+          "hora": "00:00",
+          "temp": 18,
+          "pop": 100,
+          "lluvia_mm": 2.7,
+          "viento_ms": 2.1,
+          "icono": "🌧️",
+          "desc": "Lluvia ligera"
+        },
+        {
+          "hora": "03:00",
+          "temp": 16,
+          "pop": 100,
+          "lluvia_mm": 1.7,
+          "viento_ms": 2.4,
+          "icono": "🌧️",
+          "desc": "Lluvia ligera"
+        },
+        {
+          "hora": "06:00",
+          "temp": 16,
+          "pop": 100,
+          "lluvia_mm": 0.8,
+          "viento_ms": 2.1,
+          "icono": "🌧️",
+          "desc": "Lluvia ligera"
         }
       ],
       "dias": [
         {
-          "fecha": "2026-12-22",
-          "temp_min": 22,
-          "temp_max": 22,
-          "pop_max": 0,
-          "lluvia_mm": 0.0,
-          "viento_max_ms": 4.1,
-          "icono": "🌤️",
-          "desc": "Pocas nubes",
-          "riesgo_operacional": "normal"
-        },
-        {
           "fecha": "2026-12-23",
-          "temp_min": 14,
-          "temp_max": 22,
+          "temp_min": 16,
+          "temp_max": 21,
           "pop_max": 100,
-          "lluvia_mm": 2.2,
-          "viento_max_ms": 5.3,
+          "lluvia_mm": 2.8,
+          "viento_max_ms": 5.4,
           "icono": "🌧️",
           "desc": "Lluvia ligera",
           "riesgo_operacional": "alto"
@@ -442,32 +431,43 @@
         {
           "fecha": "2026-12-24",
           "temp_min": 14,
-          "temp_max": 19,
+          "temp_max": 22,
           "pop_max": 100,
-          "lluvia_mm": 4.7,
-          "viento_max_ms": 4.6,
+          "lluvia_mm": 5.5,
+          "viento_max_ms": 4.5,
           "icono": "🌧️",
           "desc": "Lluvia ligera",
           "riesgo_operacional": "alto"
         },
         {
           "fecha": "2026-12-25",
-          "temp_min": 14,
+          "temp_min": 13,
           "temp_max": 19,
           "pop_max": 100,
-          "lluvia_mm": 5.6,
-          "viento_max_ms": 4.7,
+          "lluvia_mm": 7.9,
+          "viento_max_ms": 4.5,
           "icono": "☀️",
           "desc": "Despejado",
           "riesgo_operacional": "alto"
         },
         {
           "fecha": "2026-12-26",
-          "temp_min": 10,
+          "temp_min": 11,
           "temp_max": 25,
           "pop_max": 0,
           "lluvia_mm": 0.0,
-          "viento_max_ms": 5.0,
+          "viento_max_ms": 6.5,
+          "icono": "☀️",
+          "desc": "Despejado",
+          "riesgo_operacional": "normal"
+        },
+        {
+          "fecha": "2026-12-27",
+          "temp_min": 12,
+          "temp_max": 24,
+          "pop_max": 0,
+          "lluvia_mm": 0.0,
+          "viento_max_ms": 6.2,
           "icono": "☀️",
           "desc": "Despejado",
           "riesgo_operacional": "normal"
@@ -482,84 +482,48 @@
         "lon": -71.34
       },
       "actual": {
-        "temp": 26,
-        "sensacion": 26,
-        "temp_min_hoy": 26,
-        "temp_max_hoy": 26,
-        "humedad": 59,
+        "temp": 17,
+        "sensacion": 17,
+        "temp_min_hoy": 17,
+        "temp_max_hoy": 18,
+        "humedad": 88,
         "presion": 1009,
-        "viento_ms": 8.2,
-        "viento_kmh": 29.6,
+        "viento_ms": 1.0,
+        "viento_kmh": 3.7,
         "rafaga_ms": 0.0,
         "rafaga_kmh": 0.0,
-        "dir_viento": 290,
+        "dir_viento": 0,
         "icono": "☀️",
         "desc": "Despejado",
         "nubes": 0,
         "visibilidad_m": 10000,
-        "uvi": 7.7
+        "uvi": 0.0
       },
       "horas24": [
         {
-          "hora": "21:00",
-          "temp": 24,
-          "pop": 0,
-          "lluvia_mm": 0.0,
-          "viento_ms": 5.5,
-          "icono": "⛅",
-          "desc": "Nubes dispersas"
-        },
-        {
-          "hora": "00:00",
-          "temp": 21,
-          "pop": 0,
-          "lluvia_mm": 0.0,
-          "viento_ms": 2.9,
-          "icono": "🌥️",
-          "desc": "Nuboso"
-        },
-        {
-          "hora": "03:00",
-          "temp": 18,
-          "pop": 0,
-          "lluvia_mm": 0.0,
-          "viento_ms": 2.1,
-          "icono": "🌥️",
-          "desc": "Nuboso"
-        },
-        {
-          "hora": "06:00",
-          "temp": 18,
-          "pop": 0,
-          "lluvia_mm": 0.0,
-          "viento_ms": 2.3,
-          "icono": "⛅",
-          "desc": "Nubes dispersas"
-        },
-        {
           "hora": "09:00",
-          "temp": 18,
+          "temp": 17,
           "pop": 0,
           "lluvia_mm": 0.0,
-          "viento_ms": 0.6,
+          "viento_ms": 1.2,
           "icono": "🌤️",
           "desc": "Pocas nubes"
         },
         {
           "hora": "12:00",
-          "temp": 19,
+          "temp": 18,
           "pop": 0,
           "lluvia_mm": 0.0,
-          "viento_ms": 0.3,
-          "icono": "🌥️",
-          "desc": "Nuboso"
+          "viento_ms": 1.9,
+          "icono": "⛅",
+          "desc": "Nubes dispersas"
         },
         {
           "hora": "15:00",
           "temp": 21,
           "pop": 0,
           "lluvia_mm": 0.0,
-          "viento_ms": 2.9,
+          "viento_ms": 2.0,
           "icono": "☁️",
           "desc": "Cubierto"
         },
@@ -568,48 +532,62 @@
           "temp": 21,
           "pop": 0,
           "lluvia_mm": 0.0,
+          "viento_ms": 5.3,
+          "icono": "☁️",
+          "desc": "Cubierto"
+        },
+        {
+          "hora": "21:00",
+          "temp": 20,
+          "pop": 0,
+          "lluvia_mm": 0.0,
+          "viento_ms": 5.3,
+          "icono": "☁️",
+          "desc": "Cubierto"
+        },
+        {
+          "hora": "00:00",
+          "temp": 20,
+          "pop": 0,
+          "lluvia_mm": 0.0,
           "viento_ms": 4.4,
+          "icono": "☁️",
+          "desc": "Cubierto"
+        },
+        {
+          "hora": "03:00",
+          "temp": 19,
+          "pop": 0,
+          "lluvia_mm": 0.0,
+          "viento_ms": 4.0,
+          "icono": "☁️",
+          "desc": "Cubierto"
+        },
+        {
+          "hora": "06:00",
+          "temp": 18,
+          "pop": 0,
+          "lluvia_mm": 0.0,
+          "viento_ms": 1.8,
           "icono": "☁️",
           "desc": "Cubierto"
         }
       ],
       "dias": [
         {
-          "fecha": "2026-12-22",
-          "temp_min": 24,
-          "temp_max": 24,
-          "pop_max": 0,
-          "lluvia_mm": 0.0,
-          "viento_max_ms": 5.5,
-          "icono": "⛅",
-          "desc": "Nubes dispersas",
-          "riesgo_operacional": "normal"
-        },
-        {
           "fecha": "2026-12-23",
-          "temp_min": 18,
+          "temp_min": 17,
           "temp_max": 21,
           "pop_max": 0,
           "lluvia_mm": 0.0,
-          "viento_max_ms": 4.6,
-          "icono": "🌥️",
-          "desc": "Nuboso",
-          "riesgo_operacional": "normal"
-        },
-        {
-          "fecha": "2026-12-24",
-          "temp_min": 18,
-          "temp_max": 21,
-          "pop_max": 0,
-          "lluvia_mm": 0.0,
-          "viento_max_ms": 5.7,
+          "viento_max_ms": 5.3,
           "icono": "☁️",
           "desc": "Cubierto",
           "riesgo_operacional": "normal"
         },
         {
-          "fecha": "2026-12-25",
-          "temp_min": 17,
+          "fecha": "2026-12-24",
+          "temp_min": 18,
           "temp_max": 21,
           "pop_max": 0,
           "lluvia_mm": 0.0,
@@ -619,9 +597,31 @@
           "riesgo_operacional": "normal"
         },
         {
+          "fecha": "2026-12-25",
+          "temp_min": 17,
+          "temp_max": 22,
+          "pop_max": 0,
+          "lluvia_mm": 0.0,
+          "viento_max_ms": 7.3,
+          "icono": "☁️",
+          "desc": "Cubierto",
+          "riesgo_operacional": "normal"
+        },
+        {
           "fecha": "2026-12-26",
           "temp_min": 17,
           "temp_max": 21,
+          "pop_max": 0,
+          "lluvia_mm": 0.0,
+          "viento_max_ms": 4.5,
+          "icono": "☀️",
+          "desc": "Despejado",
+          "riesgo_operacional": "normal"
+        },
+        {
+          "fecha": "2026-12-27",
+          "temp_min": 17,
+          "temp_max": 20,
           "pop_max": 0,
           "lluvia_mm": 0.0,
           "viento_max_ms": 4.7,
@@ -639,63 +639,27 @@
         "lon": -72.65
       },
       "actual": {
-        "temp": 20,
-        "sensacion": 19,
-        "temp_min_hoy": 20,
-        "temp_max_hoy": 20,
-        "humedad": 56,
-        "presion": 1008,
-        "viento_ms": 4.1,
-        "viento_kmh": 14.8,
+        "temp": 11,
+        "sensacion": 11,
+        "temp_min_hoy": 11,
+        "temp_max_hoy": 11,
+        "humedad": 100,
+        "presion": 1011,
+        "viento_ms": 1.5,
+        "viento_kmh": 5.5,
         "rafaga_ms": 0.0,
         "rafaga_kmh": 0.0,
-        "dir_viento": 290,
+        "dir_viento": 340,
         "icono": "☀️",
         "desc": "Despejado",
         "nubes": 0,
         "visibilidad_m": 10000,
-        "uvi": 6.8
+        "uvi": 0.0
       },
       "horas24": [
         {
-          "hora": "21:00",
-          "temp": 20,
-          "pop": 0,
-          "lluvia_mm": 0.0,
-          "viento_ms": 5.6,
-          "icono": "⛅",
-          "desc": "Nubes dispersas"
-        },
-        {
-          "hora": "00:00",
-          "temp": 17,
-          "pop": 20,
-          "lluvia_mm": 0.4,
-          "viento_ms": 2.7,
-          "icono": "🌧️",
-          "desc": "Lluvia ligera"
-        },
-        {
-          "hora": "03:00",
-          "temp": 10,
-          "pop": 22,
-          "lluvia_mm": 0.2,
-          "viento_ms": 1.3,
-          "icono": "🌧️",
-          "desc": "Lluvia ligera"
-        },
-        {
-          "hora": "06:00",
-          "temp": 10,
-          "pop": 0,
-          "lluvia_mm": 0.0,
-          "viento_ms": 1.4,
-          "icono": "🌤️",
-          "desc": "Pocas nubes"
-        },
-        {
           "hora": "09:00",
-          "temp": 9,
+          "temp": 10,
           "pop": 0,
           "lluvia_mm": 0.0,
           "viento_ms": 1.4,
@@ -704,10 +668,10 @@
         },
         {
           "hora": "12:00",
-          "temp": 13,
-          "pop": 100,
-          "lluvia_mm": 0.9,
-          "viento_ms": 2.6,
+          "temp": 12,
+          "pop": 20,
+          "lluvia_mm": 0.5,
+          "viento_ms": 2.3,
           "icono": "🌧️",
           "desc": "Lluvia ligera"
         },
@@ -716,7 +680,7 @@
           "temp": 17,
           "pop": 100,
           "lluvia_mm": 1.6,
-          "viento_ms": 4.3,
+          "viento_ms": 4.0,
           "icono": "🌧️",
           "desc": "Lluvia ligera"
         },
@@ -724,52 +688,77 @@
           "hora": "18:00",
           "temp": 18,
           "pop": 100,
+          "lluvia_mm": 1.1,
+          "viento_ms": 3.8,
+          "icono": "🌧️",
+          "desc": "Lluvia ligera"
+        },
+        {
+          "hora": "21:00",
+          "temp": 13,
+          "pop": 100,
           "lluvia_mm": 0.7,
-          "viento_ms": 3.1,
+          "viento_ms": 3.9,
+          "icono": "🌧️",
+          "desc": "Lluvia ligera"
+        },
+        {
+          "hora": "00:00",
+          "temp": 12,
+          "pop": 100,
+          "lluvia_mm": 1.4,
+          "viento_ms": 2.9,
+          "icono": "🌧️",
+          "desc": "Lluvia ligera"
+        },
+        {
+          "hora": "03:00",
+          "temp": 10,
+          "pop": 100,
+          "lluvia_mm": 1.7,
+          "viento_ms": 2.0,
+          "icono": "🌧️",
+          "desc": "Lluvia ligera"
+        },
+        {
+          "hora": "06:00",
+          "temp": 9,
+          "pop": 100,
+          "lluvia_mm": 1.8,
+          "viento_ms": 2.1,
           "icono": "🌧️",
           "desc": "Lluvia ligera"
         }
       ],
       "dias": [
         {
-          "fecha": "2026-12-22",
-          "temp_min": 20,
-          "temp_max": 20,
-          "pop_max": 0,
-          "lluvia_mm": 0.0,
-          "viento_max_ms": 5.6,
-          "icono": "⛅",
-          "desc": "Nubes dispersas",
-          "riesgo_operacional": "normal"
-        },
-        {
           "fecha": "2026-12-23",
-          "temp_min": 9,
+          "temp_min": 10,
           "temp_max": 18,
           "pop_max": 100,
-          "lluvia_mm": 6.1,
-          "viento_max_ms": 4.3,
+          "lluvia_mm": 3.8,
+          "viento_max_ms": 4.0,
           "icono": "🌧️",
           "desc": "Lluvia ligera",
           "riesgo_operacional": "alto"
         },
         {
           "fecha": "2026-12-24",
-          "temp_min": 8,
-          "temp_max": 21,
+          "temp_min": 9,
+          "temp_max": 22,
           "pop_max": 100,
-          "lluvia_mm": 3.0,
-          "viento_max_ms": 6.2,
+          "lluvia_mm": 5.8,
+          "viento_max_ms": 6.4,
           "icono": "🌧️",
           "desc": "Lluvia ligera",
           "riesgo_operacional": "alto"
         },
         {
           "fecha": "2026-12-25",
-          "temp_min": 11,
+          "temp_min": 10,
           "temp_max": 21,
           "pop_max": 100,
-          "lluvia_mm": 18.1,
+          "lluvia_mm": 20.2,
           "viento_max_ms": 5.4,
           "icono": "🌧️",
           "desc": "Lluvia ligera",
@@ -778,10 +767,21 @@
         {
           "fecha": "2026-12-26",
           "temp_min": 10,
-          "temp_max": 21,
+          "temp_max": 22,
           "pop_max": 0,
           "lluvia_mm": 0.0,
-          "viento_max_ms": 4.3,
+          "viento_max_ms": 4.9,
+          "icono": "☀️",
+          "desc": "Despejado",
+          "riesgo_operacional": "normal"
+        },
+        {
+          "fecha": "2026-12-27",
+          "temp_min": 8,
+          "temp_max": 26,
+          "pop_max": 0,
+          "lluvia_mm": 0.0,
+          "viento_max_ms": 4.6,
           "icono": "☀️",
           "desc": "Despejado",
           "riesgo_operacional": "normal"
@@ -796,68 +796,32 @@
         "lon": -70.74
       },
       "actual": {
-        "temp": 24,
-        "sensacion": 24,
-        "temp_min_hoy": 24,
-        "temp_max_hoy": 24,
-        "humedad": 53,
-        "presion": 1009,
-        "viento_ms": 1.0,
-        "viento_kmh": 3.7,
-        "rafaga_ms": 0.0,
-        "rafaga_kmh": 0.0,
-        "dir_viento": 220,
-        "icono": "🌥️",
-        "desc": "Nuboso",
-        "nubes": 75,
+        "temp": 12,
+        "sensacion": 11,
+        "temp_min_hoy": 12,
+        "temp_max_hoy": 12,
+        "humedad": 68,
+        "presion": 1011,
+        "viento_ms": 0.3,
+        "viento_kmh": 1.0,
+        "rafaga_ms": 0.4,
+        "rafaga_kmh": 1.3,
+        "dir_viento": 268,
+        "icono": "☀️",
+        "desc": "Despejado",
+        "nubes": 0,
         "visibilidad_m": 10000,
-        "uvi": 7.6
+        "uvi": 0.0
       },
       "horas24": [
-        {
-          "hora": "21:00",
-          "temp": 25,
-          "pop": 0,
-          "lluvia_mm": 0.0,
-          "viento_ms": 5.1,
-          "icono": "🌥️",
-          "desc": "Nuboso"
-        },
-        {
-          "hora": "00:00",
-          "temp": 22,
-          "pop": 0,
-          "lluvia_mm": 0.0,
-          "viento_ms": 2.3,
-          "icono": "🌥️",
-          "desc": "Nuboso"
-        },
-        {
-          "hora": "03:00",
-          "temp": 15,
-          "pop": 0,
-          "lluvia_mm": 0.0,
-          "viento_ms": 1.2,
-          "icono": "⛅",
-          "desc": "Nubes dispersas"
-        },
-        {
-          "hora": "06:00",
-          "temp": 13,
-          "pop": 0,
-          "lluvia_mm": 0.0,
-          "viento_ms": 0.4,
-          "icono": "⛅",
-          "desc": "Nubes dispersas"
-        },
         {
           "hora": "09:00",
           "temp": 12,
           "pop": 0,
           "lluvia_mm": 0.0,
-          "viento_ms": 1.3,
-          "icono": "☀️",
-          "desc": "Despejado"
+          "viento_ms": 0.6,
+          "icono": "🌤️",
+          "desc": "Pocas nubes"
         },
         {
           "hora": "12:00",
@@ -865,12 +829,12 @@
           "pop": 0,
           "lluvia_mm": 0.0,
           "viento_ms": 0.8,
-          "icono": "🌥️",
-          "desc": "Nuboso"
+          "icono": "⛅",
+          "desc": "Nubes dispersas"
         },
         {
           "hora": "15:00",
-          "temp": 19,
+          "temp": 16,
           "pop": 0,
           "lluvia_mm": 0.0,
           "viento_ms": 0.5,
@@ -879,52 +843,66 @@
         },
         {
           "hora": "18:00",
-          "temp": 23,
+          "temp": 20,
           "pop": 0,
           "lluvia_mm": 0.0,
-          "viento_ms": 0.9,
+          "viento_ms": 0.7,
           "icono": "☁️",
           "desc": "Cubierto"
+        },
+        {
+          "hora": "21:00",
+          "temp": 24,
+          "pop": 0,
+          "lluvia_mm": 0.0,
+          "viento_ms": 1.7,
+          "icono": "☁️",
+          "desc": "Cubierto"
+        },
+        {
+          "hora": "00:00",
+          "temp": 18,
+          "pop": 0,
+          "lluvia_mm": 0.0,
+          "viento_ms": 2.7,
+          "icono": "☁️",
+          "desc": "Cubierto"
+        },
+        {
+          "hora": "03:00",
+          "temp": 13,
+          "pop": 0,
+          "lluvia_mm": 0.0,
+          "viento_ms": 1.6,
+          "icono": "☁️",
+          "desc": "Cubierto"
+        },
+        {
+          "hora": "06:00",
+          "temp": 11,
+          "pop": 0,
+          "lluvia_mm": 0.0,
+          "viento_ms": 1.0,
+          "icono": "🌥️",
+          "desc": "Nuboso"
         }
       ],
       "dias": [
         {
-          "fecha": "2026-12-22",
-          "temp_min": 25,
-          "temp_max": 25,
-          "pop_max": 0,
-          "lluvia_mm": 0.0,
-          "viento_max_ms": 5.1,
-          "icono": "🌥️",
-          "desc": "Nuboso",
-          "riesgo_operacional": "normal"
-        },
-        {
           "fecha": "2026-12-23",
           "temp_min": 12,
-          "temp_max": 23,
+          "temp_max": 24,
           "pop_max": 0,
           "lluvia_mm": 0.0,
-          "viento_max_ms": 2.3,
+          "viento_max_ms": 1.7,
           "icono": "☁️",
           "desc": "Cubierto",
           "riesgo_operacional": "normal"
         },
         {
           "fecha": "2026-12-24",
-          "temp_min": 11,
+          "temp_min": 10,
           "temp_max": 29,
-          "pop_max": 0,
-          "lluvia_mm": 0.0,
-          "viento_max_ms": 3.4,
-          "icono": "☁️",
-          "desc": "Cubierto",
-          "riesgo_operacional": "normal"
-        },
-        {
-          "fecha": "2026-12-25",
-          "temp_min": 11,
-          "temp_max": 28,
           "pop_max": 0,
           "lluvia_mm": 0.0,
           "viento_max_ms": 2.7,
@@ -933,12 +911,34 @@
           "riesgo_operacional": "normal"
         },
         {
+          "fecha": "2026-12-25",
+          "temp_min": 11,
+          "temp_max": 27,
+          "pop_max": 0,
+          "lluvia_mm": 0.0,
+          "viento_max_ms": 3.2,
+          "icono": "☀️",
+          "desc": "Despejado",
+          "riesgo_operacional": "normal"
+        },
+        {
           "fecha": "2026-12-26",
           "temp_min": 11,
           "temp_max": 33,
           "pop_max": 0,
           "lluvia_mm": 0.0,
-          "viento_max_ms": 4.5,
+          "viento_max_ms": 4.3,
+          "icono": "☀️",
+          "desc": "Despejado",
+          "riesgo_operacional": "normal"
+        },
+        {
+          "fecha": "2026-12-27",
+          "temp_min": 14,
+          "temp_max": 35,
+          "pop_max": 0,
+          "lluvia_mm": 0.0,
+          "viento_max_ms": 3.9,
           "icono": "☀️",
           "desc": "Despejado",
           "riesgo_operacional": "normal"
@@ -953,75 +953,39 @@
         "lon": -71.66
       },
       "actual": {
-        "temp": 31,
-        "sensacion": 29,
-        "temp_min_hoy": 31,
-        "temp_max_hoy": 31,
-        "humedad": 20,
-        "presion": 1009,
-        "viento_ms": 4.0,
-        "viento_kmh": 14.3,
-        "rafaga_ms": 5.7,
-        "rafaga_kmh": 20.6,
-        "dir_viento": 284,
+        "temp": 12,
+        "sensacion": 11,
+        "temp_min_hoy": 12,
+        "temp_max_hoy": 12,
+        "humedad": 84,
+        "presion": 1011,
+        "viento_ms": 1.1,
+        "viento_kmh": 4.0,
+        "rafaga_ms": 1.2,
+        "rafaga_kmh": 4.2,
+        "dir_viento": 205,
         "icono": "☀️",
         "desc": "Despejado",
-        "nubes": 0,
+        "nubes": 1,
         "visibilidad_m": 10000,
-        "uvi": 7.8
+        "uvi": 0.0
       },
       "horas24": [
         {
-          "hora": "21:00",
-          "temp": 29,
-          "pop": 0,
-          "lluvia_mm": 0.0,
-          "viento_ms": 7.3,
-          "icono": "☀️",
-          "desc": "Despejado"
-        },
-        {
-          "hora": "00:00",
-          "temp": 23,
-          "pop": 0,
-          "lluvia_mm": 0.0,
-          "viento_ms": 3.2,
-          "icono": "☀️",
-          "desc": "Despejado"
-        },
-        {
-          "hora": "03:00",
-          "temp": 14,
-          "pop": 0,
-          "lluvia_mm": 0.0,
-          "viento_ms": 1.9,
-          "icono": "☀️",
-          "desc": "Despejado"
-        },
-        {
-          "hora": "06:00",
+          "hora": "09:00",
           "temp": 12,
           "pop": 0,
           "lluvia_mm": 0.0,
-          "viento_ms": 1.3,
-          "icono": "☀️",
-          "desc": "Despejado"
-        },
-        {
-          "hora": "09:00",
-          "temp": 10,
-          "pop": 0,
-          "lluvia_mm": 0.0,
-          "viento_ms": 0.6,
-          "icono": "☀️",
-          "desc": "Despejado"
+          "viento_ms": 0.9,
+          "icono": "🌤️",
+          "desc": "Pocas nubes"
         },
         {
           "hora": "12:00",
           "temp": 16,
           "pop": 0,
           "lluvia_mm": 0.0,
-          "viento_ms": 0.7,
+          "viento_ms": 0.2,
           "icono": "⛅",
           "desc": "Nubes dispersas"
         },
@@ -1030,75 +994,111 @@
           "temp": 23,
           "pop": 0,
           "lluvia_mm": 0.0,
-          "viento_ms": 2.9,
+          "viento_ms": 2.8,
           "icono": "☁️",
           "desc": "Cubierto"
         },
         {
           "hora": "18:00",
-          "temp": 25,
+          "temp": 24,
           "pop": 0,
           "lluvia_mm": 0.0,
-          "viento_ms": 8.3,
+          "viento_ms": 7.8,
           "icono": "☁️",
           "desc": "Cubierto"
+        },
+        {
+          "hora": "21:00",
+          "temp": 21,
+          "pop": 0,
+          "lluvia_mm": 0.0,
+          "viento_ms": 6.8,
+          "icono": "☁️",
+          "desc": "Cubierto"
+        },
+        {
+          "hora": "00:00",
+          "temp": 18,
+          "pop": 0,
+          "lluvia_mm": 0.0,
+          "viento_ms": 2.1,
+          "icono": "☁️",
+          "desc": "Cubierto"
+        },
+        {
+          "hora": "03:00",
+          "temp": 14,
+          "pop": 2,
+          "lluvia_mm": 0.0,
+          "viento_ms": 2.5,
+          "icono": "⛅",
+          "desc": "Nubes dispersas"
+        },
+        {
+          "hora": "06:00",
+          "temp": 13,
+          "pop": 0,
+          "lluvia_mm": 0.0,
+          "viento_ms": 0.2,
+          "icono": "🌤️",
+          "desc": "Pocas nubes"
         }
       ],
       "dias": [
         {
-          "fecha": "2026-12-22",
-          "temp_min": 29,
-          "temp_max": 29,
+          "fecha": "2026-12-23",
+          "temp_min": 12,
+          "temp_max": 24,
           "pop_max": 0,
           "lluvia_mm": 0.0,
-          "viento_max_ms": 7.3,
-          "icono": "☀️",
-          "desc": "Despejado",
+          "viento_max_ms": 7.8,
+          "icono": "☁️",
+          "desc": "Cubierto",
           "riesgo_operacional": "normal"
         },
         {
-          "fecha": "2026-12-23",
-          "temp_min": 10,
-          "temp_max": 25,
-          "pop_max": 0,
-          "lluvia_mm": 0.0,
-          "viento_max_ms": 8.3,
-          "icono": "☀️",
-          "desc": "Despejado",
-          "riesgo_operacional": "medio"
-        },
-        {
           "fecha": "2026-12-24",
-          "temp_min": 11,
-          "temp_max": 30,
-          "pop_max": 22,
-          "lluvia_mm": 0.2,
-          "viento_max_ms": 7.8,
-          "icono": "☀️",
-          "desc": "Despejado",
+          "temp_min": 12,
+          "temp_max": 28,
+          "pop_max": 2,
+          "lluvia_mm": 0.0,
+          "viento_max_ms": 7.7,
+          "icono": "☁️",
+          "desc": "Cubierto",
           "riesgo_operacional": "normal"
         },
         {
           "fecha": "2026-12-25",
           "temp_min": 10,
-          "temp_max": 26,
-          "pop_max": 0,
-          "lluvia_mm": 0.0,
-          "viento_max_ms": 7.0,
-          "icono": "☀️",
-          "desc": "Despejado",
-          "riesgo_operacional": "normal"
+          "temp_max": 23,
+          "pop_max": 68,
+          "lluvia_mm": 1.4,
+          "viento_max_ms": 3.5,
+          "icono": "⛅",
+          "desc": "Nubes dispersas",
+          "riesgo_operacional": "medio"
         },
         {
           "fecha": "2026-12-26",
           "temp_min": 10,
           "temp_max": 33,
-          "pop_max": 0,
+          "pop_max": 17,
           "lluvia_mm": 0.0,
-          "viento_max_ms": 8.7,
+          "viento_max_ms": 9.2,
           "icono": "☀️",
           "desc": "Despejado",
           "riesgo_operacional": "medio"
+        },
+        {
+          "fecha": "2026-12-27",
+          "temp_min": 12,
+          "temp_max": 36,
+          "pop_max": 0,
+          "lluvia_mm": 0.0,
+          "viento_max_ms": 7.1,
+          "icono": "☀️",
+          "desc": "Despejado",
+          "riesgo_operacional": "normal"
         }
       ]
     },
@@ -1110,54 +1110,36 @@
         "lon": -72.94
       },
       "actual": {
-        "temp": 16,
-        "sensacion": 16,
-        "temp_min_hoy": 16,
-        "temp_max_hoy": 16,
-        "humedad": 79,
-        "presion": 1007,
+        "temp": 12,
+        "sensacion": 12,
+        "temp_min_hoy": 12,
+        "temp_max_hoy": 12,
+        "humedad": 100,
+        "presion": 1008,
         "viento_ms": 4.1,
         "viento_kmh": 14.8,
         "rafaga_ms": 0.0,
         "rafaga_kmh": 0.0,
-        "dir_viento": 280,
-        "icono": "🌧️",
-        "desc": "Lluvia moderada",
-        "nubes": 75,
+        "dir_viento": 360,
+        "icono": "☁️",
+        "desc": "Cubierto",
+        "nubes": 100,
         "visibilidad_m": 10000,
-        "uvi": 7.5
+        "uvi": 0.0
       },
       "horas24": [
         {
-          "hora": "21:00",
-          "temp": 17,
-          "pop": 100,
-          "lluvia_mm": 2.4,
-          "viento_ms": 4.0,
-          "icono": "🌧️",
-          "desc": "Lluvia ligera"
-        },
-        {
-          "hora": "00:00",
-          "temp": 14,
-          "pop": 100,
-          "lluvia_mm": 1.5,
-          "viento_ms": 2.8,
-          "icono": "🌧️",
-          "desc": "Lluvia ligera"
-        },
-        {
-          "hora": "03:00",
+          "hora": "09:00",
           "temp": 12,
-          "pop": 60,
-          "lluvia_mm": 0.4,
+          "pop": 64,
+          "lluvia_mm": 0.2,
           "viento_ms": 3.5,
           "icono": "🌧️",
           "desc": "Lluvia ligera"
         },
         {
-          "hora": "06:00",
-          "temp": 11,
+          "hora": "12:00",
+          "temp": 12,
           "pop": 60,
           "lluvia_mm": 0.1,
           "viento_ms": 3.4,
@@ -1165,29 +1147,11 @@
           "desc": "Lluvia ligera"
         },
         {
-          "hora": "09:00",
-          "temp": 11,
-          "pop": 48,
-          "lluvia_mm": 0.0,
-          "viento_ms": 3.2,
-          "icono": "🌥️",
-          "desc": "Nuboso"
-        },
-        {
-          "hora": "12:00",
-          "temp": 12,
-          "pop": 52,
-          "lluvia_mm": 0.2,
-          "viento_ms": 3.3,
-          "icono": "🌧️",
-          "desc": "Lluvia ligera"
-        },
-        {
           "hora": "15:00",
-          "temp": 15,
+          "temp": 14,
           "pop": 100,
-          "lluvia_mm": 1.2,
-          "viento_ms": 3.0,
+          "lluvia_mm": 0.9,
+          "viento_ms": 3.1,
           "icono": "🌧️",
           "desc": "Lluvia ligera"
         },
@@ -1195,30 +1159,55 @@
           "hora": "18:00",
           "temp": 14,
           "pop": 100,
-          "lluvia_mm": 3.1,
+          "lluvia_mm": 2.7,
           "viento_ms": 3.1,
           "icono": "🌧️",
+          "desc": "Lluvia ligera"
+        },
+        {
+          "hora": "21:00",
+          "temp": 14,
+          "pop": 100,
+          "lluvia_mm": 3.5,
+          "viento_ms": 1.8,
+          "icono": "🌧️",
           "desc": "Lluvia moderada"
+        },
+        {
+          "hora": "00:00",
+          "temp": 12,
+          "pop": 100,
+          "lluvia_mm": 1.3,
+          "viento_ms": 2.6,
+          "icono": "🌧️",
+          "desc": "Lluvia ligera"
+        },
+        {
+          "hora": "03:00",
+          "temp": 11,
+          "pop": 92,
+          "lluvia_mm": 1.2,
+          "viento_ms": 3.0,
+          "icono": "🌧️",
+          "desc": "Lluvia ligera"
+        },
+        {
+          "hora": "06:00",
+          "temp": 11,
+          "pop": 84,
+          "lluvia_mm": 1.2,
+          "viento_ms": 3.3,
+          "icono": "🌧️",
+          "desc": "Lluvia ligera"
         }
       ],
       "dias": [
         {
-          "fecha": "2026-12-22",
-          "temp_min": 17,
-          "temp_max": 17,
-          "pop_max": 100,
-          "lluvia_mm": 2.4,
-          "viento_max_ms": 4.0,
-          "icono": "🌧️",
-          "desc": "Lluvia ligera",
-          "riesgo_operacional": "alto"
-        },
-        {
           "fecha": "2026-12-23",
-          "temp_min": 11,
-          "temp_max": 15,
+          "temp_min": 12,
+          "temp_max": 14,
           "pop_max": 100,
-          "lluvia_mm": 9.4,
+          "lluvia_mm": 7.4,
           "viento_max_ms": 3.5,
           "icono": "🌧️",
           "desc": "Lluvia ligera",
@@ -1226,10 +1215,10 @@
         },
         {
           "fecha": "2026-12-24",
-          "temp_min": 10,
+          "temp_min": 11,
           "temp_max": 17,
           "pop_max": 100,
-          "lluvia_mm": 9.3,
+          "lluvia_mm": 10.1,
           "viento_max_ms": 4.6,
           "icono": "🌧️",
           "desc": "Lluvia ligera",
@@ -1237,11 +1226,11 @@
         },
         {
           "fecha": "2026-12-25",
-          "temp_min": 11,
+          "temp_min": 12,
           "temp_max": 19,
           "pop_max": 100,
-          "lluvia_mm": 10.1,
-          "viento_max_ms": 4.5,
+          "lluvia_mm": 5.4,
+          "viento_max_ms": 4.2,
           "icono": "🌧️",
           "desc": "Lluvia ligera",
           "riesgo_operacional": "alto"
@@ -1249,13 +1238,24 @@
         {
           "fecha": "2026-12-26",
           "temp_min": 13,
-          "temp_max": 18,
-          "pop_max": 88,
-          "lluvia_mm": 3.2,
-          "viento_max_ms": 2.2,
+          "temp_max": 19,
+          "pop_max": 72,
+          "lluvia_mm": 3.8,
+          "viento_max_ms": 3.9,
           "icono": "🌧️",
           "desc": "Lluvia ligera",
-          "riesgo_operacional": "alto"
+          "riesgo_operacional": "medio"
+        },
+        {
+          "fecha": "2026-12-27",
+          "temp_min": 12,
+          "temp_max": 19,
+          "pop_max": 0,
+          "lluvia_mm": 0.0,
+          "viento_max_ms": 5.6,
+          "icono": "🌤️",
+          "desc": "Pocas nubes",
+          "riesgo_operacional": "normal"
         }
       ]
     },
@@ -1267,53 +1267,26 @@
         "lon": -72.1
       },
       "actual": {
-        "temp": 25,
-        "sensacion": 25,
-        "temp_min_hoy": 25,
-        "temp_max_hoy": 25,
-        "humedad": 33,
-        "presion": 1010,
-        "viento_ms": 3.1,
-        "viento_kmh": 11.1,
-        "rafaga_ms": 0.0,
-        "rafaga_kmh": 0.0,
-        "dir_viento": 0,
-        "icono": "🌤️",
-        "desc": "Pocas nubes",
-        "nubes": 20,
+        "temp": 11,
+        "sensacion": 10,
+        "temp_min_hoy": 11,
+        "temp_max_hoy": 11,
+        "humedad": 92,
+        "presion": 1012,
+        "viento_ms": 0.2,
+        "viento_kmh": 0.8,
+        "rafaga_ms": 0.6,
+        "rafaga_kmh": 2.1,
+        "dir_viento": 360,
+        "icono": "☀️",
+        "desc": "Despejado",
+        "nubes": 0,
         "visibilidad_m": 10000,
-        "uvi": 7.8
+        "uvi": 0.0
       },
       "horas24": [
         {
-          "hora": "21:00",
-          "temp": 25,
-          "pop": 0,
-          "lluvia_mm": 0.0,
-          "viento_ms": 7.3,
-          "icono": "🌤️",
-          "desc": "Pocas nubes"
-        },
-        {
-          "hora": "00:00",
-          "temp": 20,
-          "pop": 0,
-          "lluvia_mm": 0.0,
-          "viento_ms": 4.0,
-          "icono": "☀️",
-          "desc": "Despejado"
-        },
-        {
-          "hora": "03:00",
-          "temp": 12,
-          "pop": 0,
-          "lluvia_mm": 0.0,
-          "viento_ms": 1.4,
-          "icono": "☀️",
-          "desc": "Despejado"
-        },
-        {
-          "hora": "06:00",
+          "hora": "09:00",
           "temp": 11,
           "pop": 0,
           "lluvia_mm": 0.0,
@@ -1322,83 +1295,99 @@
           "desc": "Despejado"
         },
         {
-          "hora": "09:00",
-          "temp": 11,
-          "pop": 0,
-          "lluvia_mm": 0.0,
-          "viento_ms": 1.5,
-          "icono": "⛅",
-          "desc": "Nubes dispersas"
-        },
-        {
           "hora": "12:00",
-          "temp": 15,
+          "temp": 14,
           "pop": 0,
           "lluvia_mm": 0.0,
-          "viento_ms": 2.8,
-          "icono": "🌥️",
-          "desc": "Nuboso"
+          "viento_ms": 2.2,
+          "icono": "🌤️",
+          "desc": "Pocas nubes"
         },
         {
           "hora": "15:00",
           "temp": 22,
           "pop": 23,
           "lluvia_mm": 0.2,
-          "viento_ms": 4.7,
+          "viento_ms": 4.5,
           "icono": "🌧️",
           "desc": "Lluvia ligera"
         },
         {
           "hora": "18:00",
           "temp": 24,
-          "pop": 3,
+          "pop": 0,
           "lluvia_mm": 0.0,
-          "viento_ms": 7.6,
+          "viento_ms": 7.9,
           "icono": "☁️",
           "desc": "Cubierto"
+        },
+        {
+          "hora": "21:00",
+          "temp": 22,
+          "pop": 0,
+          "lluvia_mm": 0.0,
+          "viento_ms": 7.4,
+          "icono": "☁️",
+          "desc": "Cubierto"
+        },
+        {
+          "hora": "00:00",
+          "temp": 15,
+          "pop": 69,
+          "lluvia_mm": 0.6,
+          "viento_ms": 4.7,
+          "icono": "🌧️",
+          "desc": "Lluvia ligera"
+        },
+        {
+          "hora": "03:00",
+          "temp": 13,
+          "pop": 90,
+          "lluvia_mm": 0.7,
+          "viento_ms": 2.9,
+          "icono": "🌧️",
+          "desc": "Lluvia ligera"
+        },
+        {
+          "hora": "06:00",
+          "temp": 11,
+          "pop": 94,
+          "lluvia_mm": 0.8,
+          "viento_ms": 3.7,
+          "icono": "🌧️",
+          "desc": "Lluvia ligera"
         }
       ],
       "dias": [
-        {
-          "fecha": "2026-12-22",
-          "temp_min": 25,
-          "temp_max": 25,
-          "pop_max": 0,
-          "lluvia_mm": 0.0,
-          "viento_max_ms": 7.3,
-          "icono": "🌤️",
-          "desc": "Pocas nubes",
-          "riesgo_operacional": "normal"
-        },
         {
           "fecha": "2026-12-23",
           "temp_min": 11,
           "temp_max": 24,
           "pop_max": 23,
           "lluvia_mm": 0.2,
-          "viento_max_ms": 7.6,
-          "icono": "☀️",
-          "desc": "Despejado",
+          "viento_max_ms": 7.9,
+          "icono": "☁️",
+          "desc": "Cubierto",
           "riesgo_operacional": "normal"
         },
         {
           "fecha": "2026-12-24",
           "temp_min": 10,
           "temp_max": 27,
-          "pop_max": 86,
-          "lluvia_mm": 1.1,
-          "viento_max_ms": 8.2,
-          "icono": "☀️",
-          "desc": "Despejado",
+          "pop_max": 94,
+          "lluvia_mm": 2.0,
+          "viento_max_ms": 7.6,
+          "icono": "🌧️",
+          "desc": "Lluvia ligera",
           "riesgo_operacional": "alto"
         },
         {
           "fecha": "2026-12-25",
-          "temp_min": 10,
-          "temp_max": 23,
+          "temp_min": 9,
+          "temp_max": 22,
           "pop_max": 100,
-          "lluvia_mm": 5.6,
-          "viento_max_ms": 5.8,
+          "lluvia_mm": 8.5,
+          "viento_max_ms": 3.9,
           "icono": "☀️",
           "desc": "Despejado",
           "riesgo_operacional": "alto"
@@ -1406,10 +1395,21 @@
         {
           "fecha": "2026-12-26",
           "temp_min": 10,
-          "temp_max": 29,
+          "temp_max": 28,
+          "pop_max": 17,
+          "lluvia_mm": 0.0,
+          "viento_max_ms": 9.8,
+          "icono": "☀️",
+          "desc": "Despejado",
+          "riesgo_operacional": "medio"
+        },
+        {
+          "fecha": "2026-12-27",
+          "temp_min": 13,
+          "temp_max": 33,
           "pop_max": 0,
           "lluvia_mm": 0.0,
-          "viento_max_ms": 8.9,
+          "viento_max_ms": 8.3,
           "icono": "☀️",
           "desc": "Despejado",
           "riesgo_operacional": "medio"
@@ -1424,138 +1424,127 @@
         "lon": -70.33
       },
       "actual": {
-        "temp": 27,
-        "sensacion": 27,
-        "temp_min_hoy": 27,
-        "temp_max_hoy": 27,
-        "humedad": 34,
-        "presion": 1007,
-        "viento_ms": 5.7,
-        "viento_kmh": 20.5,
-        "rafaga_ms": 4.6,
-        "rafaga_kmh": 16.7,
-        "dir_viento": 260,
+        "temp": 17,
+        "sensacion": 16,
+        "temp_min_hoy": 17,
+        "temp_max_hoy": 17,
+        "humedad": 54,
+        "presion": 1009,
+        "viento_ms": 1.6,
+        "viento_kmh": 5.7,
+        "rafaga_ms": 1.2,
+        "rafaga_kmh": 4.2,
+        "dir_viento": 283,
         "icono": "☀️",
         "desc": "Despejado",
         "nubes": 0,
         "visibilidad_m": 10000,
-        "uvi": null
+        "uvi": 0.0
       },
       "horas24": [
         {
-          "hora": "21:00",
-          "temp": 26,
+          "hora": "09:00",
+          "temp": 17,
           "pop": 0,
           "lluvia_mm": 0.0,
-          "viento_ms": 3.6,
+          "viento_ms": 1.5,
+          "icono": "🌤️",
+          "desc": "Pocas nubes"
+        },
+        {
+          "hora": "12:00",
+          "temp": 18,
+          "pop": 0,
+          "lluvia_mm": 0.0,
+          "viento_ms": 2.4,
+          "icono": "☀️",
+          "desc": "Despejado"
+        },
+        {
+          "hora": "15:00",
+          "temp": 22,
+          "pop": 0,
+          "lluvia_mm": 0.0,
+          "viento_ms": 2.5,
+          "icono": "☀️",
+          "desc": "Despejado"
+        },
+        {
+          "hora": "18:00",
+          "temp": 27,
+          "pop": 0,
+          "lluvia_mm": 0.0,
+          "viento_ms": 5.3,
+          "icono": "☀️",
+          "desc": "Despejado"
+        },
+        {
+          "hora": "21:00",
+          "temp": 25,
+          "pop": 0,
+          "lluvia_mm": 0.0,
+          "viento_ms": 4.8,
           "icono": "☀️",
           "desc": "Despejado"
         },
         {
           "hora": "00:00",
-          "temp": 23,
+          "temp": 21,
           "pop": 0,
           "lluvia_mm": 0.0,
-          "viento_ms": 1.9,
+          "viento_ms": 2.3,
           "icono": "☀️",
           "desc": "Despejado"
         },
         {
           "hora": "03:00",
-          "temp": 19,
+          "temp": 18,
           "pop": 0,
           "lluvia_mm": 0.0,
-          "viento_ms": 0.8,
-          "icono": "⛅",
-          "desc": "Nubes dispersas"
+          "viento_ms": 1.0,
+          "icono": "🌤️",
+          "desc": "Pocas nubes"
         },
         {
           "hora": "06:00",
           "temp": 18,
           "pop": 0,
           "lluvia_mm": 0.0,
-          "viento_ms": 1.2,
-          "icono": "⛅",
-          "desc": "Nubes dispersas"
-        },
-        {
-          "hora": "09:00",
-          "temp": 17,
-          "pop": 0,
-          "lluvia_mm": 0.0,
-          "viento_ms": 2.2,
-          "icono": "☀️",
-          "desc": "Despejado"
-        },
-        {
-          "hora": "12:00",
-          "temp": 22,
-          "pop": 0,
-          "lluvia_mm": 0.0,
-          "viento_ms": 1.5,
-          "icono": "☀️",
-          "desc": "Despejado"
-        },
-        {
-          "hora": "15:00",
-          "temp": 27,
-          "pop": 0,
-          "lluvia_mm": 0.0,
-          "viento_ms": 3.3,
-          "icono": "☀️",
-          "desc": "Despejado"
-        },
-        {
-          "hora": "18:00",
-          "temp": 30,
-          "pop": 0,
-          "lluvia_mm": 0.0,
-          "viento_ms": 5.0,
-          "icono": "☀️",
-          "desc": "Despejado"
+          "viento_ms": 0.5,
+          "icono": "🌤️",
+          "desc": "Pocas nubes"
         }
       ],
       "dias": [
         {
-          "fecha": "2026-12-22",
-          "temp_min": 26,
-          "temp_max": 26,
-          "pop_max": 0,
-          "lluvia_mm": 0.0,
-          "viento_max_ms": 3.6,
-          "icono": "☀️",
-          "desc": "Despejado",
-          "riesgo_operacional": "normal"
-        },
-        {
           "fecha": "2026-12-23",
           "temp_min": 17,
-          "temp_max": 30,
+          "temp_max": 27,
           "pop_max": 0,
           "lluvia_mm": 0.0,
-          "viento_max_ms": 5.0,
+          "viento_max_ms": 5.3,
           "icono": "☀️",
           "desc": "Despejado",
           "riesgo_operacional": "normal"
         },
         {
           "fecha": "2026-12-24",
-          "temp_min": 19,
-          "temp_max": 32,
+          "temp_min": 17,
+          "temp_max": 28,
           "pop_max": 0,
           "lluvia_mm": 0.0,
-          "viento_max_ms": 6.5,
+          "viento_max_ms": 5.4,
           "icono": "☀️",
           "desc": "Despejado",
           "riesgo_operacional": "normal"
         },
         {
           "fecha": "2026-12-25",
-          "temp_min": 18,
-          "temp_max": 32,
+          "temp_min": 17,
+          "temp_max": 31,
           "pop_max": 0,
           "lluvia_mm": 0.0,
-          "viento_max_ms": 5.8,
+          "viento_max_ms": 5.3,
           "icono": "☀️",
           "desc": "Despejado",
           "riesgo_operacional": "normal"
@@ -1566,7 +1555,18 @@
           "temp_max": 30,
           "pop_max": 0,
           "lluvia_mm": 0.0,
-          "viento_max_ms": 5.4,
+          "viento_max_ms": 5.9,
+          "icono": "☀️",
+          "desc": "Despejado",
+          "riesgo_operacional": "normal"
+        },
+        {
+          "fecha": "2026-12-27",
+          "temp_min": 15,
+          "temp_max": 30,
+          "pop_max": 0,
+          "lluvia_mm": 0.0,
+          "viento_max_ms": 5.2,
           "icono": "☀️",
           "desc": "Despejado",
           "riesgo_operacional": "normal"
@@ -1581,81 +1581,45 @@
         "lon": -73.25
       },
       "actual": {
-        "temp": 18,
-        "sensacion": 18,
-        "temp_min_hoy": 18,
-        "temp_max_hoy": 18,
-        "humedad": 82,
-        "presion": 1009,
-        "viento_ms": 4.1,
-        "viento_kmh": 14.9,
-        "rafaga_ms": 11.0,
-        "rafaga_kmh": 39.7,
-        "dir_viento": 318,
+        "temp": 13,
+        "sensacion": 13,
+        "temp_min_hoy": 13,
+        "temp_max_hoy": 13,
+        "humedad": 99,
+        "presion": 1010,
+        "viento_ms": 0.5,
+        "viento_kmh": 1.7,
+        "rafaga_ms": 0.8,
+        "rafaga_kmh": 3.0,
+        "dir_viento": 51,
         "icono": "🌧️",
         "desc": "Lluvia ligera",
-        "nubes": 100,
-        "visibilidad_m": 10000,
-        "uvi": 2.6
+        "nubes": 62,
+        "visibilidad_m": 3425,
+        "uvi": 0.0
       },
       "horas24": [
         {
-          "hora": "21:00",
-          "temp": 17,
-          "pop": 100,
-          "lluvia_mm": 1.9,
-          "viento_ms": 3.6,
-          "icono": "🌧️",
-          "desc": "Lluvia ligera"
-        },
-        {
-          "hora": "00:00",
-          "temp": 16,
-          "pop": 100,
-          "lluvia_mm": 1.2,
-          "viento_ms": 2.1,
-          "icono": "🌧️",
-          "desc": "Lluvia ligera"
-        },
-        {
-          "hora": "03:00",
-          "temp": 14,
-          "pop": 100,
-          "lluvia_mm": 0.8,
-          "viento_ms": 1.0,
-          "icono": "🌧️",
-          "desc": "Lluvia ligera"
-        },
-        {
-          "hora": "06:00",
-          "temp": 14,
-          "pop": 99,
-          "lluvia_mm": 1.1,
+          "hora": "09:00",
+          "temp": 13,
+          "pop": 98,
+          "lluvia_mm": 0.9,
           "viento_ms": 0.7,
           "icono": "🌧️",
           "desc": "Lluvia ligera"
         },
         {
-          "hora": "09:00",
-          "temp": 10,
-          "pop": 98,
-          "lluvia_mm": 1.0,
+          "hora": "12:00",
+          "temp": 14,
+          "pop": 99,
+          "lluvia_mm": 1.2,
           "viento_ms": 0.8,
           "icono": "🌧️",
           "desc": "Lluvia ligera"
         },
         {
-          "hora": "12:00",
-          "temp": 13,
-          "pop": 100,
-          "lluvia_mm": 1.3,
-          "viento_ms": 1.0,
-          "icono": "🌧️",
-          "desc": "Lluvia ligera"
-        },
-        {
           "hora": "15:00",
-          "temp": 15,
+          "temp": 17,
           "pop": 100,
           "lluvia_mm": 2.0,
           "viento_ms": 2.5,
@@ -1667,66 +1631,102 @@
           "temp": 16,
           "pop": 100,
           "lluvia_mm": 2.3,
-          "viento_ms": 3.3,
+          "viento_ms": 3.1,
           "icono": "🌧️",
           "desc": "Lluvia ligera"
+        },
+        {
+          "hora": "21:00",
+          "temp": 14,
+          "pop": 100,
+          "lluvia_mm": 5.2,
+          "viento_ms": 2.8,
+          "icono": "🌧️",
+          "desc": "Lluvia moderada"
+        },
+        {
+          "hora": "00:00",
+          "temp": 14,
+          "pop": 100,
+          "lluvia_mm": 1.6,
+          "viento_ms": 1.5,
+          "icono": "🌧️",
+          "desc": "Lluvia ligera"
+        },
+        {
+          "hora": "03:00",
+          "temp": 13,
+          "pop": 100,
+          "lluvia_mm": 3.5,
+          "viento_ms": 1.3,
+          "icono": "🌧️",
+          "desc": "Lluvia moderada"
+        },
+        {
+          "hora": "06:00",
+          "temp": 15,
+          "pop": 100,
+          "lluvia_mm": 5.2,
+          "viento_ms": 2.0,
+          "icono": "🌧️",
+          "desc": "Lluvia moderada"
         }
       ],
       "dias": [
         {
-          "fecha": "2026-12-22",
-          "temp_min": 17,
+          "fecha": "2026-12-23",
+          "temp_min": 13,
           "temp_max": 17,
           "pop_max": 100,
-          "lluvia_mm": 1.9,
-          "viento_max_ms": 3.6,
-          "icono": "🌧️",
-          "desc": "Lluvia ligera",
-          "riesgo_operacional": "alto"
-        },
-        {
-          "fecha": "2026-12-23",
-          "temp_min": 10,
-          "temp_max": 16,
-          "pop_max": 100,
-          "lluvia_mm": 11.0,
-          "viento_max_ms": 3.3,
+          "lluvia_mm": 11.5,
+          "viento_max_ms": 3.1,
           "icono": "🌧️",
           "desc": "Lluvia ligera",
           "riesgo_operacional": "alto"
         },
         {
           "fecha": "2026-12-24",
-          "temp_min": 10,
-          "temp_max": 16,
+          "temp_min": 13,
+          "temp_max": 18,
           "pop_max": 100,
-          "lluvia_mm": 23.4,
-          "viento_max_ms": 4.2,
+          "lluvia_mm": 23.0,
+          "viento_max_ms": 4.8,
           "icono": "🌧️",
-          "desc": "Lluvia moderada",
+          "desc": "Lluvia ligera",
           "riesgo_operacional": "alto"
         },
         {
           "fecha": "2026-12-25",
           "temp_min": 12,
-          "temp_max": 18,
+          "temp_max": 19,
           "pop_max": 100,
-          "lluvia_mm": 16.2,
-          "viento_max_ms": 4.5,
+          "lluvia_mm": 15.1,
+          "viento_max_ms": 4.3,
           "icono": "🌧️",
           "desc": "Lluvia ligera",
           "riesgo_operacional": "alto"
         },
         {
           "fecha": "2026-12-26",
-          "temp_min": 9,
-          "temp_max": 19,
-          "pop_max": 71,
-          "lluvia_mm": 1.7,
-          "viento_max_ms": 2.2,
+          "temp_min": 11,
+          "temp_max": 22,
+          "pop_max": 100,
+          "lluvia_mm": 1.6,
+          "viento_max_ms": 2.9,
           "icono": "🌧️",
           "desc": "Lluvia ligera",
-          "riesgo_operacional": "medio"
+          "riesgo_operacional": "alto"
+        },
+        {
+          "fecha": "2026-12-27",
+          "temp_min": 9,
+          "temp_max": 27,
+          "pop_max": 0,
+          "lluvia_mm": 0.0,
+          "viento_max_ms": 3.1,
+          "icono": "🌤️",
+          "desc": "Pocas nubes",
+          "riesgo_operacional": "normal"
         }
       ]
     },
@@ -1738,66 +1738,30 @@
         "lon": -70.4
       },
       "actual": {
-        "temp": 25,
-        "sensacion": 26,
-        "temp_min_hoy": 25,
-        "temp_max_hoy": 25,
-        "humedad": 74,
-        "presion": 1008,
-        "viento_ms": 3.7,
-        "viento_kmh": 13.4,
-        "rafaga_ms": 4.2,
-        "rafaga_kmh": 15.3,
-        "dir_viento": 233,
+        "temp": 24,
+        "sensacion": 24,
+        "temp_min_hoy": 24,
+        "temp_max_hoy": 24,
+        "humedad": 78,
+        "presion": 1011,
+        "viento_ms": 1.7,
+        "viento_kmh": 6.0,
+        "rafaga_ms": 2.0,
+        "rafaga_kmh": 7.2,
+        "dir_viento": 342,
         "icono": "☀️",
         "desc": "Despejado",
         "nubes": 0,
-        "visibilidad_m": 2031,
-        "uvi": 8.1
+        "visibilidad_m": 10000,
+        "uvi": 0.0
       },
       "horas24": [
         {
-          "hora": "21:00",
-          "temp": 25,
-          "pop": 0,
-          "lluvia_mm": 0.0,
-          "viento_ms": 3.3,
-          "icono": "⛅",
-          "desc": "Nubes dispersas"
-        },
-        {
-          "hora": "00:00",
+          "hora": "09:00",
           "temp": 23,
           "pop": 0,
           "lluvia_mm": 0.0,
-          "viento_ms": 1.4,
-          "icono": "⛅",
-          "desc": "Nubes dispersas"
-        },
-        {
-          "hora": "03:00",
-          "temp": 22,
-          "pop": 0,
-          "lluvia_mm": 0.0,
-          "viento_ms": 0.3,
-          "icono": "🌤️",
-          "desc": "Pocas nubes"
-        },
-        {
-          "hora": "06:00",
-          "temp": 22,
-          "pop": 0,
-          "lluvia_mm": 0.0,
-          "viento_ms": 1.2,
-          "icono": "🌤️",
-          "desc": "Pocas nubes"
-        },
-        {
-          "hora": "09:00",
-          "temp": 22,
-          "pop": 0,
-          "lluvia_mm": 0.0,
-          "viento_ms": 1.1,
+          "viento_ms": 0.4,
           "icono": "⛅",
           "desc": "Nubes dispersas"
         },
@@ -1806,16 +1770,16 @@
           "temp": 23,
           "pop": 0,
           "lluvia_mm": 0.0,
-          "viento_ms": 0.6,
-          "icono": "🌥️",
-          "desc": "Nuboso"
+          "viento_ms": 0.8,
+          "icono": "🌤️",
+          "desc": "Pocas nubes"
         },
         {
           "hora": "15:00",
           "temp": 25,
           "pop": 0,
           "lluvia_mm": 0.0,
-          "viento_ms": 4.8,
+          "viento_ms": 4.9,
           "icono": "☀️",
           "desc": "Despejado"
         },
@@ -1824,41 +1788,66 @@
           "temp": 24,
           "pop": 0,
           "lluvia_mm": 0.0,
-          "viento_ms": 4.5,
+          "viento_ms": 4.6,
           "icono": "☀️",
           "desc": "Despejado"
+        },
+        {
+          "hora": "21:00",
+          "temp": 23,
+          "pop": 0,
+          "lluvia_mm": 0.0,
+          "viento_ms": 4.4,
+          "icono": "☀️",
+          "desc": "Despejado"
+        },
+        {
+          "hora": "00:00",
+          "temp": 22,
+          "pop": 0,
+          "lluvia_mm": 0.0,
+          "viento_ms": 3.4,
+          "icono": "☀️",
+          "desc": "Despejado"
+        },
+        {
+          "hora": "03:00",
+          "temp": 22,
+          "pop": 0,
+          "lluvia_mm": 0.0,
+          "viento_ms": 1.9,
+          "icono": "🌤️",
+          "desc": "Pocas nubes"
+        },
+        {
+          "hora": "06:00",
+          "temp": 22,
+          "pop": 0,
+          "lluvia_mm": 0.0,
+          "viento_ms": 2.5,
+          "icono": "🌤️",
+          "desc": "Pocas nubes"
         }
       ],
       "dias": [
         {
-          "fecha": "2026-12-22",
-          "temp_min": 25,
-          "temp_max": 25,
-          "pop_max": 0,
-          "lluvia_mm": 0.0,
-          "viento_max_ms": 3.3,
-          "icono": "⛅",
-          "desc": "Nubes dispersas",
-          "riesgo_operacional": "normal"
-        },
-        {
           "fecha": "2026-12-23",
-          "temp_min": 22,
+          "temp_min": 23,
           "temp_max": 25,
           "pop_max": 0,
           "lluvia_mm": 0.0,
-          "viento_max_ms": 4.8,
+          "viento_max_ms": 4.9,
           "icono": "☀️",
           "desc": "Despejado",
           "riesgo_operacional": "normal"
         },
         {
           "fecha": "2026-12-24",
-          "temp_min": 22,
+          "temp_min": 21,
           "temp_max": 24,
           "pop_max": 0,
           "lluvia_mm": 0.0,
-          "viento_max_ms": 4.0,
+          "viento_max_ms": 4.9,
           "icono": "☀️",
           "desc": "Despejado",
           "riesgo_operacional": "normal"
@@ -1866,12 +1855,12 @@
         {
           "fecha": "2026-12-25",
           "temp_min": 21,
-          "temp_max": 23,
+          "temp_max": 24,
           "pop_max": 0,
           "lluvia_mm": 0.0,
-          "viento_max_ms": 5.3,
-          "icono": "🌤️",
-          "desc": "Pocas nubes",
+          "viento_max_ms": 6.0,
+          "icono": "⛅",
+          "desc": "Nubes dispersas",
           "riesgo_operacional": "normal"
         },
         {
@@ -1880,9 +1869,20 @@
           "temp_max": 24,
           "pop_max": 0,
           "lluvia_mm": 0.0,
-          "viento_max_ms": 4.4,
-          "icono": "⛅",
-          "desc": "Nubes dispersas",
+          "viento_max_ms": 4.2,
+          "icono": "🌤️",
+          "desc": "Pocas nubes",
+          "riesgo_operacional": "normal"
+        },
+        {
+          "fecha": "2026-12-27",
+          "temp_min": 20,
+          "temp_max": 24,
+          "pop_max": 0,
+          "lluvia_mm": 0.0,
+          "viento_max_ms": 4.6,
+          "icono": "☀️",
+          "desc": "Despejado",
           "riesgo_operacional": "normal"
         }
       ]
@@ -1895,116 +1895,105 @@
         "lon": -72.07
       },
       "actual": {
-        "temp": 9,
-        "sensacion": 8,
-        "temp_min_hoy": 9,
-        "temp_max_hoy": 9,
-        "humedad": 99,
-        "presion": 1000,
-        "viento_ms": 2.2,
-        "viento_kmh": 7.8,
-        "rafaga_ms": 3.6,
-        "rafaga_kmh": 13.0,
-        "dir_viento": 289,
+        "temp": 8,
+        "sensacion": 7,
+        "temp_min_hoy": 8,
+        "temp_max_hoy": 8,
+        "humedad": 100,
+        "presion": 998,
+        "viento_ms": 2.6,
+        "viento_kmh": 9.5,
+        "rafaga_ms": 4.3,
+        "rafaga_kmh": 15.5,
+        "dir_viento": 287,
         "icono": "🌧️",
-        "desc": "Lluvia moderada",
+        "desc": "Lluvia ligera",
         "nubes": 100,
-        "visibilidad_m": 8088,
-        "uvi": 1.1
+        "visibilidad_m": 107,
+        "uvi": 0.0
       },
       "horas24": [
         {
-          "hora": "21:00",
-          "temp": 10,
-          "pop": 88,
-          "lluvia_mm": 3.2,
-          "viento_ms": 2.6,
-          "icono": "🌧️",
-          "desc": "Lluvia moderada"
-        },
-        {
-          "hora": "00:00",
-          "temp": 10,
-          "pop": 84,
-          "lluvia_mm": 0.1,
-          "viento_ms": 1.8,
-          "icono": "🌧️",
-          "desc": "Lluvia ligera"
-        },
-        {
-          "hora": "03:00",
-          "temp": 9,
-          "pop": 80,
-          "lluvia_mm": 4.3,
-          "viento_ms": 2.7,
-          "icono": "🌧️",
-          "desc": "Lluvia moderada"
-        },
-        {
-          "hora": "06:00",
-          "temp": 8,
-          "pop": 84,
-          "lluvia_mm": 1.8,
-          "viento_ms": 2.9,
-          "icono": "🌧️",
-          "desc": "Lluvia ligera"
-        },
-        {
           "hora": "09:00",
           "temp": 9,
-          "pop": 64,
+          "pop": 84,
           "lluvia_mm": 0.8,
-          "viento_ms": 3.2,
+          "viento_ms": 2.9,
           "icono": "🌧️",
           "desc": "Lluvia ligera"
         },
         {
           "hora": "12:00",
           "temp": 10,
-          "pop": 60,
-          "lluvia_mm": 0.0,
-          "viento_ms": 3.4,
-          "icono": "☁️",
-          "desc": "Cubierto"
+          "pop": 68,
+          "lluvia_mm": 0.1,
+          "viento_ms": 3.5,
+          "icono": "🌧️",
+          "desc": "Lluvia ligera"
         },
         {
           "hora": "15:00",
-          "temp": 14,
-          "pop": 8,
-          "lluvia_mm": 0.0,
-          "viento_ms": 3.4,
-          "icono": "⛅",
-          "desc": "Nubes dispersas"
+          "temp": 12,
+          "pop": 32,
+          "lluvia_mm": 0.2,
+          "viento_ms": 3.5,
+          "icono": "🌧️",
+          "desc": "Lluvia ligera"
         },
         {
           "hora": "18:00",
-          "temp": 15,
-          "pop": 40,
+          "temp": 11,
+          "pop": 76,
+          "lluvia_mm": 0.6,
+          "viento_ms": 3.3,
+          "icono": "🌧️",
+          "desc": "Lluvia ligera"
+        },
+        {
+          "hora": "21:00",
+          "temp": 10,
+          "pop": 80,
+          "lluvia_mm": 0.4,
+          "viento_ms": 2.9,
+          "icono": "🌧️",
+          "desc": "Lluvia ligera"
+        },
+        {
+          "hora": "00:00",
+          "temp": 9,
+          "pop": 76,
           "lluvia_mm": 0.2,
-          "viento_ms": 4.1,
+          "viento_ms": 2.4,
+          "icono": "🌧️",
+          "desc": "Lluvia ligera"
+        },
+        {
+          "hora": "03:00",
+          "temp": 8,
+          "pop": 48,
+          "lluvia_mm": 0.6,
+          "viento_ms": 2.6,
+          "icono": "🌧️",
+          "desc": "Lluvia ligera"
+        },
+        {
+          "hora": "06:00",
+          "temp": 8,
+          "pop": 64,
+          "lluvia_mm": 0.4,
+          "viento_ms": 2.1,
           "icono": "🌧️",
           "desc": "Lluvia ligera"
         }
       ],
       "dias": [
         {
-          "fecha": "2026-12-22",
-          "temp_min": 10,
-          "temp_max": 10,
-          "pop_max": 88,
-          "lluvia_mm": 3.2,
-          "viento_max_ms": 2.6,
-          "icono": "🌧️",
-          "desc": "Lluvia moderada",
-          "riesgo_operacional": "alto"
-        },
-        {
           "fecha": "2026-12-23",
-          "temp_min": 8,
-          "temp_max": 15,
-          "pop_max": 88,
-          "lluvia_mm": 7.9,
-          "viento_max_ms": 4.1,
+          "temp_min": 9,
+          "temp_max": 12,
+          "pop_max": 84,
+          "lluvia_mm": 2.1,
+          "viento_max_ms": 3.5,
           "icono": "🌧️",
           "desc": "Lluvia ligera",
           "riesgo_operacional": "alto"
@@ -2013,9 +2002,9 @@
           "fecha": "2026-12-24",
           "temp_min": 5,
           "temp_max": 10,
-          "pop_max": 92,
-          "lluvia_mm": 7.4,
-          "viento_max_ms": 3.2,
+          "pop_max": 100,
+          "lluvia_mm": 10.0,
+          "viento_max_ms": 3.4,
           "icono": "🌧️",
           "desc": "Lluvia ligera",
           "riesgo_operacional": "alto"
@@ -2023,10 +2012,10 @@
         {
           "fecha": "2026-12-25",
           "temp_min": 7,
-          "temp_max": 9,
-          "pop_max": 92,
-          "lluvia_mm": 6.7,
-          "viento_max_ms": 4.7,
+          "temp_max": 10,
+          "pop_max": 100,
+          "lluvia_mm": 12.0,
+          "viento_max_ms": 4.9,
           "icono": "🌧️",
           "desc": "Lluvia ligera",
           "riesgo_operacional": "alto"
@@ -2034,13 +2023,24 @@
         {
           "fecha": "2026-12-26",
           "temp_min": 8,
-          "temp_max": 16,
-          "pop_max": 88,
-          "lluvia_mm": 4.8,
-          "viento_max_ms": 5.2,
+          "temp_max": 18,
+          "pop_max": 96,
+          "lluvia_mm": 4.1,
+          "viento_max_ms": 4.9,
           "icono": "🌧️",
           "desc": "Lluvia ligera",
           "riesgo_operacional": "alto"
+        },
+        {
+          "fecha": "2026-12-27",
+          "temp_min": 9,
+          "temp_max": 19,
+          "pop_max": 4,
+          "lluvia_mm": 0.0,
+          "viento_max_ms": 4.9,
+          "icono": "🌥️",
+          "desc": "Nuboso",
+          "riesgo_operacional": "normal"
         }
       ]
     },
@@ -2052,66 +2052,30 @@
         "lon": -70.91
       },
       "actual": {
-        "temp": 13,
-        "sensacion": 12,
-        "temp_min_hoy": 13,
-        "temp_max_hoy": 13,
-        "humedad": 71,
-        "presion": 995,
-        "viento_ms": 7.7,
-        "viento_kmh": 27.8,
+        "temp": 11,
+        "sensacion": 11,
+        "temp_min_hoy": 11,
+        "temp_max_hoy": 11,
+        "humedad": 93,
+        "presion": 990,
+        "viento_ms": 1.5,
+        "viento_kmh": 5.5,
         "rafaga_ms": 0.0,
         "rafaga_kmh": 0.0,
-        "dir_viento": 70,
+        "dir_viento": 360,
         "icono": "🌧️",
         "desc": "Lluvia ligera",
         "nubes": 100,
-        "visibilidad_m": 10000,
-        "uvi": 0.8
+        "visibilidad_m": 8000,
+        "uvi": 0.0
       },
       "horas24": [
         {
-          "hora": "21:00",
-          "temp": 12,
-          "pop": 56,
-          "lluvia_mm": 0.6,
-          "viento_ms": 3.9,
-          "icono": "🌧️",
-          "desc": "Lluvia ligera"
-        },
-        {
-          "hora": "00:00",
-          "temp": 11,
-          "pop": 56,
-          "lluvia_mm": 0.2,
-          "viento_ms": 2.9,
-          "icono": "🌧️",
-          "desc": "Lluvia ligera"
-        },
-        {
-          "hora": "03:00",
-          "temp": 10,
-          "pop": 60,
-          "lluvia_mm": 0.4,
-          "viento_ms": 1.2,
-          "icono": "🌧️",
-          "desc": "Lluvia ligera"
-        },
-        {
-          "hora": "06:00",
-          "temp": 9,
-          "pop": 64,
-          "lluvia_mm": 1.1,
-          "viento_ms": 2.6,
-          "icono": "🌧️",
-          "desc": "Lluvia ligera"
-        },
-        {
           "hora": "09:00",
-          "temp": 8,
-          "pop": 0,
+          "temp": 10,
+          "pop": 4,
           "lluvia_mm": 0.0,
-          "viento_ms": 3.1,
+          "viento_ms": 3.6,
           "icono": "☁️",
           "desc": "Cubierto"
         },
@@ -2120,7 +2084,7 @@
           "temp": 11,
           "pop": 0,
           "lluvia_mm": 0.0,
-          "viento_ms": 5.3,
+          "viento_ms": 4.5,
           "icono": "☁️",
           "desc": "Cubierto"
         },
@@ -2129,50 +2093,75 @@
           "temp": 14,
           "pop": 0,
           "lluvia_mm": 0.0,
-          "viento_ms": 8.0,
-          "icono": "☁️",
-          "desc": "Cubierto"
+          "viento_ms": 6.7,
+          "icono": "🌥️",
+          "desc": "Nuboso"
         },
         {
           "hora": "18:00",
-          "temp": 15,
+          "temp": 14,
           "pop": 0,
           "lluvia_mm": 0.0,
+          "viento_ms": 7.0,
+          "icono": "🌥️",
+          "desc": "Nuboso"
+        },
+        {
+          "hora": "21:00",
+          "temp": 14,
+          "pop": 12,
+          "lluvia_mm": 0.0,
+          "viento_ms": 6.2,
+          "icono": "⛅",
+          "desc": "Nubes dispersas"
+        },
+        {
+          "hora": "00:00",
+          "temp": 11,
+          "pop": 4,
+          "lluvia_mm": 0.0,
           "viento_ms": 7.2,
+          "icono": "⛅",
+          "desc": "Nubes dispersas"
+        },
+        {
+          "hora": "03:00",
+          "temp": 8,
+          "pop": 0,
+          "lluvia_mm": 0.0,
+          "viento_ms": 4.0,
+          "icono": "⛅",
+          "desc": "Nubes dispersas"
+        },
+        {
+          "hora": "06:00",
+          "temp": 9,
+          "pop": 0,
+          "lluvia_mm": 0.0,
+          "viento_ms": 6.1,
           "icono": "🌥️",
           "desc": "Nuboso"
         }
       ],
       "dias": [
         {
-          "fecha": "2026-12-22",
-          "temp_min": 12,
-          "temp_max": 12,
-          "pop_max": 56,
-          "lluvia_mm": 0.6,
-          "viento_max_ms": 3.9,
-          "icono": "🌧️",
-          "desc": "Lluvia ligera",
-          "riesgo_operacional": "medio"
-        },
-        {
           "fecha": "2026-12-23",
-          "temp_min": 8,
-          "temp_max": 15,
-          "pop_max": 64,
-          "lluvia_mm": 1.8,
-          "viento_max_ms": 8.0,
-          "icono": "🌧️",
-          "desc": "Lluvia ligera",
-          "riesgo_operacional": "medio"
+          "temp_min": 10,
+          "temp_max": 14,
+          "pop_max": 12,
+          "lluvia_mm": 0.0,
+          "viento_max_ms": 7.0,
+          "icono": "☁️",
+          "desc": "Cubierto",
+          "riesgo_operacional": "normal"
         },
         {
           "fecha": "2026-12-24",
           "temp_min": 8,
-          "temp_max": 13,
-          "pop_max": 8,
+          "temp_max": 12,
+          "pop_max": 32,
           "lluvia_mm": 0.0,
-          "viento_max_ms": 11.0,
+          "viento_max_ms": 11.6,
           "icono": "☁️",
           "desc": "Cubierto",
           "riesgo_operacional": "medio"
@@ -2181,22 +2170,33 @@
           "fecha": "2026-12-25",
           "temp_min": 6,
           "temp_max": 11,
-          "pop_max": 60,
-          "lluvia_mm": 1.1,
-          "viento_max_ms": 9.2,
+          "pop_max": 92,
+          "lluvia_mm": 0.8,
+          "viento_max_ms": 10.4,
           "icono": "☁️",
           "desc": "Cubierto",
-          "riesgo_operacional": "medio"
+          "riesgo_operacional": "alto"
         },
         {
           "fecha": "2026-12-26",
           "temp_min": 7,
           "temp_max": 12,
           "pop_max": 84,
-          "lluvia_mm": 1.8,
-          "viento_max_ms": 12.3,
+          "lluvia_mm": 0.8,
+          "viento_max_ms": 10.9,
           "icono": "🌧️",
           "desc": "Lluvia ligera",
+          "riesgo_operacional": "alto"
+        },
+        {
+          "fecha": "2026-12-27",
+          "temp_min": 10,
+          "temp_max": 12,
+          "pop_max": 96,
+          "lluvia_mm": 10.3,
+          "viento_max_ms": 15.8,
+          "icono": "☁️",
+          "desc": "Cubierto",
           "riesgo_operacional": "alto"
         }
       ]
