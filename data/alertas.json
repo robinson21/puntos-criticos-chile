@@ -1,12 +1,51 @@
 {
-  "actualizado": "2026-12-24T18:01:12.962583",
+  "actualizado": "2026-12-24T19:01:47.396612",
   "totales": {
     "avisos": 13,
-    "alertas": 1,
+    "alertas": 2,
     "alarmas": 0,
-    "total": 14
+    "total": 15
   },
   "alertas": [
+    {
+      "id": 6222,
+      "tipo": "Alerta",
+      "codigo": "AA214/2026",
+      "emision": "Jueves 24 de diciembre del 2026 a las 15:16 hrs.",
+      "fenomeno": "Tormentas Eléctricas",
+      "condicion": "Alta de Bolivia",
+      "desde": "la tarde del jueves 24 de diciembre del 2026",
+      "hasta": "la noche del jueves 24 de diciembre del 2026",
+      "observacion": "Preferentemente durante la tarde-noche, con precipitaciones aisladas",
+      "zonas": "Arica y Parinacota (Cordillera) | Tarapacá (Cordillera)",
+      "titulo": "Tormentas Eléctricas en cordillera de las regiones de Arica y Parinacota y Tarapacá",
+      "icono": "⚡",
+      "color": "#f97316",
+      "regiones": [
+        "Arica y Parinacota",
+        "Tarapacá"
+      ]
+    },
+    {
+      "id": 6221,
+      "tipo": "Aviso",
+      "codigo": "A695-2/2026",
+      "emision": "Jueves 24 de diciembre del 2026 a las 15:16 hrs.",
+      "fenomeno": "Tormentas Eléctricas",
+      "condicion": "Alta de Bolivia",
+      "desde": "la tarde del jueves 24 de diciembre del 2026",
+      "hasta": "la noche del martes 29 de diciembre del 2026",
+      "observacion": "Preferentemente durante la tarde-noche, con precipitaciones aisladas",
+      "zonas": "Arica y Parinacota (Precordillera, Cordillera) | Tarapacá (Precordillera, Cordillera) | Antofagasta (Cordillera)",
+      "titulo": "Probables Tormentas Eléctricas en zonas de las regiones de Arica y Parinacota, Tarapacá y Antofagasta",
+      "icono": "⚡",
+      "color": "#fbbf24",
+      "regiones": [
+        "Antofagasta",
+        "Arica y Parinacota",
+        "Tarapacá"
+      ]
+    },
     {
       "id": 6220,
       "tipo": "Aviso",
@@ -237,26 +276,6 @@
       "color": "#fbbf24",
       "regiones": [
         "Magallanes"
-      ]
-    },
-    {
-      "id": 6197,
-      "tipo": "Aviso",
-      "codigo": "A695-1/2026",
-      "emision": "Lunes 21 de diciembre del 2026 a las 16:48 hrs.",
-      "fenomeno": "Tormentas Eléctricas",
-      "condicion": "Alta de Bolivia",
-      "desde": "la tarde del lunes 21 de diciembre del 2026",
-      "hasta": "la noche del domingo 27 de diciembre del 2026",
-      "observacion": "Preferentemente durante la tarde-noche, con precipitaciones aisladas",
-      "zonas": "Arica y Parinacota (Precordillera, Cordillera) | Tarapacá (Precordillera, Cordillera) | Antofagasta (Cordillera)",
-      "titulo": "Probables Tormentas Eléctricas en zonas de las regiones de Arica y Parinacota, Tarapacá y Antofagasta",
-      "icono": "⚡",
-      "color": "#fbbf24",
-      "regiones": [
-        "Antofagasta",
-        "Arica y Parinacota",
-        "Tarapacá"
       ]
     },
     {
