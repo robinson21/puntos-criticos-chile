@@ -1,12 +1,154 @@
 {
-  "actualizado": "2026-12-24T07:01:46.671165",
+  "actualizado": "2026-12-24T12:01:10.868446",
   "totales": {
-    "avisos": 7,
+    "avisos": 8,
     "alertas": 0,
     "alarmas": 0,
-    "total": 7
+    "total": 8
   },
   "alertas": [
+    {
+      "id": 6213,
+      "tipo": "Aviso",
+      "codigo": "A713/2026",
+      "emision": "Jueves 24 de diciembre del 2026 a las 06:00 hrs.",
+      "fenomeno": "Tormentas Eléctricas",
+      "condicion": "Inestabilidad atmosférica",
+      "desde": "la mañana del jueves 24 de diciembre del 2026",
+      "hasta": "la noche del jueves 24 de diciembre del 2026",
+      "observacion": "",
+      "zonas": "Los Lagos (Litoral, Cordillera Costa, Valle, Chiloé, Litoral Interior) | Aysén (Insular Norte, Litoral Interior Norte)",
+      "titulo": "Probables Tormentas Eléctricas en zonas de las regiones de Los Lagos y Aysén",
+      "icono": "⚡",
+      "color": "#fbbf24",
+      "regiones": [
+        "Aysén",
+        "Los Lagos"
+      ]
+    },
+    {
+      "id": 6212,
+      "tipo": "Aviso",
+      "codigo": "A699-3/2026",
+      "emision": "Miércoles 23 de diciembre del 2026 a las 15:17 hrs.",
+      "fenomeno": "Viento",
+      "condicion": "Corriente en chorro",
+      "desde": "la tarde del miércoles 23 de diciembre del 2026",
+      "hasta": "la noche del viernes 25 de diciembre del 2026",
+      "observacion": "",
+      "zonas": "Valparaíso (Cordillera) | Metropolitana (Cordillera) | O'Higgins (Cordillera) | Maule (Cordillera) | &Ntilde;uble (Cordillera) | Biobío (Cordillera)",
+      "titulo": "Viento Normal a Moderado en cordillera desde la región de Valparaíso a la región del Biobío",
+      "icono": "💨",
+      "color": "#fbbf24",
+      "regiones": [
+        "Biobío",
+        "Maule",
+        "Metropolitana",
+        "O'Higgins",
+        "Valparaíso",
+        "Ñuble"
+      ]
+    },
+    {
+      "id": 6211,
+      "tipo": "Aviso",
+      "codigo": "A700-3/2026",
+      "emision": "Miércoles 23 de diciembre del 2026 a las 14:32 hrs.",
+      "fenomeno": "Precipitaciones",
+      "condicion": "Inestabilidad atmosférica",
+      "desde": "la mañana del miércoles 23 de diciembre del 2026",
+      "hasta": "la mañana del viernes 25 de diciembre del 2026",
+      "observacion": "",
+      "zonas": "&Ntilde;uble (Precordillera, Cordillera) | Biobío (Precordillera, Cordillera) | La Araucanía (Precordillera) | Los Ríos (Precordillera) | Los Lagos (Litoral, Cordillera Costa, Precordillera, Cordillera, Litoral Interior, Cordillera Austral)",
+      "titulo": "Precipitaciones Normales a Moderadas en zonas desde la región de &Ntilde;uble a la región de Los Lagos",
+      "icono": "🌧️",
+      "color": "#fbbf24",
+      "regiones": [
+        "Biobío",
+        "La Araucanía",
+        "Los Lagos",
+        "Los Ríos",
+        "Ñuble"
+      ]
+    },
+    {
+      "id": 6209,
+      "tipo": "Aviso",
+      "codigo": "A712/2026",
+      "emision": "Miércoles 23 de diciembre del 2026 a las 12:04 hrs.",
+      "fenomeno": "Precipitaciones",
+      "condicion": "Alta de Bolivia",
+      "desde": "la tarde del viernes 25 de diciembre del 2026",
+      "hasta": "la mañana del sábado 26 de diciembre del 2026",
+      "observacion": "",
+      "zonas": "Arica y Parinacota (Precordillera, Cordillera) | Tarapacá (Precordillera, Cordillera)",
+      "titulo": "Precipitaciones Normales a Moderadas en zonas de las regiones de Arica y Parinacota y Tarapacá",
+      "icono": "🌧️",
+      "color": "#fbbf24",
+      "regiones": [
+        "Arica y Parinacota",
+        "Tarapacá"
+      ]
+    },
+    {
+      "id": 6207,
+      "tipo": "Aviso",
+      "codigo": "A684-13/2026",
+      "emision": "Miércoles 23 de diciembre del 2026 a las 09:37 hrs.",
+      "fenomeno": "Altas Temperaturas",
+      "condicion": "Dorsal en altura",
+      "desde": "la mañana del miércoles 23 de diciembre del 2026",
+      "hasta": "la tarde del jueves 24 de diciembre del 2026",
+      "observacion": "",
+      "zonas": "Arica y Parinacota (Litoral) | Tarapacá (Litoral) | Antofagasta (Litoral, Precordillera Salar) | Atacama (Cordillera Costa y sectores de valles, Pampa, Precordillera)",
+      "titulo": "Altas Temperaturas en zonas desde la región de Arica y Parinacota a la región de Atacama",
+      "icono": "⚠️",
+      "color": "#fbbf24",
+      "regiones": [
+        "Antofagasta",
+        "Arica y Parinacota",
+        "Atacama",
+        "Tarapacá"
+      ]
+    },
+    {
+      "id": 6206,
+      "tipo": "Aviso",
+      "codigo": "A710/2026",
+      "emision": "Miércoles 23 de diciembre del 2026 a las 09:17 hrs.",
+      "fenomeno": "Tormentas Eléctricas",
+      "condicion": "Inestabilidad atmosférica",
+      "desde": "la tarde del miércoles 23 de diciembre del 2026",
+      "hasta": "la noche del jueves 24 de diciembre del 2026",
+      "observacion": "Probabilidad de precipitaciones fuertes en un corto período de tiempo",
+      "zonas": "Magallanes",
+      "titulo": "Probables Tormentas Eléctricas en la región de Magallanes",
+      "icono": "⚡",
+      "color": "#fbbf24",
+      "regiones": [
+        "Magallanes"
+      ]
+    },
+    {
+      "id": 6197,
+      "tipo": "Aviso",
+      "codigo": "A695-1/2026",
+      "emision": "Lunes 21 de diciembre del 2026 a las 16:48 hrs.",
+      "fenomeno": "Tormentas Eléctricas",
+      "condicion": "Alta de Bolivia",
+      "desde": "la tarde del lunes 21 de diciembre del 2026",
+      "hasta": "la noche del domingo 27 de diciembre del 2026",
+      "observacion": "Preferentemente durante la tarde-noche, con precipitaciones aisladas",
+      "zonas": "Arica y Parinacota (Precordillera, Cordillera) | Tarapacá (Precordillera, Cordillera) | Antofagasta (Cordillera)",
+      "titulo": "Probables Tormentas Eléctricas en zonas de las regiones de Arica y Parinacota, Tarapacá y Antofagasta",
+      "icono": "⚡",
+      "color": "#fbbf24",
+      "regiones": [
+        "Antofagasta",
+        "Arica y Parinacota",
+        "Tarapacá"
+      ]
+    },
     {
       "id": 6188,
       "tipo": "Aviso",
@@ -278,129 +420,6 @@
       },
       "regiones": [
         "Atacama"
-      ]
-    },
-    {
-      "id": 6197,
-      "tipo": "Aviso",
-      "codigo": "A695-1/2026",
-      "emision": "Lunes 21 de diciembre del 2026 a las 16:48 hrs.",
-      "fenomeno": "Tormentas Eléctricas",
-      "condicion": "Alta de Bolivia",
-      "desde": "la tarde del lunes 21 de diciembre del 2026",
-      "hasta": "la noche del domingo 27 de diciembre del 2026",
-      "observacion": "Preferentemente durante la tarde-noche, con precipitaciones aisladas",
-      "zonas": "Arica y Parinacota (Precordillera, Cordillera) | Tarapacá (Precordillera, Cordillera) | Antofagasta (Cordillera)",
-      "titulo": "Probables Tormentas Eléctricas en zonas de las regiones de Arica y Parinacota, Tarapacá y Antofagasta",
-      "icono": "⚡",
-      "color": "#fbbf24",
-      "regiones": [
-        "Antofagasta",
-        "Arica y Parinacota",
-        "Tarapacá"
-      ]
-    },
-    {
-      "id": 6206,
-      "tipo": "Aviso",
-      "codigo": "A710/2026",
-      "emision": "Miércoles 23 de diciembre del 2026 a las 09:17 hrs.",
-      "fenomeno": "Tormentas Eléctricas",
-      "condicion": "Inestabilidad atmosférica",
-      "desde": "la tarde del miércoles 23 de diciembre del 2026",
-      "hasta": "la noche del jueves 24 de diciembre del 2026",
-      "observacion": "Probabilidad de precipitaciones fuertes en un corto período de tiempo",
-      "zonas": "Magallanes",
-      "titulo": "Probables Tormentas Eléctricas en la región de Magallanes",
-      "icono": "⚡",
-      "color": "#fbbf24",
-      "regiones": [
-        "Magallanes"
-      ]
-    },
-    {
-      "id": 6207,
-      "tipo": "Aviso",
-      "codigo": "A684-13/2026",
-      "emision": "Miércoles 23 de diciembre del 2026 a las 09:37 hrs.",
-      "fenomeno": "Altas Temperaturas",
-      "condicion": "Dorsal en altura",
-      "desde": "la mañana del miércoles 23 de diciembre del 2026",
-      "hasta": "la tarde del jueves 24 de diciembre del 2026",
-      "observacion": "",
-      "zonas": "Arica y Parinacota (Litoral) | Tarapacá (Litoral) | Antofagasta (Litoral, Precordillera Salar) | Atacama (Cordillera Costa y sectores de valles, Pampa, Precordillera)",
-      "titulo": "Altas Temperaturas en zonas desde la región de Arica y Parinacota a la región de Atacama",
-      "icono": "⚠️",
-      "color": "#fbbf24",
-      "regiones": [
-        "Antofagasta",
-        "Arica y Parinacota",
-        "Atacama",
-        "Tarapacá"
-      ]
-    },
-    {
-      "id": 6209,
-      "tipo": "Aviso",
-      "codigo": "A712/2026",
-      "emision": "Miércoles 23 de diciembre del 2026 a las 12:04 hrs.",
-      "fenomeno": "Precipitaciones",
-      "condicion": "Alta de Bolivia",
-      "desde": "la tarde del viernes 25 de diciembre del 2026",
-      "hasta": "la mañana del sábado 26 de diciembre del 2026",
-      "observacion": "",
-      "zonas": "Arica y Parinacota (Precordillera, Cordillera) | Tarapacá (Precordillera, Cordillera)",
-      "titulo": "Precipitaciones Normales a Moderadas en zonas de las regiones de Arica y Parinacota y Tarapacá",
-      "icono": "🌧️",
-      "color": "#fbbf24",
-      "regiones": [
-        "Arica y Parinacota",
-        "Tarapacá"
-      ]
-    },
-    {
-      "id": 6211,
-      "tipo": "Aviso",
-      "codigo": "A700-3/2026",
-      "emision": "Miércoles 23 de diciembre del 2026 a las 14:32 hrs.",
-      "fenomeno": "Precipitaciones",
-      "condicion": "Inestabilidad atmosférica",
-      "desde": "la mañana del miércoles 23 de diciembre del 2026",
-      "hasta": "la mañana del viernes 25 de diciembre del 2026",
-      "observacion": "",
-      "zonas": "&Ntilde;uble (Precordillera, Cordillera) | Biobío (Precordillera, Cordillera) | La Araucanía (Precordillera) | Los Ríos (Precordillera) | Los Lagos (Litoral, Cordillera Costa, Precordillera, Cordillera, Litoral Interior, Cordillera Austral)",
-      "titulo": "Precipitaciones Normales a Moderadas en zonas desde la región de &Ntilde;uble a la región de Los Lagos",
-      "icono": "🌧️",
-      "color": "#fbbf24",
-      "regiones": [
-        "Biobío",
-        "La Araucanía",
-        "Los Lagos",
-        "Los Ríos",
-        "Ñuble"
-      ]
-    },
-    {
-      "id": 6212,
-      "tipo": "Aviso",
-      "codigo": "A699-3/2026",
-      "emision": "Miércoles 23 de diciembre del 2026 a las 15:17 hrs.",
-      "fenomeno": "Viento",
-      "condicion": "Corriente en chorro",
-      "desde": "la tarde del miércoles 23 de diciembre del 2026",
-      "hasta": "la noche del viernes 25 de diciembre del 2026",
-      "observacion": "",
-      "zonas": "Valparaíso (Cordillera) | Metropolitana (Cordillera) | O'Higgins (Cordillera) | Maule (Cordillera) | &Ntilde;uble (Cordillera) | Biobío (Cordillera)",
-      "titulo": "Viento Normal a Moderado en cordillera desde la región de Valparaíso a la región del Biobío",
-      "icono": "💨",
-      "color": "#fbbf24",
-      "regiones": [
-        "Biobío",
-        "Maule",
-        "Metropolitana",
-        "O'Higgins",
-        "Valparaíso",
-        "Ñuble"
       ]
     }
   ]
