@@ -1,199 +1,69 @@
 {
-  "actualizado": "2026-12-24T19:01:47.396612",
+  "actualizado": "2026-12-25T00:01:06.471024",
   "totales": {
-    "avisos": 13,
-    "alertas": 2,
+    "avisos": 12,
+    "alertas": 1,
     "alarmas": 0,
-    "total": 15
+    "total": 13
   },
   "alertas": [
     {
-      "id": 6222,
-      "tipo": "Alerta",
-      "codigo": "AA214/2026",
-      "emision": "Jueves 24 de diciembre del 2026 a las 15:16 hrs.",
-      "fenomeno": "Tormentas Eléctricas",
-      "condicion": "Alta de Bolivia",
-      "desde": "la tarde del jueves 24 de diciembre del 2026",
-      "hasta": "la noche del jueves 24 de diciembre del 2026",
-      "observacion": "Preferentemente durante la tarde-noche, con precipitaciones aisladas",
-      "zonas": "Arica y Parinacota (Cordillera) | Tarapacá (Cordillera)",
-      "titulo": "Tormentas Eléctricas en cordillera de las regiones de Arica y Parinacota y Tarapacá",
-      "icono": "⚡",
-      "color": "#f97316",
-      "regiones": [
-        "Arica y Parinacota",
-        "Tarapacá"
-      ]
-    },
-    {
-      "id": 6221,
+      "id": 6206,
       "tipo": "Aviso",
-      "codigo": "A695-2/2026",
-      "emision": "Jueves 24 de diciembre del 2026 a las 15:16 hrs.",
-      "fenomeno": "Tormentas Eléctricas",
-      "condicion": "Alta de Bolivia",
-      "desde": "la tarde del jueves 24 de diciembre del 2026",
-      "hasta": "la noche del martes 29 de diciembre del 2026",
-      "observacion": "Preferentemente durante la tarde-noche, con precipitaciones aisladas",
-      "zonas": "Arica y Parinacota (Precordillera, Cordillera) | Tarapacá (Precordillera, Cordillera) | Antofagasta (Cordillera)",
-      "titulo": "Probables Tormentas Eléctricas en zonas de las regiones de Arica y Parinacota, Tarapacá y Antofagasta",
-      "icono": "⚡",
-      "color": "#fbbf24",
-      "regiones": [
-        "Antofagasta",
-        "Arica y Parinacota",
-        "Tarapacá"
-      ]
-    },
-    {
-      "id": 6220,
-      "tipo": "Aviso",
-      "codigo": "A718/2026",
-      "emision": "Jueves 24 de diciembre del 2026 a las 14:36 hrs.",
-      "fenomeno": "Precipitaciones",
-      "condicion": "Baja segregada",
-      "desde": "la madrugada del sábado 26 de diciembre del 2026",
-      "hasta": "la madrugada del domingo 27 de diciembre del 2026",
-      "observacion": "",
-      "zonas": "Isla de Pascua",
-      "titulo": "Precipitaciones Normales a Moderadas en Isla de Pascua",
-      "icono": "🌧️",
-      "color": "#fbbf24",
-      "regiones": []
-    },
-    {
-      "id": 6219,
-      "tipo": "Aviso",
-      "codigo": "A717/2026",
-      "emision": "Jueves 24 de diciembre del 2026 a las 13:12 hrs.",
-      "fenomeno": "Viento",
-      "condicion": "Jet de bajo nivel",
-      "desde": "la tarde del sábado 26 de diciembre del 2026",
-      "hasta": "la madrugada del lunes 28 de diciembre del 2026",
-      "observacion": "",
-      "zonas": "Magallanes (Cordillera Austral Norte, Cordillera Austral Sur, Insular Central, Pampa Patagonica Norte, Pampa Patagonica Sur)",
-      "titulo": "Viento Normal a Moderado en zonas de la región de Magallanes",
-      "icono": "💨",
-      "color": "#fbbf24",
-      "regiones": [
-        "Magallanes"
-      ]
-    },
-    {
-      "id": 6218,
-      "tipo": "Aviso",
-      "codigo": "A716/2026",
-      "emision": "Jueves 24 de diciembre del 2026 a las 13:12 hrs.",
-      "fenomeno": "Precipitaciones",
-      "condicion": "Sistema frontal",
-      "desde": "la madrugada del domingo 27 de diciembre del 2026",
-      "hasta": "la noche del domingo 27 de diciembre del 2026",
-      "observacion": "",
-      "zonas": "Magallanes (Cordillera Austral Norte, Pampa Patagonica Norte)",
-      "titulo": "Precipitaciones Normales a Moderadas en zonas de la región de Magallanes",
-      "icono": "🌧️",
-      "color": "#fbbf24",
-      "regiones": [
-        "Magallanes"
-      ]
-    },
-    {
-      "id": 6217,
-      "tipo": "Aviso",
-      "codigo": "A684-14/2026",
-      "emision": "Jueves 24 de diciembre del 2026 a las 12:39 hrs.",
-      "fenomeno": "Altas Temperaturas",
-      "condicion": "Dorsal en altura",
-      "desde": "la tarde del jueves 24 de diciembre del 2026",
-      "hasta": "la tarde del jueves 24 de diciembre del 2026",
-      "observacion": "",
-      "zonas": "Arica y Parinacota (Litoral) | Tarapacá (Litoral) | Antofagasta (Litoral, Precordillera Salar) | Atacama (Cordillera Costa y sectores de valles, Pampa, Precordillera)",
-      "titulo": "Altas Temperaturas en zonas desde la región de Arica y Parinacota a la región de Atacama",
-      "icono": "⚠️",
-      "color": "#fbbf24",
-      "regiones": [
-        "Antofagasta",
-        "Arica y Parinacota",
-        "Atacama",
-        "Tarapacá"
-      ]
-    },
-    {
-      "id": 6216,
-      "tipo": "Alerta",
-      "codigo": "AA213/2026",
-      "emision": "Jueves 24 de diciembre del 2026 a las 12:39 hrs.",
-      "fenomeno": "Altas Temperaturas",
-      "condicion": "Dorsal en altura",
-      "desde": "la tarde del jueves 24 de diciembre del 2026",
-      "hasta": "la noche del jueves 24 de diciembre del 2026",
-      "observacion": "",
-      "zonas": "Atacama (Cordillera Costa y sectores de valles, Pampa)",
-      "titulo": "Evento de Altas Temperaturas Extremas en zonas de la región de Atacama",
-      "icono": "⚠️",
-      "color": "#f97316",
-      "regiones": [
-        "Atacama"
-      ]
-    },
-    {
-      "id": 6215,
-      "tipo": "Aviso",
-      "codigo": "A715/2026",
-      "emision": "Jueves 24 de diciembre del 2026 a las 11:49 hrs.",
-      "fenomeno": "Altas Temperaturas",
-      "condicion": "Dorsal en altura",
-      "desde": "la tarde del sábado 26 de diciembre del 2026",
-      "hasta": "la tarde del domingo 27 de diciembre del 2026",
-      "observacion": "",
-      "zonas": "Coquimbo (Litoral, Cordillera Costa, Precordillera y valles precordilleranos) | Valparaíso (Litoral, Cordillera Costa) | Metropolitana (Cordillera Costa, Valle) | O'Higgins (Cordillera Costa, Valle)",
-      "titulo": "Altas Temperaturas en zonas desde la región de Coquimbo a la región de O'Higgins",
-      "icono": "⚠️",
-      "color": "#fbbf24",
-      "regiones": [
-        "Coquimbo",
-        "Metropolitana",
-        "O'Higgins",
-        "Valparaíso"
-      ]
-    },
-    {
-      "id": 6214,
-      "tipo": "Aviso",
-      "codigo": "A714/2026",
-      "emision": "Jueves 24 de diciembre del 2026 a las 11:46 hrs.",
+      "codigo": "A710/2026",
+      "emision": "Miércoles 23 de diciembre del 2026 a las 09:17 hrs.",
       "fenomeno": "Tormentas Eléctricas",
       "condicion": "Inestabilidad atmosférica",
-      "desde": "la mañana del viernes 25 de diciembre del 2026",
-      "hasta": "la tarde del viernes 25 de diciembre del 2026",
-      "observacion": "Probabilidad de granizos y fuertes rachas de vientos locales",
-      "zonas": "&Ntilde;uble (Litoral, Cordillera Costa, Valle, Precordillera, Cordillera) | Biobío (Litoral, Cordillera Costa, Valle, Precordillera, Cordillera)",
-      "titulo": "Probables Tormentas Eléctricas en zonas de las regiones de &Ntilde;uble y Biobío",
+      "desde": "la tarde del miércoles 23 de diciembre del 2026",
+      "hasta": "la noche del jueves 24 de diciembre del 2026",
+      "observacion": "Probabilidad de precipitaciones fuertes en un corto período de tiempo",
+      "zonas": "Magallanes",
+      "titulo": "Probables Tormentas Eléctricas en la región de Magallanes",
       "icono": "⚡",
+      "color": "#fbbf24",
+      "regiones": [
+        "Magallanes"
+      ]
+    },
+    {
+      "id": 6209,
+      "tipo": "Aviso",
+      "codigo": "A712/2026",
+      "emision": "Miércoles 23 de diciembre del 2026 a las 12:04 hrs.",
+      "fenomeno": "Precipitaciones",
+      "condicion": "Alta de Bolivia",
+      "desde": "la tarde del viernes 25 de diciembre del 2026",
+      "hasta": "la mañana del sábado 26 de diciembre del 2026",
+      "observacion": "",
+      "zonas": "Arica y Parinacota (Precordillera, Cordillera) | Tarapacá (Precordillera, Cordillera)",
+      "titulo": "Precipitaciones Normales a Moderadas en zonas de las regiones de Arica y Parinacota y Tarapacá",
+      "icono": "🌧️",
+      "color": "#fbbf24",
+      "regiones": [
+        "Arica y Parinacota",
+        "Tarapacá"
+      ]
+    },
+    {
+      "id": 6211,
+      "tipo": "Aviso",
+      "codigo": "A700-3/2026",
+      "emision": "Miércoles 23 de diciembre del 2026 a las 14:32 hrs.",
+      "fenomeno": "Precipitaciones",
+      "condicion": "Inestabilidad atmosférica",
+      "desde": "la mañana del miércoles 23 de diciembre del 2026",
+      "hasta": "la mañana del viernes 25 de diciembre del 2026",
+      "observacion": "",
+      "zonas": "&Ntilde;uble (Precordillera, Cordillera) | Biobío (Precordillera, Cordillera) | La Araucanía (Precordillera) | Los Ríos (Precordillera) | Los Lagos (Litoral, Cordillera Costa, Precordillera, Cordillera, Litoral Interior, Cordillera Austral)",
+      "titulo": "Precipitaciones Normales a Moderadas en zonas desde la región de &Ntilde;uble a la región de Los Lagos",
+      "icono": "🌧️",
       "color": "#fbbf24",
       "regiones": [
         "Biobío",
+        "La Araucanía",
+        "Los Lagos",
+        "Los Ríos",
         "Ñuble"
-      ]
-    },
-    {
-      "id": 6213,
-      "tipo": "Aviso",
-      "codigo": "A713/2026",
-      "emision": "Jueves 24 de diciembre del 2026 a las 06:00 hrs.",
-      "fenomeno": "Tormentas Eléctricas",
-      "condicion": "Inestabilidad atmosférica",
-      "desde": "la mañana del jueves 24 de diciembre del 2026",
-      "hasta": "la noche del jueves 24 de diciembre del 2026",
-      "observacion": "",
-      "zonas": "Los Lagos (Litoral, Cordillera Costa, Valle, Chiloé, Litoral Interior) | Aysén (Insular Norte, Litoral Interior Norte)",
-      "titulo": "Probables Tormentas Eléctricas en zonas de las regiones de Los Lagos y Aysén",
-      "icono": "⚡",
-      "color": "#fbbf24",
-      "regiones": [
-        "Aysén",
-        "Los Lagos"
       ]
     },
     {
@@ -220,335 +90,284 @@
       ]
     },
     {
-      "id": 6211,
+      "id": 6213,
       "tipo": "Aviso",
-      "codigo": "A700-3/2026",
-      "emision": "Miércoles 23 de diciembre del 2026 a las 14:32 hrs.",
-      "fenomeno": "Precipitaciones",
+      "codigo": "A713/2026",
+      "emision": "Jueves 24 de diciembre del 2026 a las 06:00 hrs.",
+      "fenomeno": "Tormentas Eléctricas",
       "condicion": "Inestabilidad atmosférica",
-      "desde": "la mañana del miércoles 23 de diciembre del 2026",
-      "hasta": "la mañana del viernes 25 de diciembre del 2026",
+      "desde": "la mañana del jueves 24 de diciembre del 2026",
+      "hasta": "la noche del jueves 24 de diciembre del 2026",
       "observacion": "",
-      "zonas": "&Ntilde;uble (Precordillera, Cordillera) | Biobío (Precordillera, Cordillera) | La Araucanía (Precordillera) | Los Ríos (Precordillera) | Los Lagos (Litoral, Cordillera Costa, Precordillera, Cordillera, Litoral Interior, Cordillera Austral)",
-      "titulo": "Precipitaciones Normales a Moderadas en zonas desde la región de &Ntilde;uble a la región de Los Lagos",
-      "icono": "🌧️",
+      "zonas": "Los Lagos (Litoral, Cordillera Costa, Valle, Chiloé, Litoral Interior) | Aysén (Insular Norte, Litoral Interior Norte)",
+      "titulo": "Probables Tormentas Eléctricas en zonas de las regiones de Los Lagos y Aysén",
+      "icono": "⚡",
+      "color": "#fbbf24",
+      "regiones": [
+        "Aysén",
+        "Los Lagos"
+      ]
+    },
+    {
+      "id": 6214,
+      "tipo": "Aviso",
+      "codigo": "A714/2026",
+      "emision": "Jueves 24 de diciembre del 2026 a las 11:46 hrs.",
+      "fenomeno": "Tormentas Eléctricas",
+      "condicion": "Inestabilidad atmosférica",
+      "desde": "la mañana del viernes 25 de diciembre del 2026",
+      "hasta": "la tarde del viernes 25 de diciembre del 2026",
+      "observacion": "Probabilidad de granizos y fuertes rachas de vientos locales",
+      "zonas": "&Ntilde;uble (Litoral, Cordillera Costa, Valle, Precordillera, Cordillera) | Biobío (Litoral, Cordillera Costa, Valle, Precordillera, Cordillera)",
+      "titulo": "Probables Tormentas Eléctricas en zonas de las regiones de &Ntilde;uble y Biobío",
+      "icono": "⚡",
       "color": "#fbbf24",
       "regiones": [
         "Biobío",
-        "La Araucanía",
-        "Los Lagos",
-        "Los Ríos",
         "Ñuble"
       ]
     },
     {
-      "id": 6209,
+      "id": 6215,
       "tipo": "Aviso",
-      "codigo": "A712/2026",
-      "emision": "Miércoles 23 de diciembre del 2026 a las 12:04 hrs.",
-      "fenomeno": "Precipitaciones",
-      "condicion": "Alta de Bolivia",
-      "desde": "la tarde del viernes 25 de diciembre del 2026",
-      "hasta": "la mañana del sábado 26 de diciembre del 2026",
+      "codigo": "A715/2026",
+      "emision": "Jueves 24 de diciembre del 2026 a las 11:49 hrs.",
+      "fenomeno": "Altas Temperaturas",
+      "condicion": "Dorsal en altura",
+      "desde": "la tarde del sábado 26 de diciembre del 2026",
+      "hasta": "la tarde del domingo 27 de diciembre del 2026",
       "observacion": "",
-      "zonas": "Arica y Parinacota (Precordillera, Cordillera) | Tarapacá (Precordillera, Cordillera)",
-      "titulo": "Precipitaciones Normales a Moderadas en zonas de las regiones de Arica y Parinacota y Tarapacá",
-      "icono": "🌧️",
+      "zonas": "Coquimbo (Litoral, Cordillera Costa, Precordillera y valles precordilleranos) | Valparaíso (Litoral, Cordillera Costa) | Metropolitana (Cordillera Costa, Valle) | O'Higgins (Cordillera Costa, Valle)",
+      "titulo": "Altas Temperaturas en zonas desde la región de Coquimbo a la región de O'Higgins",
+      "icono": "⚠️",
       "color": "#fbbf24",
       "regiones": [
-        "Arica y Parinacota",
-        "Tarapacá"
+        "Coquimbo",
+        "Metropolitana",
+        "O'Higgins",
+        "Valparaíso"
       ]
     },
     {
-      "id": 6206,
+      "id": 6218,
       "tipo": "Aviso",
-      "codigo": "A710/2026",
-      "emision": "Miércoles 23 de diciembre del 2026 a las 09:17 hrs.",
-      "fenomeno": "Tormentas Eléctricas",
-      "condicion": "Inestabilidad atmosférica",
-      "desde": "la tarde del miércoles 23 de diciembre del 2026",
-      "hasta": "la noche del jueves 24 de diciembre del 2026",
-      "observacion": "Probabilidad de precipitaciones fuertes en un corto período de tiempo",
-      "zonas": "Magallanes",
-      "titulo": "Probables Tormentas Eléctricas en la región de Magallanes",
-      "icono": "⚡",
+      "codigo": "A716/2026",
+      "emision": "Jueves 24 de diciembre del 2026 a las 13:12 hrs.",
+      "fenomeno": "Precipitaciones",
+      "condicion": "Sistema frontal",
+      "desde": "la madrugada del domingo 27 de diciembre del 2026",
+      "hasta": "la noche del domingo 27 de diciembre del 2026",
+      "observacion": "",
+      "zonas": "Magallanes (Cordillera Austral Norte, Pampa Patagonica Norte)",
+      "titulo": "Precipitaciones Normales a Moderadas en zonas de la región de Magallanes",
+      "icono": "🌧️",
       "color": "#fbbf24",
       "regiones": [
         "Magallanes"
       ]
     },
     {
-      "id": 6188,
+      "id": 6219,
       "tipo": "Aviso",
-      "codigo": "A701/2026",
-      "emision": "Domingo 20 de diciembre del 2026 a las 13:05 hrs.",
+      "codigo": "A717/2026",
+      "emision": "Jueves 24 de diciembre del 2026 a las 13:12 hrs.",
       "fenomeno": "Viento",
-      "condicion": "Jet costero",
-      "desde": "la mañana del martes 22 de diciembre del 2026",
-      "hasta": "la noche del jueves 24 de diciembre del 2026",
-      "observacion": "Probabilidad de tormentas de arena",
-      "zonas": "Litoral de la Provincia del Huasco",
-      "titulo": "Viento Normal a Moderado en Litoral de la Provincia del Huasco",
+      "condicion": "Jet de bajo nivel",
+      "desde": "la tarde del sábado 26 de diciembre del 2026",
+      "hasta": "la madrugada del lunes 28 de diciembre del 2026",
+      "observacion": "",
+      "zonas": "Magallanes (Cordillera Austral Norte, Cordillera Austral Sur, Insular Central, Pampa Patagonica Norte, Pampa Patagonica Sur)",
+      "titulo": "Viento Normal a Moderado en zonas de la región de Magallanes",
       "icono": "💨",
+      "color": "#fbbf24",
+      "regiones": [
+        "Magallanes"
+      ]
+    },
+    {
+      "id": 6220,
+      "tipo": "Aviso",
+      "codigo": "A718/2026",
+      "emision": "Jueves 24 de diciembre del 2026 a las 14:36 hrs.",
+      "fenomeno": "Precipitaciones",
+      "condicion": "Baja segregada",
+      "desde": "la madrugada del sábado 26 de diciembre del 2026",
+      "hasta": "la madrugada del domingo 27 de diciembre del 2026",
+      "observacion": "",
+      "zonas": "Isla de Pascua",
+      "titulo": "Precipitaciones Normales a Moderadas en Isla de Pascua",
+      "icono": "🌧️",
+      "color": "#fbbf24",
+      "regiones": []
+    },
+    {
+      "id": 6221,
+      "tipo": "Aviso",
+      "codigo": "A695-2/2026",
+      "emision": "Jueves 24 de diciembre del 2026 a las 15:16 hrs.",
+      "fenomeno": "Tormentas Eléctricas",
+      "condicion": "Alta de Bolivia",
+      "desde": "la tarde del jueves 24 de diciembre del 2026",
+      "hasta": "la noche del martes 29 de diciembre del 2026",
+      "observacion": "Preferentemente durante la tarde-noche, con precipitaciones aisladas",
+      "zonas": "Arica y Parinacota (Precordillera, Cordillera) | Tarapacá (Precordillera, Cordillera) | Antofagasta (Cordillera)",
+      "titulo": "Probables Tormentas Eléctricas en zonas de las regiones de Arica y Parinacota, Tarapacá y Antofagasta",
+      "icono": "⚡",
+      "color": "#fbbf24",
+      "regiones": [
+        "Antofagasta",
+        "Arica y Parinacota",
+        "Tarapacá"
+      ]
+    },
+    {
+      "id": 6222,
+      "tipo": "Alerta",
+      "codigo": "AA214/2026",
+      "emision": "Jueves 24 de diciembre del 2026 a las 15:16 hrs.",
+      "fenomeno": "Tormentas Eléctricas",
+      "condicion": "Alta de Bolivia",
+      "desde": "la tarde del jueves 24 de diciembre del 2026",
+      "hasta": "la noche del jueves 24 de diciembre del 2026",
+      "observacion": "Preferentemente durante la tarde-noche, con precipitaciones aisladas",
+      "zonas": "Arica y Parinacota (Cordillera) | Tarapacá (Cordillera)",
+      "titulo": "Tormentas Eléctricas en cordillera de las regiones de Arica y Parinacota y Tarapacá",
+      "icono": "⚡",
+      "color": "#f97316",
+      "regiones": [
+        "Arica y Parinacota",
+        "Tarapacá"
+      ]
+    },
+    {
+      "id": 6223,
+      "tipo": "Aviso",
+      "codigo": "A719/2026",
+      "emision": "Jueves 24 de diciembre del 2026 a las 16:55 hrs.",
+      "fenomeno": "Altas Temperaturas",
+      "condicion": "Alta presión cálida",
+      "desde": "la tarde del viernes 25 de diciembre del 2026",
+      "hasta": "la noche del sábado 26 de diciembre del 2026",
+      "observacion": "",
+      "zonas": "Litoral sector Mejillones, Región de Antofagasta",
+      "titulo": "Altas Temperaturas en Litoral sector Mejillones, Región de Antofagasta",
+      "icono": "⚠️",
       "color": "#fbbf24",
       "poligono": [
         [
-          -27.9532,
-          -71.1475
+          -23.37,
+          -70.6009
         ],
         [
-          -28.1156,
-          -71.0266
+          -23.382,
+          -70.3358
         ],
         [
-          -28.6713,
-          -71.0788
+          -23.1233,
+          -70.2397
         ],
         [
-          -29.0922,
-          -71.1804
+          -22.8787,
+          -70.2878
         ],
         [
-          -29.1905,
-          -71.2216
+          -22.9217,
+          -70.2981
         ],
         [
-          -29.1785,
-          -71.2491
+          -22.9679,
+          -70.3221
         ],
         [
-          -29.1833,
-          -71.282
+          -23.0159,
+          -70.3427
         ],
         [
-          -29.1522,
-          -71.3205
+          -23.0671,
+          -70.3922
         ],
         [
-          -29.145,
-          -71.3672
+          -23.0974,
+          -70.4409
         ],
         [
-          -29.1785,
-          -71.3947
+          -23.0987,
+          -70.489
         ],
         [
-          -29.1761,
-          -71.4908
+          -23.0905,
+          -70.4862
         ],
         [
-          -29.1378,
-          -71.499
+          -23.0652,
+          -70.5089
         ],
         [
-          -29.1042,
-          -71.4661
+          -23.0412,
+          -70.5
         ],
         [
-          -29.061,
-          -71.488
+          -23.0184,
+          -70.5137
         ],
         [
-          -29.0274,
-          -71.4935
+          -23.0507,
+          -70.546
         ],
         [
-          -28.9841,
-          -71.4908
+          -23.0854,
+          -70.583
         ],
         [
-          -28.9721,
-          -71.5155
+          -23.1107,
+          -70.581
         ],
         [
-          -28.924,
-          -71.51
+          -23.1536,
+          -70.5707
         ],
         [
-          -28.8567,
-          -71.499
+          -23.1915,
+          -70.5611
         ],
         [
-          -28.8471,
-          -71.4688
+          -23.2174,
+          -70.594
         ],
         [
-          -28.8158,
-          -71.4166
+          -23.2559,
+          -70.6057
         ],
         [
-          -28.7773,
-          -71.3809
+          -23.3025,
+          -70.6002
         ],
         [
-          -28.7147,
-          -71.337
-        ],
-        [
-          -28.6641,
-          -71.2903
-        ],
-        [
-          -28.6159,
-          -71.2807
-        ],
-        [
-          -28.6002,
-          -71.2944
-        ],
-        [
-          -28.5749,
-          -71.3136
-        ],
-        [
-          -28.57,
-          -71.2985
-        ],
-        [
-          -28.5688,
-          -71.3054
-        ],
-        [
-          -28.5411,
-          -71.2587
-        ],
-        [
-          -28.5133,
-          -71.2587
-        ],
-        [
-          -28.5025,
-          -71.2738
-        ],
-        [
-          -28.4892,
-          -71.256
-        ],
-        [
-          -28.4796,
-          -71.2573
-        ],
-        [
-          -28.4663,
-          -71.256
-        ],
-        [
-          -28.4723,
-          -71.2271
-        ],
-        [
-          -28.4361,
-          -71.201
-        ],
-        [
-          -28.4168,
-          -71.1955
-        ],
-        [
-          -28.3926,
-          -71.1859
-        ],
-        [
-          -28.3842,
-          -71.1928
-        ],
-        [
-          -28.3636,
-          -71.1584
-        ],
-        [
-          -28.3286,
-          -71.1694
-        ],
-        [
-          -28.3201,
-          -71.179
-        ],
-        [
-          -28.3068,
-          -71.1942
-        ],
-        [
-          -28.2995,
-          -71.1845
-        ],
-        [
-          -28.2802,
-          -71.1763
-        ],
-        [
-          -28.2572,
-          -71.1653
-        ],
-        [
-          -28.2342,
-          -71.1543
-        ],
-        [
-          -28.2161,
-          -71.1516
-        ],
-        [
-          -28.1798,
-          -71.1626
-        ],
-        [
-          -28.1665,
-          -71.1639
-        ],
-        [
-          -28.1374,
-          -71.1639
-        ],
-        [
-          -28.118,
-          -71.1777
-        ],
-        [
-          -28.0974,
-          -71.1667
-        ],
-        [
-          -28.0841,
-          -71.1502
-        ],
-        [
-          -28.0393,
-          -71.1461
+          -23.3649,
+          -70.6057
         ]
       ],
       "puntos_area": {
-        "ATACAMA": {
-          "Flujos de barro/detritos (Aluvión)": {
-            "n": 2,
-            "alto": 2,
-            "af": 0
-          },
-          "Colapso colectores de aguas lluvia/alcantarillados": {
-            "n": 1,
-            "alto": 0,
-            "af": 1
-          },
-          "Interrupción de caminos": {
+        "ANTOFAGASTA": {
+          "Daño/pérdida en infraestructura (Ej.: Vial, Portuario/Costero, Agrícola, otros)": {
             "n": 2,
             "alto": 1,
             "af": 0
           },
-          "Subsidencia/Licuefacción/Socavamiento/Erosión": {
+          "Deslizamiento/Derrumbe/Rodado/Caída": {
+            "n": 1,
+            "alto": 1,
+            "af": 0
+          },
+          "Interrupción de caminos": {
             "n": 1,
             "alto": 0,
-            "af": 1
-          },
-          "Activación de quebradas": {
-            "n": 20,
-            "alto": 20,
             "af": 0
           }
         }
       },
       "regiones": [
-        "Atacama"
+        "Antofagasta"
       ]
     }
   ]
