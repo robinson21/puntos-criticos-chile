@@ -1,10 +1,10 @@
 {
-  "actualizado": "2026-12-25T00:01:06.471024",
+  "actualizado": "2026-12-25T06:01:15.260792",
   "totales": {
-    "avisos": 12,
-    "alertas": 1,
+    "avisos": 11,
+    "alertas": 0,
     "alarmas": 0,
-    "total": 13
+    "total": 11
   },
   "alertas": [
     {
@@ -87,25 +87,6 @@
         "O'Higgins",
         "Valparaíso",
         "Ñuble"
-      ]
-    },
-    {
-      "id": 6213,
-      "tipo": "Aviso",
-      "codigo": "A713/2026",
-      "emision": "Jueves 24 de diciembre del 2026 a las 06:00 hrs.",
-      "fenomeno": "Tormentas Eléctricas",
-      "condicion": "Inestabilidad atmosférica",
-      "desde": "la mañana del jueves 24 de diciembre del 2026",
-      "hasta": "la noche del jueves 24 de diciembre del 2026",
-      "observacion": "",
-      "zonas": "Los Lagos (Litoral, Cordillera Costa, Valle, Chiloé, Litoral Interior) | Aysén (Insular Norte, Litoral Interior Norte)",
-      "titulo": "Probables Tormentas Eléctricas en zonas de las regiones de Los Lagos y Aysén",
-      "icono": "⚡",
-      "color": "#fbbf24",
-      "regiones": [
-        "Aysén",
-        "Los Lagos"
       ]
     },
     {
@@ -216,25 +197,6 @@
       "color": "#fbbf24",
       "regiones": [
         "Antofagasta",
-        "Arica y Parinacota",
-        "Tarapacá"
-      ]
-    },
-    {
-      "id": 6222,
-      "tipo": "Alerta",
-      "codigo": "AA214/2026",
-      "emision": "Jueves 24 de diciembre del 2026 a las 15:16 hrs.",
-      "fenomeno": "Tormentas Eléctricas",
-      "condicion": "Alta de Bolivia",
-      "desde": "la tarde del jueves 24 de diciembre del 2026",
-      "hasta": "la noche del jueves 24 de diciembre del 2026",
-      "observacion": "Preferentemente durante la tarde-noche, con precipitaciones aisladas",
-      "zonas": "Arica y Parinacota (Cordillera) | Tarapacá (Cordillera)",
-      "titulo": "Tormentas Eléctricas en cordillera de las regiones de Arica y Parinacota y Tarapacá",
-      "icono": "⚡",
-      "color": "#f97316",
-      "regiones": [
         "Arica y Parinacota",
         "Tarapacá"
       ]
