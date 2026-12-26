@@ -1,0 +1,296 @@
+{
+  "actualizado": "2026-12-26T17:42:21.578144",
+  "totales": {
+    "avisos": 8,
+    "alertas": 1,
+    "alarmas": 0,
+    "total": 9
+  },
+  "alertas": [
+    {
+      "id": 6232,
+      "tipo": "Alerta",
+      "codigo": "AA215/2026",
+      "emision": "Sábado 26 de diciembre del 2026 a las 14:23 hrs.",
+      "fenomeno": "Viento",
+      "condicion": "Jet de bajo nivel",
+      "desde": "la tarde del domingo 27 de diciembre del 2026",
+      "hasta": "la noche del domingo 27 de diciembre del 2026",
+      "observacion": "",
+      "zonas": "Magallanes (Pampa Patagonica Sur)",
+      "titulo": "Viento Moderado a Fuerte en pampa patagonica sur de la región de Magallanes",
+      "icono": "💨",
+      "color": "#f97316",
+      "regiones": [
+        "Magallanes"
+      ]
+    },
+    {
+      "id": 6231,
+      "tipo": "Aviso",
+      "codigo": "A716-1/2026",
+      "emision": "Sábado 26 de diciembre del 2026 a las 14:24 hrs.",
+      "fenomeno": "Precipitaciones",
+      "condicion": "Sistema frontal",
+      "desde": "la mañana del domingo 27 de diciembre del 2026",
+      "hasta": "la mañana del lunes 28 de diciembre del 2026",
+      "observacion": "",
+      "zonas": "Magallanes (Cordillera Austral Norte, Cordillera Austral Sur, Pampa Patagonica Norte)",
+      "titulo": "Precipitaciones Normales a Moderadas en zonas de la región de Magallanes",
+      "icono": "🌧️",
+      "color": "#fbbf24",
+      "regiones": [
+        "Magallanes"
+      ]
+    },
+    {
+      "id": 6230,
+      "tipo": "Aviso",
+      "codigo": "A712-2/2026",
+      "emision": "Sábado 26 de diciembre del 2026 a las 13:17 hrs.",
+      "fenomeno": "Precipitaciones",
+      "condicion": "Inestabilidad atmosférica",
+      "desde": "la tarde del sábado 26 de diciembre del 2026",
+      "hasta": "la mañana del lunes 28 de diciembre del 2026",
+      "observacion": "",
+      "zonas": "Arica y Parinacota (Precordillera, Cordillera) | Tarapacá (Pampa, Precordillera, Cordillera) | Antofagasta (Precordillera Occidental, Precordillera Alto Loa, Precordillera Salar, Cordillera)",
+      "titulo": "Precipitaciones Normales a Moderadas en zonas de las regiones de Arica y Parinacota, Tarapacá y Antofagasta",
+      "icono": "🌧️",
+      "color": "#fbbf24",
+      "regiones": [
+        "Antofagasta",
+        "Arica y Parinacota",
+        "Tarapacá"
+      ]
+    },
+    {
+      "id": 6229,
+      "tipo": "Aviso",
+      "codigo": "A715-2/2026",
+      "emision": "Sábado 26 de diciembre del 2026 a las 11:48 hrs.",
+      "fenomeno": "Altas Temperaturas",
+      "condicion": "Dorsal en altura",
+      "desde": "la tarde del sábado 26 de diciembre del 2026",
+      "hasta": "la tarde del lunes 28 de diciembre del 2026",
+      "observacion": "",
+      "zonas": "Coquimbo (Litoral, Cordillera Costa, Precordillera y valles precordilleranos) | Valparaíso (Litoral, Cordillera Costa) | Metropolitana (Cordillera Costa, Valle) | O'Higgins (Cordillera Costa, Valle) | Maule (Cordillera Costa, Valle)",
+      "titulo": "Altas Temperaturas en zonas desde la región de Coquimbo a la región del Maule",
+      "icono": "⚠️",
+      "color": "#fbbf24",
+      "regiones": [
+        "Coquimbo",
+        "Maule",
+        "Metropolitana",
+        "O'Higgins",
+        "Valparaíso"
+      ]
+    },
+    {
+      "id": 6228,
+      "tipo": "Aviso",
+      "codigo": "A721/2026",
+      "emision": "Sábado 26 de diciembre del 2026 a las 05:46 hrs.",
+      "fenomeno": "Viento",
+      "condicion": "Altas presiones",
+      "desde": "la tarde del sábado 26 de diciembre del 2026",
+      "hasta": "la noche del sábado 26 de diciembre del 2026",
+      "observacion": "",
+      "zonas": "Valparaíso (Litoral) | O'Higgins (Litoral) | Maule (Litoral) | &Ntilde;uble (Litoral) | Biobío (Litoral)",
+      "titulo": "Viento Normal a Moderado en litoral de las regiones de Valparaíso, O'Higgins, Maule, &Ntilde;uble y Biobío",
+      "icono": "💨",
+      "color": "#fbbf24",
+      "regiones": [
+        "Biobío",
+        "Maule",
+        "O'Higgins",
+        "Valparaíso",
+        "Ñuble"
+      ]
+    },
+    {
+      "id": 6223,
+      "tipo": "Aviso",
+      "codigo": "A719/2026",
+      "emision": "Jueves 24 de diciembre del 2026 a las 16:55 hrs.",
+      "fenomeno": "Altas Temperaturas",
+      "condicion": "Alta presión cálida",
+      "desde": "la tarde del viernes 25 de diciembre del 2026",
+      "hasta": "la noche del sábado 26 de diciembre del 2026",
+      "observacion": "",
+      "zonas": "Litoral sector Mejillones, Región de Antofagasta",
+      "titulo": "Altas Temperaturas en Litoral sector Mejillones, Región de Antofagasta",
+      "icono": "⚠️",
+      "color": "#fbbf24",
+      "poligono": [
+        [
+          -23.37,
+          -70.6009
+        ],
+        [
+          -23.382,
+          -70.3358
+        ],
+        [
+          -23.1233,
+          -70.2397
+        ],
+        [
+          -22.8787,
+          -70.2878
+        ],
+        [
+          -22.9217,
+          -70.2981
+        ],
+        [
+          -22.9679,
+          -70.3221
+        ],
+        [
+          -23.0159,
+          -70.3427
+        ],
+        [
+          -23.0671,
+          -70.3922
+        ],
+        [
+          -23.0974,
+          -70.4409
+        ],
+        [
+          -23.0987,
+          -70.489
+        ],
+        [
+          -23.0905,
+          -70.4862
+        ],
+        [
+          -23.0652,
+          -70.5089
+        ],
+        [
+          -23.0412,
+          -70.5
+        ],
+        [
+          -23.0184,
+          -70.5137
+        ],
+        [
+          -23.0507,
+          -70.546
+        ],
+        [
+          -23.0854,
+          -70.583
+        ],
+        [
+          -23.1107,
+          -70.581
+        ],
+        [
+          -23.1536,
+          -70.5707
+        ],
+        [
+          -23.1915,
+          -70.5611
+        ],
+        [
+          -23.2174,
+          -70.594
+        ],
+        [
+          -23.2559,
+          -70.6057
+        ],
+        [
+          -23.3025,
+          -70.6002
+        ],
+        [
+          -23.3649,
+          -70.6057
+        ]
+      ],
+      "puntos_area": {
+        "ANTOFAGASTA": {
+          "Daño/pérdida en infraestructura (Ej.: Vial, Portuario/Costero, Agrícola, otros)": {
+            "n": 2,
+            "alto": 1,
+            "af": 0
+          },
+          "Deslizamiento/Derrumbe/Rodado/Caída": {
+            "n": 1,
+            "alto": 1,
+            "af": 0
+          },
+          "Interrupción de caminos": {
+            "n": 1,
+            "alto": 0,
+            "af": 0
+          }
+        }
+      },
+      "regiones": [
+        "Antofagasta"
+      ]
+    },
+    {
+      "id": 6221,
+      "tipo": "Aviso",
+      "codigo": "A695-2/2026",
+      "emision": "Jueves 24 de diciembre del 2026 a las 15:16 hrs.",
+      "fenomeno": "Tormentas Eléctricas",
+      "condicion": "Alta de Bolivia",
+      "desde": "la tarde del jueves 24 de diciembre del 2026",
+      "hasta": "la noche del martes 29 de diciembre del 2026",
+      "observacion": "Preferentemente durante la tarde-noche, con precipitaciones aisladas",
+      "zonas": "Arica y Parinacota (Precordillera, Cordillera) | Tarapacá (Precordillera, Cordillera) | Antofagasta (Cordillera)",
+      "titulo": "Probables Tormentas Eléctricas en zonas de las regiones de Arica y Parinacota, Tarapacá y Antofagasta",
+      "icono": "⚡",
+      "color": "#fbbf24",
+      "regiones": [
+        "Antofagasta",
+        "Arica y Parinacota",
+        "Tarapacá"
+      ]
+    },
+    {
+      "id": 6220,
+      "tipo": "Aviso",
+      "codigo": "A718/2026",
+      "emision": "Jueves 24 de diciembre del 2026 a las 14:36 hrs.",
+      "fenomeno": "Precipitaciones",
+      "condicion": "Baja segregada",
+      "desde": "la madrugada del sábado 26 de diciembre del 2026",
+      "hasta": "la madrugada del domingo 27 de diciembre del 2026",
+      "observacion": "",
+      "zonas": "Isla de Pascua",
+      "titulo": "Precipitaciones Normales a Moderadas en Isla de Pascua",
+      "icono": "🌧️",
+      "color": "#fbbf24",
+      "regiones": []
+    },
+    {
+      "id": 6219,
+      "tipo": "Aviso",
+      "codigo": "A717/2026",
+      "emision": "Jueves 24 de diciembre del 2026 a las 13:12 hrs.",
+      "fenomeno": "Viento",
+      "condicion": "Jet de bajo nivel",
+      "desde": "la tarde del sábado 26 de diciembre del 2026",
+      "hasta": "la madrugada del lunes 28 de diciembre del 2026",
+      "observacion": "",
+      "zonas": "Magallanes (Cordillera Austral Norte, Cordillera Austral Sur, Insular Central, Pampa Patagonica Norte, Pampa Patagonica Sur)",
+      "titulo": "Viento Normal a Moderado en zonas de la región de Magallanes",
+      "icono": "💨",
+      "color": "#fbbf24",
+      "regiones": [
+        "Magallanes"
+      ]
+    }
+  ]
+}
