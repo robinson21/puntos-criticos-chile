@@ -1,35 +1,12 @@
 {
-  "actualizado": "2026-12-26T00:01:06.867997",
+  "actualizado": "2026-12-26T06:01:15.581280",
   "totales": {
-    "avisos": 8,
+    "avisos": 7,
     "alertas": 0,
     "alarmas": 0,
-    "total": 8
+    "total": 7
   },
   "alertas": [
-    {
-      "id": 6212,
-      "tipo": "Aviso",
-      "codigo": "A699-3/2026",
-      "emision": "Miércoles 23 de diciembre del 2026 a las 15:17 hrs.",
-      "fenomeno": "Viento",
-      "condicion": "Corriente en chorro",
-      "desde": "la tarde del miércoles 23 de diciembre del 2026",
-      "hasta": "la noche del viernes 25 de diciembre del 2026",
-      "observacion": "",
-      "zonas": "Valparaíso (Cordillera) | Metropolitana (Cordillera) | O'Higgins (Cordillera) | Maule (Cordillera) | &Ntilde;uble (Cordillera) | Biobío (Cordillera)",
-      "titulo": "Viento Normal a Moderado en cordillera desde la región de Valparaíso a la región del Biobío",
-      "icono": "💨",
-      "color": "#fbbf24",
-      "regiones": [
-        "Biobío",
-        "Maule",
-        "Metropolitana",
-        "O'Higgins",
-        "Valparaíso",
-        "Ñuble"
-      ]
-    },
     {
       "id": 6218,
       "tipo": "Aviso",
