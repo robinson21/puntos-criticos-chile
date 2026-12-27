@@ -1,12 +1,34 @@
 {
-  "actualizado": "2026-12-27T07:01:46.581138",
+  "actualizado": "2026-12-27T12:01:09.773702",
   "totales": {
-    "avisos": 8,
+    "avisos": 6,
     "alertas": 1,
     "alarmas": 0,
-    "total": 9
+    "total": 7
   },
   "alertas": [
+    {
+      "id": 6235,
+      "tipo": "Aviso",
+      "codigo": "A715-4/2026",
+      "emision": "Domingo 27 de diciembre del 2026 a las 08:12 hrs.",
+      "fenomeno": "Altas Temperaturas",
+      "condicion": "Dorsal en altura",
+      "desde": "la tarde del domingo 27 de diciembre del 2026",
+      "hasta": "la tarde del lunes 28 de diciembre del 2026",
+      "observacion": "",
+      "zonas": "Coquimbo (Litoral, Cordillera Costa, Precordillera y valles precordilleranos) | Valparaíso (Litoral, Cordillera Costa, Precordillera y valles precordilleranos) | Metropolitana (Cordillera Costa, Valle) | O'Higgins (Cordillera Costa, Valle) | Maule (Cordillera Costa, Valle)",
+      "titulo": "Altas Temperaturas en zonas desde la región de Coquimbo a la región del Maule",
+      "icono": "⚠️",
+      "color": "#fbbf24",
+      "regiones": [
+        "Coquimbo",
+        "Maule",
+        "Metropolitana",
+        "O'Higgins",
+        "Valparaíso"
+      ]
+    },
     {
       "id": 6234,
       "tipo": "Aviso",
@@ -139,28 +161,6 @@
       ]
     },
     {
-      "id": 6233,
-      "tipo": "Aviso",
-      "codigo": "A715-3/2026",
-      "emision": "Sábado 26 de diciembre del 2026 a las 16:21 hrs.",
-      "fenomeno": "Altas Temperaturas",
-      "condicion": "Dorsal en altura",
-      "desde": "la tarde del sábado 26 de diciembre del 2026",
-      "hasta": "la tarde del lunes 28 de diciembre del 2026",
-      "observacion": "",
-      "zonas": "Coquimbo (Litoral, Cordillera Costa, Precordillera y valles precordilleranos) | Valparaíso (Litoral, Cordillera Costa) | Metropolitana (Cordillera Costa, Valle) | O'Higgins (Cordillera Costa, Valle) | Maule (Cordillera Costa, Valle)",
-      "titulo": "Altas Temperaturas en zonas desde la región de Coquimbo a la región del Maule",
-      "icono": "⚠️",
-      "color": "#fbbf24",
-      "regiones": [
-        "Coquimbo",
-        "Maule",
-        "Metropolitana",
-        "O'Higgins",
-        "Valparaíso"
-      ]
-    },
-    {
       "id": 6232,
       "tipo": "Alerta",
       "codigo": "AA215/2026",
@@ -217,28 +217,6 @@
       ]
     },
     {
-      "id": 6228,
-      "tipo": "Aviso",
-      "codigo": "A721/2026",
-      "emision": "Sábado 26 de diciembre del 2026 a las 05:46 hrs.",
-      "fenomeno": "Viento",
-      "condicion": "Altas presiones",
-      "desde": "la tarde del sábado 26 de diciembre del 2026",
-      "hasta": "la noche del sábado 26 de diciembre del 2026",
-      "observacion": "",
-      "zonas": "Valparaíso (Litoral) | O'Higgins (Litoral) | Maule (Litoral) | &Ntilde;uble (Litoral) | Biobío (Litoral)",
-      "titulo": "Viento Normal a Moderado en litoral de las regiones de Valparaíso, O'Higgins, Maule, &Ntilde;uble y Biobío",
-      "icono": "💨",
-      "color": "#fbbf24",
-      "regiones": [
-        "Biobío",
-        "Maule",
-        "O'Higgins",
-        "Valparaíso",
-        "Ñuble"
-      ]
-    },
-    {
       "id": 6221,
       "tipo": "Aviso",
       "codigo": "A695-2/2026",
@@ -257,22 +235,6 @@
         "Arica y Parinacota",
         "Tarapacá"
       ]
-    },
-    {
-      "id": 6220,
-      "tipo": "Aviso",
-      "codigo": "A718/2026",
-      "emision": "Jueves 24 de diciembre del 2026 a las 14:36 hrs.",
-      "fenomeno": "Precipitaciones",
-      "condicion": "Baja segregada",
-      "desde": "la madrugada del sábado 26 de diciembre del 2026",
-      "hasta": "la madrugada del domingo 27 de diciembre del 2026",
-      "observacion": "",
-      "zonas": "Isla de Pascua",
-      "titulo": "Precipitaciones Normales a Moderadas en Isla de Pascua",
-      "icono": "🌧️",
-      "color": "#fbbf24",
-      "regiones": []
     },
     {
       "id": 6219,
