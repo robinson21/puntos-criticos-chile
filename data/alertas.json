@@ -1,128 +1,46 @@
 {
-  "actualizado": "2026-12-28T00:01:06.091668",
+  "actualizado": "2026-12-28T06:01:14.709587",
   "totales": {
     "avisos": 8,
-    "alertas": 2,
+    "alertas": 1,
     "alarmas": 0,
-    "total": 10
+    "total": 9
   },
   "alertas": [
     {
-      "id": 6241,
+      "id": 6219,
       "tipo": "Aviso",
-      "codigo": "A723/2026",
-      "emision": "Domingo 27 de diciembre del 2026 a las 17:58 hrs.",
-      "fenomeno": "Tormentas Eléctricas",
-      "condicion": "Inestabilidad atmosférica",
-      "desde": "la mañana del lunes 28 de diciembre del 2026",
-      "hasta": "la noche del lunes 28 de diciembre del 2026",
-      "observacion": "Probabilidad de precipitaciones fuertes en un corto período de tiempo",
-      "zonas": "Magallanes",
-      "titulo": "Probables Tormentas Eléctricas en la región de Magallanes",
-      "icono": "⚡",
+      "codigo": "A717/2026",
+      "emision": "Jueves 24 de diciembre del 2026 a las 13:12 hrs.",
+      "fenomeno": "Viento",
+      "condicion": "Jet de bajo nivel",
+      "desde": "la tarde del sábado 26 de diciembre del 2026",
+      "hasta": "la madrugada del lunes 28 de diciembre del 2026",
+      "observacion": "",
+      "zonas": "Magallanes (Cordillera Austral Norte, Cordillera Austral Sur, Insular Central, Pampa Patagonica Norte, Pampa Patagonica Sur)",
+      "titulo": "Viento Normal a Moderado en zonas de la región de Magallanes",
+      "icono": "💨",
       "color": "#fbbf24",
       "regiones": [
         "Magallanes"
       ]
     },
     {
-      "id": 6240,
+      "id": 6231,
       "tipo": "Aviso",
-      "codigo": "A715-5/2026",
-      "emision": "Domingo 27 de diciembre del 2026 a las 12:50 hrs.",
-      "fenomeno": "Altas Temperaturas",
-      "condicion": "Dorsal en altura",
-      "desde": "la tarde del domingo 27 de diciembre del 2026",
-      "hasta": "la tarde del jueves 31 de diciembre del 2026",
-      "observacion": "",
-      "zonas": "Coquimbo (Litoral, Cordillera Costa, Precordillera y valles precordilleranos) | Valparaíso (Litoral, Cordillera Costa, Precordillera y valles precordilleranos) | Metropolitana (Cordillera Costa, Valle, Precordillera) | O'Higgins (Litoral, Cordillera Costa, Valle, Precordillera) | Maule (Cordillera Costa, Valle) | &Ntilde;uble (Cordillera Costa, Valle)",
-      "titulo": "Altas Temperaturas en zonas desde la región de Coquimbo a la región de &Ntilde;uble",
-      "icono": "⚠️",
-      "color": "#fbbf24",
-      "regiones": [
-        "Coquimbo",
-        "Maule",
-        "Metropolitana",
-        "O'Higgins",
-        "Valparaíso",
-        "Ñuble"
-      ]
-    },
-    {
-      "id": 6239,
-      "tipo": "Aviso",
-      "codigo": "A712-3/2026",
-      "emision": "Domingo 27 de diciembre del 2026 a las 11:49 hrs.",
+      "codigo": "A716-1/2026",
+      "emision": "Sábado 26 de diciembre del 2026 a las 14:24 hrs.",
       "fenomeno": "Precipitaciones",
-      "condicion": "Inestabilidad atmosférica",
-      "desde": "la tarde del domingo 27 de diciembre del 2026",
+      "condicion": "Sistema frontal",
+      "desde": "la mañana del domingo 27 de diciembre del 2026",
       "hasta": "la mañana del lunes 28 de diciembre del 2026",
       "observacion": "",
-      "zonas": "Arica y Parinacota (Precordillera, Cordillera) | Tarapacá (Pampa, Precordillera, Cordillera) | Antofagasta (Precordillera Occidental, Precordillera Alto Loa, Precordillera Salar, Cordillera)",
-      "titulo": "Precipitaciones Normales a Moderadas en zonas de las regiones de Arica y Parinacota, Tarapacá y Antofagasta",
+      "zonas": "Magallanes (Cordillera Austral Norte, Cordillera Austral Sur, Pampa Patagonica Norte)",
+      "titulo": "Precipitaciones Normales a Moderadas en zonas de la región de Magallanes",
       "icono": "🌧️",
       "color": "#fbbf24",
       "regiones": [
-        "Antofagasta",
-        "Arica y Parinacota",
-        "Tarapacá"
-      ]
-    },
-    {
-      "id": 6238,
-      "tipo": "Alerta",
-      "codigo": "AA216/2026",
-      "emision": "Domingo 27 de diciembre del 2026 a las 11:50 hrs.",
-      "fenomeno": "Precipitaciones",
-      "condicion": "Inestabilidad atmosférica",
-      "desde": "la tarde del domingo 27 de diciembre del 2026",
-      "hasta": "la madrugada del lunes 28 de diciembre del 2026",
-      "observacion": "",
-      "zonas": "Arica y Parinacota (Precordillera) | Tarapacá (Precordillera)",
-      "titulo": "Precipitaciones Moderadas a Fuertes en precordillera de las regiones de Arica y Parinacota y Tarapacá",
-      "icono": "🌧️",
-      "color": "#f97316",
-      "regiones": [
-        "Arica y Parinacota",
-        "Tarapacá"
-      ]
-    },
-    {
-      "id": 6237,
-      "tipo": "Aviso",
-      "codigo": "A695-3/2026",
-      "emision": "Domingo 27 de diciembre del 2026 a las 11:48 hrs.",
-      "fenomeno": "Tormentas Eléctricas",
-      "condicion": "Inestabilidad atmosférica",
-      "desde": "la tarde del domingo 27 de diciembre del 2026",
-      "hasta": "la noche del martes 29 de diciembre del 2026",
-      "observacion": "Preferentemente durante la tarde-noche, con precipitaciones aisladas",
-      "zonas": "Arica y Parinacota (Precordillera, Cordillera) | Tarapacá (Precordillera, Cordillera) | Antofagasta (Precordillera Occidental, Precordillera Alto Loa, Precordillera Salar, Cordillera)",
-      "titulo": "Probables Tormentas Eléctricas en zonas de las regiones de Arica y Parinacota, Tarapacá y Antofagasta",
-      "icono": "⚡",
-      "color": "#fbbf24",
-      "regiones": [
-        "Antofagasta",
-        "Arica y Parinacota",
-        "Tarapacá"
-      ]
-    },
-    {
-      "id": 6236,
-      "tipo": "Aviso",
-      "codigo": "A722/2026",
-      "emision": "Domingo 27 de diciembre del 2026 a las 11:36 hrs.",
-      "fenomeno": "Viento",
-      "condicion": "Jet de bajo nivel",
-      "desde": "la mañana del lunes 28 de diciembre del 2026",
-      "hasta": "la noche del lunes 28 de diciembre del 2026",
-      "observacion": "",
-      "zonas": "Aysén (Patagonia Subandina Norte, Patagonia Subandina Sur)",
-      "titulo": "Viento Normal a Moderado en zonas de la región de Aysén",
-      "icono": "💨",
-      "color": "#fbbf24",
-      "regiones": [
-        "Aysén"
+        "Magallanes"
       ]
     },
     {
@@ -257,54 +175,118 @@
       ]
     },
     {
-      "id": 6232,
-      "tipo": "Alerta",
-      "codigo": "AA215/2026",
-      "emision": "Sábado 26 de diciembre del 2026 a las 14:23 hrs.",
+      "id": 6236,
+      "tipo": "Aviso",
+      "codigo": "A722/2026",
+      "emision": "Domingo 27 de diciembre del 2026 a las 11:36 hrs.",
       "fenomeno": "Viento",
       "condicion": "Jet de bajo nivel",
-      "desde": "la tarde del domingo 27 de diciembre del 2026",
-      "hasta": "la noche del domingo 27 de diciembre del 2026",
+      "desde": "la mañana del lunes 28 de diciembre del 2026",
+      "hasta": "la noche del lunes 28 de diciembre del 2026",
       "observacion": "",
-      "zonas": "Magallanes (Pampa Patagonica Sur)",
-      "titulo": "Viento Moderado a Fuerte en pampa patagonica sur de la región de Magallanes",
+      "zonas": "Aysén (Patagonia Subandina Norte, Patagonia Subandina Sur)",
+      "titulo": "Viento Normal a Moderado en zonas de la región de Aysén",
       "icono": "💨",
-      "color": "#f97316",
+      "color": "#fbbf24",
       "regiones": [
-        "Magallanes"
+        "Aysén"
       ]
     },
     {
-      "id": 6231,
+      "id": 6237,
       "tipo": "Aviso",
-      "codigo": "A716-1/2026",
-      "emision": "Sábado 26 de diciembre del 2026 a las 14:24 hrs.",
+      "codigo": "A695-3/2026",
+      "emision": "Domingo 27 de diciembre del 2026 a las 11:48 hrs.",
+      "fenomeno": "Tormentas Eléctricas",
+      "condicion": "Inestabilidad atmosférica",
+      "desde": "la tarde del domingo 27 de diciembre del 2026",
+      "hasta": "la noche del martes 29 de diciembre del 2026",
+      "observacion": "Preferentemente durante la tarde-noche, con precipitaciones aisladas",
+      "zonas": "Arica y Parinacota (Precordillera, Cordillera) | Tarapacá (Precordillera, Cordillera) | Antofagasta (Precordillera Occidental, Precordillera Alto Loa, Precordillera Salar, Cordillera)",
+      "titulo": "Probables Tormentas Eléctricas en zonas de las regiones de Arica y Parinacota, Tarapacá y Antofagasta",
+      "icono": "⚡",
+      "color": "#fbbf24",
+      "regiones": [
+        "Antofagasta",
+        "Arica y Parinacota",
+        "Tarapacá"
+      ]
+    },
+    {
+      "id": 6238,
+      "tipo": "Alerta",
+      "codigo": "AA216/2026",
+      "emision": "Domingo 27 de diciembre del 2026 a las 11:50 hrs.",
       "fenomeno": "Precipitaciones",
-      "condicion": "Sistema frontal",
-      "desde": "la mañana del domingo 27 de diciembre del 2026",
+      "condicion": "Inestabilidad atmosférica",
+      "desde": "la tarde del domingo 27 de diciembre del 2026",
+      "hasta": "la madrugada del lunes 28 de diciembre del 2026",
+      "observacion": "",
+      "zonas": "Arica y Parinacota (Precordillera) | Tarapacá (Precordillera)",
+      "titulo": "Precipitaciones Moderadas a Fuertes en precordillera de las regiones de Arica y Parinacota y Tarapacá",
+      "icono": "🌧️",
+      "color": "#f97316",
+      "regiones": [
+        "Arica y Parinacota",
+        "Tarapacá"
+      ]
+    },
+    {
+      "id": 6239,
+      "tipo": "Aviso",
+      "codigo": "A712-3/2026",
+      "emision": "Domingo 27 de diciembre del 2026 a las 11:49 hrs.",
+      "fenomeno": "Precipitaciones",
+      "condicion": "Inestabilidad atmosférica",
+      "desde": "la tarde del domingo 27 de diciembre del 2026",
       "hasta": "la mañana del lunes 28 de diciembre del 2026",
       "observacion": "",
-      "zonas": "Magallanes (Cordillera Austral Norte, Cordillera Austral Sur, Pampa Patagonica Norte)",
-      "titulo": "Precipitaciones Normales a Moderadas en zonas de la región de Magallanes",
+      "zonas": "Arica y Parinacota (Precordillera, Cordillera) | Tarapacá (Pampa, Precordillera, Cordillera) | Antofagasta (Precordillera Occidental, Precordillera Alto Loa, Precordillera Salar, Cordillera)",
+      "titulo": "Precipitaciones Normales a Moderadas en zonas de las regiones de Arica y Parinacota, Tarapacá y Antofagasta",
       "icono": "🌧️",
       "color": "#fbbf24",
       "regiones": [
-        "Magallanes"
+        "Antofagasta",
+        "Arica y Parinacota",
+        "Tarapacá"
       ]
     },
     {
-      "id": 6219,
+      "id": 6240,
       "tipo": "Aviso",
-      "codigo": "A717/2026",
-      "emision": "Jueves 24 de diciembre del 2026 a las 13:12 hrs.",
-      "fenomeno": "Viento",
-      "condicion": "Jet de bajo nivel",
-      "desde": "la tarde del sábado 26 de diciembre del 2026",
-      "hasta": "la madrugada del lunes 28 de diciembre del 2026",
+      "codigo": "A715-5/2026",
+      "emision": "Domingo 27 de diciembre del 2026 a las 12:50 hrs.",
+      "fenomeno": "Altas Temperaturas",
+      "condicion": "Dorsal en altura",
+      "desde": "la tarde del domingo 27 de diciembre del 2026",
+      "hasta": "la tarde del jueves 31 de diciembre del 2026",
       "observacion": "",
-      "zonas": "Magallanes (Cordillera Austral Norte, Cordillera Austral Sur, Insular Central, Pampa Patagonica Norte, Pampa Patagonica Sur)",
-      "titulo": "Viento Normal a Moderado en zonas de la región de Magallanes",
-      "icono": "💨",
+      "zonas": "Coquimbo (Litoral, Cordillera Costa, Precordillera y valles precordilleranos) | Valparaíso (Litoral, Cordillera Costa, Precordillera y valles precordilleranos) | Metropolitana (Cordillera Costa, Valle, Precordillera) | O'Higgins (Litoral, Cordillera Costa, Valle, Precordillera) | Maule (Cordillera Costa, Valle) | &Ntilde;uble (Cordillera Costa, Valle)",
+      "titulo": "Altas Temperaturas en zonas desde la región de Coquimbo a la región de &Ntilde;uble",
+      "icono": "⚠️",
+      "color": "#fbbf24",
+      "regiones": [
+        "Coquimbo",
+        "Maule",
+        "Metropolitana",
+        "O'Higgins",
+        "Valparaíso",
+        "Ñuble"
+      ]
+    },
+    {
+      "id": 6241,
+      "tipo": "Aviso",
+      "codigo": "A723/2026",
+      "emision": "Domingo 27 de diciembre del 2026 a las 17:58 hrs.",
+      "fenomeno": "Tormentas Eléctricas",
+      "condicion": "Inestabilidad atmosférica",
+      "desde": "la mañana del lunes 28 de diciembre del 2026",
+      "hasta": "la noche del lunes 28 de diciembre del 2026",
+      "observacion": "Probabilidad de precipitaciones fuertes en un corto período de tiempo",
+      "zonas": "Magallanes",
+      "titulo": "Probables Tormentas Eléctricas en la región de Magallanes",
+      "icono": "⚡",
       "color": "#fbbf24",
       "regiones": [
         "Magallanes"
