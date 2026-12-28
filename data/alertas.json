@@ -1,30 +1,12 @@
 {
-  "actualizado": "2026-12-28T07:01:44.202951",
+  "actualizado": "2026-12-28T12:01:10.878236",
   "totales": {
-    "avisos": 8,
-    "alertas": 1,
+    "avisos": 7,
+    "alertas": 0,
     "alarmas": 0,
-    "total": 9
+    "total": 7
   },
   "alertas": [
-    {
-      "id": 6219,
-      "tipo": "Aviso",
-      "codigo": "A717/2026",
-      "emision": "Jueves 24 de diciembre del 2026 a las 13:12 hrs.",
-      "fenomeno": "Viento",
-      "condicion": "Jet de bajo nivel",
-      "desde": "la tarde del sábado 26 de diciembre del 2026",
-      "hasta": "la madrugada del lunes 28 de diciembre del 2026",
-      "observacion": "",
-      "zonas": "Magallanes (Cordillera Austral Norte, Cordillera Austral Sur, Insular Central, Pampa Patagonica Norte, Pampa Patagonica Sur)",
-      "titulo": "Viento Normal a Moderado en zonas de la región de Magallanes",
-      "icono": "💨",
-      "color": "#fbbf24",
-      "regiones": [
-        "Magallanes"
-      ]
-    },
     {
       "id": 6231,
       "tipo": "Aviso",
@@ -208,25 +190,6 @@
       "color": "#fbbf24",
       "regiones": [
         "Antofagasta",
-        "Arica y Parinacota",
-        "Tarapacá"
-      ]
-    },
-    {
-      "id": 6238,
-      "tipo": "Alerta",
-      "codigo": "AA216/2026",
-      "emision": "Domingo 27 de diciembre del 2026 a las 11:50 hrs.",
-      "fenomeno": "Precipitaciones",
-      "condicion": "Inestabilidad atmosférica",
-      "desde": "la tarde del domingo 27 de diciembre del 2026",
-      "hasta": "la madrugada del lunes 28 de diciembre del 2026",
-      "observacion": "",
-      "zonas": "Arica y Parinacota (Precordillera) | Tarapacá (Precordillera)",
-      "titulo": "Precipitaciones Moderadas a Fuertes en precordillera de las regiones de Arica y Parinacota y Tarapacá",
-      "icono": "🌧️",
-      "color": "#f97316",
-      "regiones": [
         "Arica y Parinacota",
         "Tarapacá"
       ]
