@@ -1,12 +1,30 @@
 {
-  "actualizado": "2026-12-29T19:02:08.482087",
+  "actualizado": "2026-12-30T00:01:06.573461",
   "totales": {
-    "avisos": 7,
+    "avisos": 8,
     "alertas": 2,
     "alarmas": 0,
-    "total": 9
+    "total": 10
   },
   "alertas": [
+    {
+      "id": 6252,
+      "tipo": "Aviso",
+      "codigo": "A727/2026",
+      "emision": "Martes 29 de diciembre del 2026 a las 17:09 hrs.",
+      "fenomeno": "Altas Temperaturas",
+      "condicion": "Dorsal en altura",
+      "desde": "la tarde del miércoles 30 de diciembre del 2026",
+      "hasta": "la noche del viernes 01 de enero del 2027",
+      "observacion": "",
+      "zonas": "Atacama (Cordillera Costa y sectores de valles, Pampa)",
+      "titulo": "Altas Temperaturas en zonas de la región de Atacama",
+      "icono": "⚠️",
+      "color": "#fbbf24",
+      "regiones": [
+        "Atacama"
+      ]
+    },
     {
       "id": 6251,
       "tipo": "Aviso",
