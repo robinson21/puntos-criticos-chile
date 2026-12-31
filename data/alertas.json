@@ -1,10 +1,10 @@
 {
-  "actualizado": "2026-12-31T07:02:01.889773",
+  "actualizado": "2026-12-31T12:01:11.064078",
   "totales": {
-    "avisos": 6,
+    "avisos": 5,
     "alertas": 2,
     "alarmas": 0,
-    "total": 8
+    "total": 7
   },
   "alertas": [
     {
@@ -136,24 +136,6 @@
       },
       "regiones": [
         "Antofagasta"
-      ]
-    },
-    {
-      "id": 6246,
-      "tipo": "Aviso",
-      "codigo": "A724/2026",
-      "emision": "Lunes 28 de diciembre del 2026 a las 15:23 hrs.",
-      "fenomeno": "Viento",
-      "condicion": "Jet de bajo nivel",
-      "desde": "la tarde del miércoles 30 de diciembre del 2026",
-      "hasta": "la madrugada del jueves 31 de diciembre del 2026",
-      "observacion": "",
-      "zonas": "Magallanes (Pampa Patagonica Sur)",
-      "titulo": "Viento Normal a Moderado en pampa patagonica sur de la región de Magallanes",
-      "icono": "💨",
-      "color": "#fbbf24",
-      "regiones": [
-        "Magallanes"
       ]
     },
     {
