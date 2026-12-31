@@ -1,175 +1,12 @@
 {
-  "actualizado": "2026-12-31T00:01:06.363194",
+  "actualizado": "2026-12-31T06:01:13.365983",
   "totales": {
-    "avisos": 7,
+    "avisos": 6,
     "alertas": 2,
     "alarmas": 0,
-    "total": 9
+    "total": 8
   },
   "alertas": [
-    {
-      "id": 6255,
-      "tipo": "Aviso",
-      "codigo": "A726-1/2026",
-      "emision": "Miércoles 30 de diciembre del 2026 a las 16:34 hrs.",
-      "fenomeno": "Altas Temperaturas",
-      "condicion": "Alta presión cálida",
-      "desde": "la madrugada del sábado 02 de enero del 2027",
-      "hasta": "la noche del domingo 03 de enero del 2027",
-      "observacion": "Este evento también afectará la comuna de Valdivia",
-      "zonas": "La Araucanía (Valle) | Los Ríos (Litoral, Valle) | Los Lagos (Valle, Precordillera, Chiloé, Patagonia Subandina) | Aysén (Litoral Interior Norte, Patagonia Subandina Norte)",
-      "titulo": "Altas Temperaturas en zonas desde la región de La Araucanía a la región de Aysén",
-      "icono": "⚠️",
-      "color": "#fbbf24",
-      "regiones": [
-        "Aysén",
-        "La Araucanía",
-        "Los Lagos",
-        "Los Ríos"
-      ]
-    },
-    {
-      "id": 6254,
-      "tipo": "Aviso",
-      "codigo": "A728/2026",
-      "emision": "Miércoles 30 de diciembre del 2026 a las 14:42 hrs.",
-      "fenomeno": "Tormentas Eléctricas",
-      "condicion": "Dorsal en altura",
-      "desde": "la tarde del jueves 31 de diciembre del 2026",
-      "hasta": "la noche del domingo 03 de enero del 2027",
-      "observacion": "",
-      "zonas": "Arica y Parinacota (Precordillera, Cordillera) | Tarapacá (Precordillera, Cordillera) | Antofagasta (Precordillera Alto Loa, Cordillera)",
-      "titulo": "Probables Tormentas Eléctricas en zonas de las regiones de Arica y Parinacota, Tarapacá y Antofagasta",
-      "icono": "⚡",
-      "color": "#fbbf24",
-      "regiones": [
-        "Antofagasta",
-        "Arica y Parinacota",
-        "Tarapacá"
-      ]
-    },
-    {
-      "id": 6253,
-      "tipo": "Aviso",
-      "codigo": "A715-8/2026",
-      "emision": "Miércoles 30 de diciembre del 2026 a las 11:49 hrs.",
-      "fenomeno": "Altas Temperaturas",
-      "condicion": "Dorsal en altura",
-      "desde": "la tarde del miércoles 30 de diciembre del 2026",
-      "hasta": "la tarde del sábado 02 de enero del 2027",
-      "observacion": "",
-      "zonas": "Coquimbo (Litoral, Cordillera Costa, Precordillera y valles precordilleranos) | Valparaíso (Litoral, Cordillera Costa, Precordillera y valles precordilleranos) | Metropolitana (Cordillera Costa, Valle, Precordillera) | O'Higgins (Litoral, Cordillera Costa, Valle, Precordillera) | Maule (Litoral, Valle, Precordillera) | &Ntilde;uble (Cordillera Costa, Valle, Precordillera) | Biobío (Cordillera Costa, Valle, Precordillera)",
-      "titulo": "Altas Temperaturas en zonas desde la región de Coquimbo a la región del Biobío",
-      "icono": "⚠️",
-      "color": "#fbbf24",
-      "regiones": [
-        "Biobío",
-        "Coquimbo",
-        "Maule",
-        "Metropolitana",
-        "O'Higgins",
-        "Valparaíso",
-        "Ñuble"
-      ]
-    },
-    {
-      "id": 6252,
-      "tipo": "Aviso",
-      "codigo": "A727/2026",
-      "emision": "Martes 29 de diciembre del 2026 a las 17:09 hrs.",
-      "fenomeno": "Altas Temperaturas",
-      "condicion": "Dorsal en altura",
-      "desde": "la tarde del miércoles 30 de diciembre del 2026",
-      "hasta": "la noche del viernes 01 de enero del 2027",
-      "observacion": "",
-      "zonas": "Atacama (Cordillera Costa y sectores de valles, Pampa)",
-      "titulo": "Altas Temperaturas en zonas de la región de Atacama",
-      "icono": "⚠️",
-      "color": "#fbbf24",
-      "regiones": [
-        "Atacama"
-      ]
-    },
-    {
-      "id": 6250,
-      "tipo": "Alerta",
-      "codigo": "AA218/2026",
-      "emision": "Martes 29 de diciembre del 2026 a las 14:17 hrs.",
-      "fenomeno": "Altas Temperaturas",
-      "condicion": "Alta subtropical",
-      "desde": "la madrugada del viernes 01 de enero del 2027",
-      "hasta": "la noche del viernes 01 de enero del 2027",
-      "observacion": "Este evento también afectará la comuna de Valdivia",
-      "zonas": "La Araucanía (Valle, Precordillera) | Los Ríos (Litoral, Valle, Precordillera) | Los Lagos (Valle, Precordillera)",
-      "titulo": "Evento de Altas Temperaturas Extremas en zonas de las regiones de La Araucanía, Los Ríos y Los Lagos",
-      "icono": "⚠️",
-      "color": "#f97316",
-      "regiones": [
-        "La Araucanía",
-        "Los Lagos",
-        "Los Ríos"
-      ]
-    },
-    {
-      "id": 6249,
-      "tipo": "Aviso",
-      "codigo": "A725/2026",
-      "emision": "Martes 29 de diciembre del 2026 a las 12:17 hrs.",
-      "fenomeno": "Viento",
-      "condicion": "Jet de bajo nivel",
-      "desde": "la madrugada del miércoles 30 de diciembre del 2026",
-      "hasta": "la noche del miércoles 30 de diciembre del 2026",
-      "observacion": "",
-      "zonas": "&Ntilde;uble (Litoral, Cordillera Costa) | Biobío (Litoral, Cordillera Costa, Valle)",
-      "titulo": "Viento Normal a Moderado en zonas de las regiones de &Ntilde;uble y Biobío",
-      "icono": "💨",
-      "color": "#fbbf24",
-      "regiones": [
-        "Biobío",
-        "Ñuble"
-      ]
-    },
-    {
-      "id": 6247,
-      "tipo": "Alerta",
-      "codigo": "AA217-1/2026",
-      "emision": "Martes 29 de diciembre del 2026 a las 12:06 hrs.",
-      "fenomeno": "Altas Temperaturas",
-      "condicion": "Dorsal en altura",
-      "desde": "la mañana del miércoles 30 de diciembre del 2026",
-      "hasta": "la tarde del viernes 01 de enero del 2027",
-      "observacion": "",
-      "zonas": "Coquimbo (Cordillera Costa) | Valparaíso (Litoral, Cordillera Costa, Precordillera y valles precordilleranos) | Metropolitana (Cordillera Costa, Valle, Precordillera) | O'Higgins (Cordillera Costa, Valle, Precordillera) | Maule (Cordillera Costa, Valle, Precordillera) | &Ntilde;uble (Cordillera Costa, Valle, Precordillera)",
-      "titulo": "Evento de Altas Temperaturas Extremas en zonas desde la región de Coquimbo a la región de &Ntilde;uble",
-      "icono": "⚠️",
-      "color": "#f97316",
-      "regiones": [
-        "Coquimbo",
-        "Maule",
-        "Metropolitana",
-        "O'Higgins",
-        "Valparaíso",
-        "Ñuble"
-      ]
-    },
-    {
-      "id": 6246,
-      "tipo": "Aviso",
-      "codigo": "A724/2026",
-      "emision": "Lunes 28 de diciembre del 2026 a las 15:23 hrs.",
-      "fenomeno": "Viento",
-      "condicion": "Jet de bajo nivel",
-      "desde": "la tarde del miércoles 30 de diciembre del 2026",
-      "hasta": "la madrugada del jueves 31 de diciembre del 2026",
-      "observacion": "",
-      "zonas": "Magallanes (Pampa Patagonica Sur)",
-      "titulo": "Viento Normal a Moderado en pampa patagonica sur de la región de Magallanes",
-      "icono": "💨",
-      "color": "#fbbf24",
-      "regiones": [
-        "Magallanes"
-      ]
-    },
     {
       "id": 6234,
       "tipo": "Aviso",
@@ -299,6 +136,150 @@
       },
       "regiones": [
         "Antofagasta"
+      ]
+    },
+    {
+      "id": 6246,
+      "tipo": "Aviso",
+      "codigo": "A724/2026",
+      "emision": "Lunes 28 de diciembre del 2026 a las 15:23 hrs.",
+      "fenomeno": "Viento",
+      "condicion": "Jet de bajo nivel",
+      "desde": "la tarde del miércoles 30 de diciembre del 2026",
+      "hasta": "la madrugada del jueves 31 de diciembre del 2026",
+      "observacion": "",
+      "zonas": "Magallanes (Pampa Patagonica Sur)",
+      "titulo": "Viento Normal a Moderado en pampa patagonica sur de la región de Magallanes",
+      "icono": "💨",
+      "color": "#fbbf24",
+      "regiones": [
+        "Magallanes"
+      ]
+    },
+    {
+      "id": 6247,
+      "tipo": "Alerta",
+      "codigo": "AA217-1/2026",
+      "emision": "Martes 29 de diciembre del 2026 a las 12:06 hrs.",
+      "fenomeno": "Altas Temperaturas",
+      "condicion": "Dorsal en altura",
+      "desde": "la mañana del miércoles 30 de diciembre del 2026",
+      "hasta": "la tarde del viernes 01 de enero del 2027",
+      "observacion": "",
+      "zonas": "Coquimbo (Cordillera Costa) | Valparaíso (Litoral, Cordillera Costa, Precordillera y valles precordilleranos) | Metropolitana (Cordillera Costa, Valle, Precordillera) | O'Higgins (Cordillera Costa, Valle, Precordillera) | Maule (Cordillera Costa, Valle, Precordillera) | &Ntilde;uble (Cordillera Costa, Valle, Precordillera)",
+      "titulo": "Evento de Altas Temperaturas Extremas en zonas desde la región de Coquimbo a la región de &Ntilde;uble",
+      "icono": "⚠️",
+      "color": "#f97316",
+      "regiones": [
+        "Coquimbo",
+        "Maule",
+        "Metropolitana",
+        "O'Higgins",
+        "Valparaíso",
+        "Ñuble"
+      ]
+    },
+    {
+      "id": 6250,
+      "tipo": "Alerta",
+      "codigo": "AA218/2026",
+      "emision": "Martes 29 de diciembre del 2026 a las 14:17 hrs.",
+      "fenomeno": "Altas Temperaturas",
+      "condicion": "Alta subtropical",
+      "desde": "la madrugada del viernes 01 de enero del 2027",
+      "hasta": "la noche del viernes 01 de enero del 2027",
+      "observacion": "Este evento también afectará la comuna de Valdivia",
+      "zonas": "La Araucanía (Valle, Precordillera) | Los Ríos (Litoral, Valle, Precordillera) | Los Lagos (Valle, Precordillera)",
+      "titulo": "Evento de Altas Temperaturas Extremas en zonas de las regiones de La Araucanía, Los Ríos y Los Lagos",
+      "icono": "⚠️",
+      "color": "#f97316",
+      "regiones": [
+        "La Araucanía",
+        "Los Lagos",
+        "Los Ríos"
+      ]
+    },
+    {
+      "id": 6252,
+      "tipo": "Aviso",
+      "codigo": "A727/2026",
+      "emision": "Martes 29 de diciembre del 2026 a las 17:09 hrs.",
+      "fenomeno": "Altas Temperaturas",
+      "condicion": "Dorsal en altura",
+      "desde": "la tarde del miércoles 30 de diciembre del 2026",
+      "hasta": "la noche del viernes 01 de enero del 2027",
+      "observacion": "",
+      "zonas": "Atacama (Cordillera Costa y sectores de valles, Pampa)",
+      "titulo": "Altas Temperaturas en zonas de la región de Atacama",
+      "icono": "⚠️",
+      "color": "#fbbf24",
+      "regiones": [
+        "Atacama"
+      ]
+    },
+    {
+      "id": 6253,
+      "tipo": "Aviso",
+      "codigo": "A715-8/2026",
+      "emision": "Miércoles 30 de diciembre del 2026 a las 11:49 hrs.",
+      "fenomeno": "Altas Temperaturas",
+      "condicion": "Dorsal en altura",
+      "desde": "la tarde del miércoles 30 de diciembre del 2026",
+      "hasta": "la tarde del sábado 02 de enero del 2027",
+      "observacion": "",
+      "zonas": "Coquimbo (Litoral, Cordillera Costa, Precordillera y valles precordilleranos) | Valparaíso (Litoral, Cordillera Costa, Precordillera y valles precordilleranos) | Metropolitana (Cordillera Costa, Valle, Precordillera) | O'Higgins (Litoral, Cordillera Costa, Valle, Precordillera) | Maule (Litoral, Valle, Precordillera) | &Ntilde;uble (Cordillera Costa, Valle, Precordillera) | Biobío (Cordillera Costa, Valle, Precordillera)",
+      "titulo": "Altas Temperaturas en zonas desde la región de Coquimbo a la región del Biobío",
+      "icono": "⚠️",
+      "color": "#fbbf24",
+      "regiones": [
+        "Biobío",
+        "Coquimbo",
+        "Maule",
+        "Metropolitana",
+        "O'Higgins",
+        "Valparaíso",
+        "Ñuble"
+      ]
+    },
+    {
+      "id": 6254,
+      "tipo": "Aviso",
+      "codigo": "A728/2026",
+      "emision": "Miércoles 30 de diciembre del 2026 a las 14:42 hrs.",
+      "fenomeno": "Tormentas Eléctricas",
+      "condicion": "Dorsal en altura",
+      "desde": "la tarde del jueves 31 de diciembre del 2026",
+      "hasta": "la noche del domingo 03 de enero del 2027",
+      "observacion": "",
+      "zonas": "Arica y Parinacota (Precordillera, Cordillera) | Tarapacá (Precordillera, Cordillera) | Antofagasta (Precordillera Alto Loa, Cordillera)",
+      "titulo": "Probables Tormentas Eléctricas en zonas de las regiones de Arica y Parinacota, Tarapacá y Antofagasta",
+      "icono": "⚡",
+      "color": "#fbbf24",
+      "regiones": [
+        "Antofagasta",
+        "Arica y Parinacota",
+        "Tarapacá"
+      ]
+    },
+    {
+      "id": 6255,
+      "tipo": "Aviso",
+      "codigo": "A726-1/2026",
+      "emision": "Miércoles 30 de diciembre del 2026 a las 16:34 hrs.",
+      "fenomeno": "Altas Temperaturas",
+      "condicion": "Alta presión cálida",
+      "desde": "la madrugada del sábado 02 de enero del 2027",
+      "hasta": "la noche del domingo 03 de enero del 2027",
+      "observacion": "Este evento también afectará la comuna de Valdivia",
+      "zonas": "La Araucanía (Valle) | Los Ríos (Litoral, Valle) | Los Lagos (Valle, Precordillera, Chiloé, Patagonia Subandina) | Aysén (Litoral Interior Norte, Patagonia Subandina Norte)",
+      "titulo": "Altas Temperaturas en zonas desde la región de La Araucanía a la región de Aysén",
+      "icono": "⚠️",
+      "color": "#fbbf24",
+      "regiones": [
+        "Aysén",
+        "La Araucanía",
+        "Los Lagos",
+        "Los Ríos"
       ]
     }
   ]
