@@ -1,12 +1,56 @@
 {
-  "actualizado": "2027-01-01T12:01:10.500732",
+  "actualizado": "2027-01-01T18:01:11.500798",
   "totales": {
-    "avisos": 6,
+    "avisos": 7,
     "alertas": 2,
     "alarmas": 0,
-    "total": 8
+    "total": 9
   },
   "alertas": [
+    {
+      "id": 6260,
+      "tipo": "Aviso",
+      "codigo": "A715-9/2026",
+      "emision": "Viernes 1 de enero del 2027 a las 14:41 hrs.",
+      "fenomeno": "Altas Temperaturas",
+      "condicion": "Dorsal en altura",
+      "desde": "la tarde del viernes 01 de enero del 2027",
+      "hasta": "la tarde del sábado 02 de enero del 2027",
+      "observacion": "",
+      "zonas": "Coquimbo (Precordillera y valles precordilleranos) | Valparaíso (Precordillera y valles precordilleranos) | Metropolitana (Cordillera Costa, Valle, Precordillera) | O'Higgins (Cordillera Costa, Valle, Precordillera) | Maule (Valle, Precordillera) | &Ntilde;uble (Cordillera Costa, Valle, Precordillera) | Biobío (Cordillera Costa, Valle, Precordillera)",
+      "titulo": "Altas Temperaturas en zonas desde la región de Coquimbo a la región del Biobío",
+      "icono": "⚠️",
+      "color": "#fbbf24",
+      "regiones": [
+        "Biobío",
+        "Coquimbo",
+        "Maule",
+        "Metropolitana",
+        "O'Higgins",
+        "Valparaíso",
+        "Ñuble"
+      ]
+    },
+    {
+      "id": 6259,
+      "tipo": "Aviso",
+      "codigo": "A1/2027",
+      "emision": "Viernes 1 de enero del 2027 a las 12:27 hrs.",
+      "fenomeno": "Tormentas Eléctricas",
+      "condicion": "Inestabilidad atmosférica",
+      "desde": "la tarde del sábado 02 de enero del 2027",
+      "hasta": "la noche del sábado 02 de enero del 2027",
+      "observacion": "",
+      "zonas": "La Araucanía (Valle, Precordillera, Cordillera) | Los Ríos (Precordillera, Cordillera) | Los Lagos (Precordillera, Cordillera)",
+      "titulo": "Probables Tormentas Eléctricas en zonas de las regiones de La Araucanía, Los Ríos y Los Lagos",
+      "icono": "⚡",
+      "color": "#fbbf24",
+      "regiones": [
+        "La Araucanía",
+        "Los Lagos",
+        "Los Ríos"
+      ]
+    },
     {
       "id": 6258,
       "tipo": "Aviso",
@@ -83,30 +127,6 @@
         "Antofagasta",
         "Arica y Parinacota",
         "Tarapacá"
-      ]
-    },
-    {
-      "id": 6253,
-      "tipo": "Aviso",
-      "codigo": "A715-8/2026",
-      "emision": "Miércoles 30 de diciembre del 2026 a las 11:49 hrs.",
-      "fenomeno": "Altas Temperaturas",
-      "condicion": "Dorsal en altura",
-      "desde": "la tarde del miércoles 30 de diciembre del 2026",
-      "hasta": "la tarde del sábado 02 de enero del 2027",
-      "observacion": "",
-      "zonas": "Coquimbo (Litoral, Cordillera Costa, Precordillera y valles precordilleranos) | Valparaíso (Litoral, Cordillera Costa, Precordillera y valles precordilleranos) | Metropolitana (Cordillera Costa, Valle, Precordillera) | O'Higgins (Litoral, Cordillera Costa, Valle, Precordillera) | Maule (Litoral, Valle, Precordillera) | &Ntilde;uble (Cordillera Costa, Valle, Precordillera) | Biobío (Cordillera Costa, Valle, Precordillera)",
-      "titulo": "Altas Temperaturas en zonas desde la región de Coquimbo a la región del Biobío",
-      "icono": "⚠️",
-      "color": "#fbbf24",
-      "regiones": [
-        "Biobío",
-        "Coquimbo",
-        "Maule",
-        "Metropolitana",
-        "O'Higgins",
-        "Valparaíso",
-        "Ñuble"
       ]
     },
     {
