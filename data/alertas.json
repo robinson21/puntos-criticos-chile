@@ -1,5 +1,5 @@
 {
-  "actualizado": "2027-01-02T12:01:10.463690",
+  "actualizado": "2027-01-02T18:01:11.781681",
   "totales": {
     "avisos": 7,
     "alertas": 0,
@@ -7,6 +7,46 @@
     "total": 7
   },
   "alertas": [
+    {
+      "id": 6264,
+      "tipo": "Aviso",
+      "codigo": "A719-3/2026",
+      "emision": "Sábado 2 de enero del 2027 a las 14:30 hrs.",
+      "fenomeno": "Altas Temperaturas",
+      "condicion": "Alta presión cálida",
+      "desde": "la tarde del sábado 02 de enero del 2027",
+      "hasta": "la tarde del martes 05 de enero del 2027",
+      "observacion": "",
+      "zonas": "Arica y Parinacota (Litoral) | Tarapacá (Litoral) | Antofagasta (Litoral)",
+      "titulo": "Altas Temperaturas en litoral de las regiones de Arica y Parinacota, Tarapacá y Antofagasta",
+      "icono": "⚠️",
+      "color": "#fbbf24",
+      "regiones": [
+        "Antofagasta",
+        "Arica y Parinacota",
+        "Tarapacá"
+      ]
+    },
+    {
+      "id": 6263,
+      "tipo": "Aviso",
+      "codigo": "A1-1/2027",
+      "emision": "Sábado 2 de enero del 2027 a las 10:07 hrs.",
+      "fenomeno": "Tormentas Eléctricas",
+      "condicion": "Inestabilidad atmosférica",
+      "desde": "la tarde del sábado 02 de enero del 2027",
+      "hasta": "la noche del domingo 03 de enero del 2027",
+      "observacion": "",
+      "zonas": "La Araucanía (Valle, Precordillera, Cordillera) | Los Ríos (Precordillera, Cordillera) | Los Lagos (Precordillera, Cordillera)",
+      "titulo": "Probables Tormentas Eléctricas en zonas de las regiones de La Araucanía, Los Ríos y Los Lagos",
+      "icono": "⚡",
+      "color": "#fbbf24",
+      "regiones": [
+        "La Araucanía",
+        "Los Lagos",
+        "Los Ríos"
+      ]
+    },
     {
       "id": 6262,
       "tipo": "Aviso",
@@ -47,44 +87,6 @@
         "O'Higgins",
         "Valparaíso",
         "Ñuble"
-      ]
-    },
-    {
-      "id": 6259,
-      "tipo": "Aviso",
-      "codigo": "A1/2027",
-      "emision": "Viernes 1 de enero del 2027 a las 12:27 hrs.",
-      "fenomeno": "Tormentas Eléctricas",
-      "condicion": "Inestabilidad atmosférica",
-      "desde": "la tarde del sábado 02 de enero del 2027",
-      "hasta": "la noche del sábado 02 de enero del 2027",
-      "observacion": "",
-      "zonas": "La Araucanía (Valle, Precordillera, Cordillera) | Los Ríos (Precordillera, Cordillera) | Los Lagos (Precordillera, Cordillera)",
-      "titulo": "Probables Tormentas Eléctricas en zonas de las regiones de La Araucanía, Los Ríos y Los Lagos",
-      "icono": "⚡",
-      "color": "#fbbf24",
-      "regiones": [
-        "La Araucanía",
-        "Los Lagos",
-        "Los Ríos"
-      ]
-    },
-    {
-      "id": 6258,
-      "tipo": "Aviso",
-      "codigo": "A719-2/2026",
-      "emision": "Jueves 31 de diciembre del 2026 a las 16:36 hrs.",
-      "fenomeno": "Altas Temperaturas",
-      "condicion": "Alta presión cálida",
-      "desde": "la tarde del viernes 01 de enero del 2027",
-      "hasta": "la tarde del domingo 03 de enero del 2027",
-      "observacion": "",
-      "zonas": "Antofagasta (Litoral)",
-      "titulo": "Altas Temperaturas en litoral de la región de Antofagasta",
-      "icono": "⚠️",
-      "color": "#fbbf24",
-      "regiones": [
-        "Antofagasta"
       ]
     },
     {
