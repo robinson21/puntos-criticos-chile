@@ -1,32 +1,12 @@
 {
-  "actualizado": "2027-01-02T00:01:05.962659",
+  "actualizado": "2027-01-02T06:01:12.687206",
   "totales": {
     "avisos": 6,
-    "alertas": 1,
+    "alertas": 0,
     "alarmas": 0,
-    "total": 7
+    "total": 6
   },
   "alertas": [
-    {
-      "id": 6250,
-      "tipo": "Alerta",
-      "codigo": "AA218/2026",
-      "emision": "Martes 29 de diciembre del 2026 a las 14:17 hrs.",
-      "fenomeno": "Altas Temperaturas",
-      "condicion": "Alta subtropical",
-      "desde": "la madrugada del viernes 01 de enero del 2027",
-      "hasta": "la noche del viernes 01 de enero del 2027",
-      "observacion": "Este evento también afectará la comuna de Valdivia",
-      "zonas": "La Araucanía (Valle, Precordillera) | Los Ríos (Litoral, Valle, Precordillera) | Los Lagos (Valle, Precordillera)",
-      "titulo": "Evento de Altas Temperaturas Extremas en zonas de las regiones de La Araucanía, Los Ríos y Los Lagos",
-      "icono": "⚠️",
-      "color": "#f97316",
-      "regiones": [
-        "La Araucanía",
-        "Los Lagos",
-        "Los Ríos"
-      ]
-    },
     {
       "id": 6254,
       "tipo": "Aviso",
